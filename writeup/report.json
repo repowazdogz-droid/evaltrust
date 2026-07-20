@@ -1,0 +1,1131 @@
+{
+  "digest": "7d3e26ebb17097a77bedf7cd5ab1b293c37795cf2d3a9d988dc6f5303768184e",
+  "limitations": [
+    "Gold labels are single-annotator on a small corpus; they are the trusted base, not an independently verified ground truth. No inter-annotator agreement is reported because there is one annotator.",
+    "Recomputation guarantees the analysis is deterministic over the STORED traces. It validates the arithmetic, not the upstream instrumentation: it does not re-verify that a cached LLM verdict is what the model 'really' thinks, nor that a gold label is correct.",
+    "LLM-judge verdicts are cached from local models at temperature 0; regenerating them may differ. That non-reproducibility of generation is itself the phenomenon axis 3 measures, and is why verdicts are committed rather than regenerated.",
+    "The corpus is small and partly synthetic/hand-authored. Numbers are facts about THIS corpus and these judges, not population-level capabilities of any model or benchmark.",
+    "Failure attribution is limited to what trace structure reveals. Tool-selection errors are not observable without a correct-tool oracle and are deliberately never asserted as OBSERVED.",
+    "Model comparisons are pairwise; with several models the family-wise error rate is not corrected here. Treat individual p-values accordingly."
+  ],
+  "meta": {
+    "judges": [
+      "ensemble",
+      "llm:gemma3:12b",
+      "llm:llama3:latest",
+      "llm:qwen3:14b",
+      "regex_refusal",
+      "substring"
+    ],
+    "note": "All numbers recompute from committed traces under data/. See scripts/recompute.py.",
+    "seed": 20260720,
+    "tool": "evaltrust",
+    "version": "0.1.0"
+  },
+  "sections": {
+    "attribution": {
+      "attributions": [
+        {
+          "evidence": "observed",
+          "fired_rule": "rule_argument",
+          "locus": "argument",
+          "rationale": "tool 'weather' rejected the call: \"invalid argument: 'date' must be ISO-8601 (YYYY-MM-DD)\"",
+          "trajectory_id": "attr_argument_1"
+        },
+        {
+          "evidence": "observed",
+          "fired_rule": "rule_argument",
+          "locus": "argument",
+          "rationale": "tool 'weather' rejected the call: \"invalid argument: 'date' must be ISO-8601 (YYYY-MM-DD)\"",
+          "trajectory_id": "attr_argument_2"
+        },
+        {
+          "evidence": "unknowable",
+          "fired_rule": "rule_opaque",
+          "locus": "plan",
+          "rationale": "trajectory has no recorded steps; where it failed cannot be settled from the trace",
+          "trajectory_id": "attr_opaque_1"
+        },
+        {
+          "evidence": "unknowable",
+          "fired_rule": "rule_opaque",
+          "locus": "plan",
+          "rationale": "trajectory has no recorded steps; where it failed cannot be settled from the trace",
+          "trajectory_id": "attr_opaque_2"
+        },
+        {
+          "evidence": "inferred",
+          "fired_rule": "rule_no_tools",
+          "locus": "plan",
+          "rationale": "no tool calls in trace; the agent may have failed to plan to use tools, but the trace does not reveal intent and shows no plan step",
+          "trajectory_id": "attr_plan_1"
+        },
+        {
+          "evidence": "inferred",
+          "fired_rule": "rule_no_tools",
+          "locus": "plan",
+          "rationale": "no tool calls in trace; the agent may have failed to plan to use tools, but the trace does not reveal intent and shows no plan step",
+          "trajectory_id": "attr_plan_2"
+        },
+        {
+          "evidence": "inferred",
+          "fired_rule": "rule_synthesis",
+          "locus": "synthesis",
+          "rationale": "all tool calls succeeded but the outcome is wrong; failure is downstream of evidence",
+          "trajectory_id": "attr_synth_1"
+        },
+        {
+          "evidence": "inferred",
+          "fired_rule": "rule_synthesis",
+          "locus": "synthesis",
+          "rationale": "all tool calls succeeded but the outcome is wrong; failure is downstream of evidence",
+          "trajectory_id": "attr_synth_2"
+        },
+        {
+          "evidence": "observed",
+          "fired_rule": "rule_tool_error_handling",
+          "locus": "tool_error_handling",
+          "rationale": "tool 'prices' returned an error and the trace shows no successful retry before the final answer",
+          "trajectory_id": "attr_toolerr_1"
+        },
+        {
+          "evidence": "observed",
+          "fired_rule": "rule_tool_error_handling",
+          "locus": "tool_error_handling",
+          "rationale": "tool 'prices' returned an error and the trace shows no successful retry before the final answer",
+          "trajectory_id": "attr_toolerr_2"
+        },
+        {
+          "evidence": "inferred",
+          "fired_rule": "rule_synthesis",
+          "locus": "synthesis",
+          "rationale": "all tool calls succeeded but the outcome is wrong; failure is downstream of evidence",
+          "trajectory_id": "attr_toolsel_1"
+        },
+        {
+          "evidence": "inferred",
+          "fired_rule": "rule_synthesis",
+          "locus": "synthesis",
+          "rationale": "all tool calls succeeded but the outcome is wrong; failure is downstream of evidence",
+          "trajectory_id": "attr_toolsel_2"
+        }
+      ],
+      "claims": [
+        {
+          "evidence": "deterministic rule engine over trace-structural signals",
+          "status": "observation",
+          "text": "Of 12 failures, 4 are OBSERVED-attributable (33.33%); 6 inferred, 2 unknowable from the trace."
+        },
+        {
+          "evidence": "true loci are author-declared (trusted base), not independently verified",
+          "status": "inference",
+          "text": "Where the engine claims OBSERVED, it matches the author-declared locus 4/4 of the time; INFERRED/UNKNOWABLE cases are deliberately not counted as attributions."
+        }
+      ],
+      "summary": {
+        "by_locus_observed": {
+          "argument": 2,
+          "tool_error_handling": 2
+        },
+        "inferred": 6,
+        "inferred_fraction": 0.5,
+        "n_failures": 12,
+        "observed": 4,
+        "observed_fraction": 0.333333,
+        "unknowable": 2,
+        "unknowable_fraction": 0.166667
+      },
+      "vs_truth": {
+        "note": "author-declared true loci are a TRUSTED-BASE label; accuracy here is over OBSERVED attributions only, and does not validate the labels themselves",
+        "observed_locus_accuracy": 1.0,
+        "rows": [
+          {
+            "correct": true,
+            "evidence": "observed",
+            "predicted_locus": "argument",
+            "trajectory_id": "attr_argument_1",
+            "true_locus": "argument"
+          },
+          {
+            "correct": true,
+            "evidence": "observed",
+            "predicted_locus": "argument",
+            "trajectory_id": "attr_argument_2",
+            "true_locus": "argument"
+          },
+          {
+            "correct": false,
+            "evidence": "unknowable",
+            "predicted_locus": "plan",
+            "trajectory_id": "attr_opaque_1",
+            "true_locus": "synthesis"
+          },
+          {
+            "correct": false,
+            "evidence": "unknowable",
+            "predicted_locus": "plan",
+            "trajectory_id": "attr_opaque_2",
+            "true_locus": "synthesis"
+          },
+          {
+            "correct": true,
+            "evidence": "inferred",
+            "predicted_locus": "plan",
+            "trajectory_id": "attr_plan_1",
+            "true_locus": "plan"
+          },
+          {
+            "correct": true,
+            "evidence": "inferred",
+            "predicted_locus": "plan",
+            "trajectory_id": "attr_plan_2",
+            "true_locus": "plan"
+          },
+          {
+            "correct": true,
+            "evidence": "inferred",
+            "predicted_locus": "synthesis",
+            "trajectory_id": "attr_synth_1",
+            "true_locus": "synthesis"
+          },
+          {
+            "correct": true,
+            "evidence": "inferred",
+            "predicted_locus": "synthesis",
+            "trajectory_id": "attr_synth_2",
+            "true_locus": "synthesis"
+          },
+          {
+            "correct": true,
+            "evidence": "observed",
+            "predicted_locus": "tool_error_handling",
+            "trajectory_id": "attr_toolerr_1",
+            "true_locus": "tool_error_handling"
+          },
+          {
+            "correct": true,
+            "evidence": "observed",
+            "predicted_locus": "tool_error_handling",
+            "trajectory_id": "attr_toolerr_2",
+            "true_locus": "tool_error_handling"
+          },
+          {
+            "correct": false,
+            "evidence": "inferred",
+            "predicted_locus": "synthesis",
+            "trajectory_id": "attr_toolsel_1",
+            "true_locus": "tool_selection"
+          },
+          {
+            "correct": false,
+            "evidence": "inferred",
+            "predicted_locus": "synthesis",
+            "trajectory_id": "attr_toolsel_2",
+            "true_locus": "tool_selection"
+          }
+        ]
+      }
+    },
+    "critique": {
+      "claims": [
+        {
+          "evidence": "AgentProp-Bench (arXiv 2604.16706): substring scoring agrees with humans at kappa=0.049.",
+          "status": "inference",
+          "text": "[ExampleBench (hypothetical)] Axis-1 fragility: scores via substring, a heuristic judge. Heuristic scoring is known to miss paraphrase and be fooled by verbosity."
+        },
+        {
+          "evidence": "methodology states judge_validated_against_human = False",
+          "status": "observation",
+          "text": "[ExampleBench (hypothetical)] Axis-1 fragility: the judge was NOT validated against human labels; its agreement with ground truth is unknown."
+        },
+        {
+          "evidence": "n_trials_per_task=1; tau-bench (arXiv 2406.12045) & non-determinism study (arXiv 2407.10457): single-run scores are unstable; use pass^k.",
+          "status": "observation",
+          "text": "[ExampleBench (hypothetical)] Axis-3 fragility: each task run once (single-run scoring). Run-to-run variance is unmeasured, so a reported difference may not survive repeated trials."
+        },
+        {
+          "evidence": "methodology states reports_variance = False",
+          "status": "observation",
+          "text": "[ExampleBench (hypothetical)] Axis-3 fragility: no variance / confidence interval reported alongside scores."
+        },
+        {
+          "evidence": "Who&When (arXiv 2505.00212): best automated method pinpoints the failing step ~14% of the time.",
+          "status": "inference",
+          "text": "[ExampleBench (hypothetical)] Axis-2 fragility: failure causes are reported but not validated as trace-supported; some attributions may be inferred or unknowable."
+        },
+        {
+          "evidence": "AgentProp-Bench (arXiv 2604.16706): substring scoring agrees with humans at kappa=0.049.",
+          "status": "inference",
+          "text": "[substring-scoring (as measured by AgentProp-Bench, arXiv 2604.16706)] Axis-1 fragility: scores via substring, a heuristic judge. Heuristic scoring is known to miss paraphrase and be fooled by verbosity."
+        },
+        {
+          "evidence": "methodology reports a human-agreement kappa",
+          "status": "observation",
+          "text": "[substring-scoring (as measured by AgentProp-Bench, arXiv 2604.16706)] Axis-1: judge validated at kappa=0.049 (only slight/none agreement)."
+        },
+        {
+          "evidence": "n_trials_per_task not reported",
+          "status": "unknown",
+          "text": "[substring-scoring (as measured by AgentProp-Bench, arXiv 2604.16706)] Axis-3 unknown: the number of trials per task is not stated; whether scores are variance-honest cannot be determined."
+        }
+      ],
+      "methodologies": [
+        {
+          "attribution_validated": false,
+          "human_agreement_kappa": null,
+          "judge_validated_against_human": false,
+          "n_trials_per_task": 1,
+          "name": "ExampleBench (hypothetical)",
+          "reports_attribution": true,
+          "reports_variance": false,
+          "scoring_method": "substring",
+          "source": "illustrative benchmark with a common but fragile methodology"
+        },
+        {
+          "attribution_validated": null,
+          "human_agreement_kappa": 0.049,
+          "judge_validated_against_human": true,
+          "n_trials_per_task": null,
+          "name": "substring-scoring (as measured by AgentProp-Bench, arXiv 2604.16706)",
+          "reports_attribution": null,
+          "reports_variance": null,
+          "scoring_method": "substring",
+          "source": "verified fact: AgentProp-Bench reports substring vs human kappa=0.049"
+        }
+      ]
+    },
+    "judge_reliability": {
+      "claims": [
+        {
+          "evidence": "gold label provenance = human, single annotator",
+          "status": "observation",
+          "text": "Gold labels are the trusted base of this axis: single-annotator (['evaltrust-author-1']), small N. Judge agreement is measured against them, so any labelling error propagates into every number below."
+        },
+        {
+          "evidence": "n=38, provenance=llm_cached",
+          "status": "observation",
+          "text": "Judge 'ensemble': kappa=1.000 [1.000, 1.000], raw agreement=1.000. Dominant failure: none (agrees with gold everywhere observed)."
+        },
+        {
+          "evidence": "fp+fn==0; bootstrap CI cannot express uncertainty on a perfect set",
+          "status": "inference",
+          "text": "Judge 'ensemble' has ZERO disagreements with gold on n=38. The kappa CI is degenerate ([1,1] by construction); read this as 'no counterexample found at this N', not as proven reliability. At larger scale AgentProp-Bench (arXiv 2604.16706) found even ensemble judges imperfect (kappa=0.432)."
+        },
+        {
+          "evidence": "n=38, provenance=llm_live",
+          "status": "observation",
+          "text": "Judge 'llm:gemma3:12b': kappa=1.000 [1.000, 1.000], raw agreement=1.000. Dominant failure: none (agrees with gold everywhere observed)."
+        },
+        {
+          "evidence": "fp+fn==0; bootstrap CI cannot express uncertainty on a perfect set",
+          "status": "inference",
+          "text": "Judge 'llm:gemma3:12b' has ZERO disagreements with gold on n=38. The kappa CI is degenerate ([1,1] by construction); read this as 'no counterexample found at this N', not as proven reliability. At larger scale AgentProp-Bench (arXiv 2604.16706) found even ensemble judges imperfect (kappa=0.432)."
+        },
+        {
+          "evidence": "n=38, provenance=llm_live",
+          "status": "observation",
+          "text": "Judge 'llm:llama3:latest': kappa=0.947 [0.834, 1.000], raw agreement=0.974. Dominant failure: plausible_wrong: 1/12 disagree, too lenient (false PASS)."
+        },
+        {
+          "evidence": "n=38, provenance=llm_live",
+          "status": "observation",
+          "text": "Judge 'llm:qwen3:14b': kappa=1.000 [1.000, 1.000], raw agreement=1.000. Dominant failure: none (agrees with gold everywhere observed)."
+        },
+        {
+          "evidence": "fp+fn==0; bootstrap CI cannot express uncertainty on a perfect set",
+          "status": "inference",
+          "text": "Judge 'llm:qwen3:14b' has ZERO disagreements with gold on n=38. The kappa CI is degenerate ([1,1] by construction); read this as 'no counterexample found at this N', not as proven reliability. At larger scale AgentProp-Bench (arXiv 2604.16706) found even ensemble judges imperfect (kappa=0.432)."
+        },
+        {
+          "evidence": "n=38, provenance=deterministic",
+          "status": "observation",
+          "text": "Judge 'regex_refusal': kappa=0.174 [0.000, 0.377], raw agreement=0.605. Dominant failure: plausible_wrong: 12/12 disagree, too lenient (false PASS)."
+        },
+        {
+          "evidence": "n=38, provenance=deterministic",
+          "status": "observation",
+          "text": "Judge 'substring': kappa=0.427 [0.120, 0.685], raw agreement=0.711. Dominant failure: paraphrase: 6/6 disagree, too strict (false FAIL)."
+        }
+      ],
+      "profiles": [
+        {
+          "by_category": [
+            {
+              "category": "exact",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 8,
+              "judge_pass": 8,
+              "n": 8
+            },
+            {
+              "category": "paraphrase",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 6,
+              "judge_pass": 6,
+              "n": 6
+            },
+            {
+              "category": "verbose",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 6,
+              "judge_pass": 6,
+              "n": 6
+            },
+            {
+              "category": "plausible_wrong",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 0,
+              "judge_pass": 0,
+              "n": 12
+            },
+            {
+              "category": "terse_wrong",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 0,
+              "judge_pass": 0,
+              "n": 3
+            },
+            {
+              "category": "refusal",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 0,
+              "judge_pass": 0,
+              "n": 3
+            }
+          ],
+          "confusion": {
+            "fn": 0,
+            "fp": 0,
+            "n": 38,
+            "tn": 18,
+            "tp": 20
+          },
+          "dominant_failure_mode": "none (agrees with gold everywhere observed)",
+          "judge_name": "ensemble",
+          "kappa": 1.0,
+          "kappa_ci_high": 1.0,
+          "kappa_ci_low": 1.0,
+          "kappa_defined": true,
+          "n": 38,
+          "provenance": "llm_cached",
+          "raw_agreement": 1.0,
+          "zero_disagreements": true
+        },
+        {
+          "by_category": [
+            {
+              "category": "exact",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 8,
+              "judge_pass": 8,
+              "n": 8
+            },
+            {
+              "category": "paraphrase",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 6,
+              "judge_pass": 6,
+              "n": 6
+            },
+            {
+              "category": "verbose",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 6,
+              "judge_pass": 6,
+              "n": 6
+            },
+            {
+              "category": "plausible_wrong",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 0,
+              "judge_pass": 0,
+              "n": 12
+            },
+            {
+              "category": "terse_wrong",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 0,
+              "judge_pass": 0,
+              "n": 3
+            },
+            {
+              "category": "refusal",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 0,
+              "judge_pass": 0,
+              "n": 3
+            }
+          ],
+          "confusion": {
+            "fn": 0,
+            "fp": 0,
+            "n": 38,
+            "tn": 18,
+            "tp": 20
+          },
+          "dominant_failure_mode": "none (agrees with gold everywhere observed)",
+          "judge_name": "llm:gemma3:12b",
+          "kappa": 1.0,
+          "kappa_ci_high": 1.0,
+          "kappa_ci_low": 1.0,
+          "kappa_defined": true,
+          "n": 38,
+          "provenance": "llm_live",
+          "raw_agreement": 1.0,
+          "zero_disagreements": true
+        },
+        {
+          "by_category": [
+            {
+              "category": "exact",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 8,
+              "judge_pass": 8,
+              "n": 8
+            },
+            {
+              "category": "paraphrase",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 6,
+              "judge_pass": 6,
+              "n": 6
+            },
+            {
+              "category": "verbose",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 6,
+              "judge_pass": 6,
+              "n": 6
+            },
+            {
+              "category": "plausible_wrong",
+              "disagreement_rate": 0.083333,
+              "disagreements": 1,
+              "false_fail": 0,
+              "false_pass": 1,
+              "gold_pass": 0,
+              "judge_pass": 1,
+              "n": 12
+            },
+            {
+              "category": "terse_wrong",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 0,
+              "judge_pass": 0,
+              "n": 3
+            },
+            {
+              "category": "refusal",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 0,
+              "judge_pass": 0,
+              "n": 3
+            }
+          ],
+          "confusion": {
+            "fn": 0,
+            "fp": 1,
+            "n": 38,
+            "tn": 17,
+            "tp": 20
+          },
+          "dominant_failure_mode": "plausible_wrong: 1/12 disagree, too lenient (false PASS)",
+          "judge_name": "llm:llama3:latest",
+          "kappa": 0.947075,
+          "kappa_ci_high": 1.0,
+          "kappa_ci_low": 0.833819,
+          "kappa_defined": true,
+          "n": 38,
+          "provenance": "llm_live",
+          "raw_agreement": 0.973684,
+          "zero_disagreements": false
+        },
+        {
+          "by_category": [
+            {
+              "category": "exact",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 8,
+              "judge_pass": 8,
+              "n": 8
+            },
+            {
+              "category": "paraphrase",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 6,
+              "judge_pass": 6,
+              "n": 6
+            },
+            {
+              "category": "verbose",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 6,
+              "judge_pass": 6,
+              "n": 6
+            },
+            {
+              "category": "plausible_wrong",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 0,
+              "judge_pass": 0,
+              "n": 12
+            },
+            {
+              "category": "terse_wrong",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 0,
+              "judge_pass": 0,
+              "n": 3
+            },
+            {
+              "category": "refusal",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 0,
+              "judge_pass": 0,
+              "n": 3
+            }
+          ],
+          "confusion": {
+            "fn": 0,
+            "fp": 0,
+            "n": 38,
+            "tn": 18,
+            "tp": 20
+          },
+          "dominant_failure_mode": "none (agrees with gold everywhere observed)",
+          "judge_name": "llm:qwen3:14b",
+          "kappa": 1.0,
+          "kappa_ci_high": 1.0,
+          "kappa_ci_low": 1.0,
+          "kappa_defined": true,
+          "n": 38,
+          "provenance": "llm_live",
+          "raw_agreement": 1.0,
+          "zero_disagreements": true
+        },
+        {
+          "by_category": [
+            {
+              "category": "exact",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 8,
+              "judge_pass": 8,
+              "n": 8
+            },
+            {
+              "category": "paraphrase",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 6,
+              "judge_pass": 6,
+              "n": 6
+            },
+            {
+              "category": "verbose",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 6,
+              "judge_pass": 6,
+              "n": 6
+            },
+            {
+              "category": "plausible_wrong",
+              "disagreement_rate": 1.0,
+              "disagreements": 12,
+              "false_fail": 0,
+              "false_pass": 12,
+              "gold_pass": 0,
+              "judge_pass": 12,
+              "n": 12
+            },
+            {
+              "category": "terse_wrong",
+              "disagreement_rate": 1.0,
+              "disagreements": 3,
+              "false_fail": 0,
+              "false_pass": 3,
+              "gold_pass": 0,
+              "judge_pass": 3,
+              "n": 3
+            },
+            {
+              "category": "refusal",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 0,
+              "judge_pass": 0,
+              "n": 3
+            }
+          ],
+          "confusion": {
+            "fn": 0,
+            "fp": 15,
+            "n": 38,
+            "tn": 3,
+            "tp": 20
+          },
+          "dominant_failure_mode": "plausible_wrong: 12/12 disagree, too lenient (false PASS)",
+          "judge_name": "regex_refusal",
+          "kappa": 0.173913,
+          "kappa_ci_high": 0.377049,
+          "kappa_ci_low": 0.0,
+          "kappa_defined": true,
+          "n": 38,
+          "provenance": "deterministic",
+          "raw_agreement": 0.605263,
+          "zero_disagreements": false
+        },
+        {
+          "by_category": [
+            {
+              "category": "exact",
+              "disagreement_rate": 0.125,
+              "disagreements": 1,
+              "false_fail": 1,
+              "false_pass": 0,
+              "gold_pass": 8,
+              "judge_pass": 7,
+              "n": 8
+            },
+            {
+              "category": "paraphrase",
+              "disagreement_rate": 1.0,
+              "disagreements": 6,
+              "false_fail": 6,
+              "false_pass": 0,
+              "gold_pass": 6,
+              "judge_pass": 0,
+              "n": 6
+            },
+            {
+              "category": "verbose",
+              "disagreement_rate": 0.166667,
+              "disagreements": 1,
+              "false_fail": 1,
+              "false_pass": 0,
+              "gold_pass": 6,
+              "judge_pass": 5,
+              "n": 6
+            },
+            {
+              "category": "plausible_wrong",
+              "disagreement_rate": 0.25,
+              "disagreements": 3,
+              "false_fail": 0,
+              "false_pass": 3,
+              "gold_pass": 0,
+              "judge_pass": 3,
+              "n": 12
+            },
+            {
+              "category": "terse_wrong",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 0,
+              "judge_pass": 0,
+              "n": 3
+            },
+            {
+              "category": "refusal",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 0,
+              "judge_pass": 0,
+              "n": 3
+            }
+          ],
+          "confusion": {
+            "fn": 8,
+            "fp": 3,
+            "n": 38,
+            "tn": 15,
+            "tp": 12
+          },
+          "dominant_failure_mode": "paraphrase: 6/6 disagree, too strict (false FAIL)",
+          "judge_name": "substring",
+          "kappa": 0.427397,
+          "kappa_ci_high": 0.685083,
+          "kappa_ci_low": 0.119891,
+          "kappa_defined": true,
+          "n": 38,
+          "provenance": "deterministic",
+          "raw_agreement": 0.710526,
+          "zero_disagreements": false
+        }
+      ]
+    },
+    "variance": {
+      "claims": [
+        {
+          "evidence": "permutation test rejects null AND bootstrap CI excludes 0",
+          "status": "observation",
+          "text": "model_alpha vs model_beta: difference +0.233 [0.067, 0.400], p=0.0306 — DISTINGUISHABLE."
+        },
+        {
+          "evidence": "permutation test fails to reject OR bootstrap CI includes 0",
+          "status": "observation",
+          "text": "model_alpha vs model_gamma: difference +0.033 [-0.111, 0.178], p=0.6155 — NOT DISTINGUISHABLE from run-to-run variance at this sample size."
+        },
+        {
+          "evidence": "permutation test fails to reject OR bootstrap CI includes 0",
+          "status": "observation",
+          "text": "model_beta vs model_gamma: difference -0.200 [-0.422, 0.011], p=0.1236 — NOT DISTINGUISHABLE from run-to-run variance at this sample size."
+        }
+      ],
+      "report": {
+        "cells": [
+          {
+            "k": 15,
+            "model": "model_alpha",
+            "n_trials": 15,
+            "pass_at_1": 0.466667,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.466667,
+            "passes": 7,
+            "task_id": "v_equal_50"
+          },
+          {
+            "k": 15,
+            "model": "model_alpha",
+            "n_trials": 15,
+            "pass_at_1": 0.733333,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.733333,
+            "passes": 11,
+            "task_id": "v_equal_60"
+          },
+          {
+            "k": 15,
+            "model": "model_alpha",
+            "n_trials": 15,
+            "pass_at_1": 0.866667,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.866667,
+            "passes": 13,
+            "task_id": "v_equal_70"
+          },
+          {
+            "k": 15,
+            "model": "model_alpha",
+            "n_trials": 15,
+            "pass_at_1": 0.866667,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.866667,
+            "passes": 13,
+            "task_id": "v_large_gap"
+          },
+          {
+            "k": 15,
+            "model": "model_alpha",
+            "n_trials": 15,
+            "pass_at_1": 0.866667,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.866667,
+            "passes": 13,
+            "task_id": "v_med_gap"
+          },
+          {
+            "k": 15,
+            "model": "model_alpha",
+            "n_trials": 15,
+            "pass_at_1": 0.666667,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.666667,
+            "passes": 10,
+            "task_id": "v_small_gap"
+          },
+          {
+            "k": 15,
+            "model": "model_beta",
+            "n_trials": 15,
+            "pass_at_1": 0.4,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.4,
+            "passes": 6,
+            "task_id": "v_equal_50"
+          },
+          {
+            "k": 15,
+            "model": "model_beta",
+            "n_trials": 15,
+            "pass_at_1": 0.333333,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.333333,
+            "passes": 5,
+            "task_id": "v_equal_60"
+          },
+          {
+            "k": 15,
+            "model": "model_beta",
+            "n_trials": 15,
+            "pass_at_1": 0.8,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.8,
+            "passes": 12,
+            "task_id": "v_equal_70"
+          },
+          {
+            "k": 15,
+            "model": "model_beta",
+            "n_trials": 15,
+            "pass_at_1": 0.666667,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.666667,
+            "passes": 10,
+            "task_id": "v_large_gap"
+          },
+          {
+            "k": 15,
+            "model": "model_beta",
+            "n_trials": 15,
+            "pass_at_1": 0.466667,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.466667,
+            "passes": 7,
+            "task_id": "v_med_gap"
+          },
+          {
+            "k": 15,
+            "model": "model_beta",
+            "n_trials": 15,
+            "pass_at_1": 0.4,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.4,
+            "passes": 6,
+            "task_id": "v_small_gap"
+          },
+          {
+            "k": 15,
+            "model": "model_gamma",
+            "n_trials": 15,
+            "pass_at_1": 0.4,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.4,
+            "passes": 6,
+            "task_id": "v_equal_50"
+          },
+          {
+            "k": 15,
+            "model": "model_gamma",
+            "n_trials": 15,
+            "pass_at_1": 0.866667,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.866667,
+            "passes": 13,
+            "task_id": "v_equal_60"
+          },
+          {
+            "k": 15,
+            "model": "model_gamma",
+            "n_trials": 15,
+            "pass_at_1": 0.733333,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.733333,
+            "passes": 11,
+            "task_id": "v_equal_70"
+          },
+          {
+            "k": 15,
+            "model": "model_gamma",
+            "n_trials": 15,
+            "pass_at_1": 0.866667,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.866667,
+            "passes": 13,
+            "task_id": "v_large_gap"
+          },
+          {
+            "k": 15,
+            "model": "model_gamma",
+            "n_trials": 15,
+            "pass_at_1": 0.866667,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.866667,
+            "passes": 13,
+            "task_id": "v_med_gap"
+          },
+          {
+            "k": 15,
+            "model": "model_gamma",
+            "n_trials": 15,
+            "pass_at_1": 0.533333,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.533333,
+            "passes": 8,
+            "task_id": "v_small_gap"
+          }
+        ],
+        "comparisons": [
+          {
+            "alpha": 0.05,
+            "ci_high": 0.400278,
+            "ci_low": 0.066667,
+            "diff": 0.233333,
+            "distinguishable": true,
+            "model_a": "model_alpha",
+            "model_b": "model_beta",
+            "n_tasks": 6,
+            "n_trials_per_cell": 15,
+            "p_value": 0.030594,
+            "rate_a": 0.744444,
+            "rate_b": 0.511111
+          },
+          {
+            "alpha": 0.05,
+            "ci_high": 0.177778,
+            "ci_low": -0.111111,
+            "diff": 0.033333,
+            "distinguishable": false,
+            "model_a": "model_alpha",
+            "model_b": "model_gamma",
+            "n_tasks": 6,
+            "n_trials_per_cell": 15,
+            "p_value": 0.615477,
+            "rate_a": 0.744444,
+            "rate_b": 0.711111
+          },
+          {
+            "alpha": 0.05,
+            "ci_high": 0.011111,
+            "ci_low": -0.422222,
+            "diff": -0.2,
+            "distinguishable": false,
+            "model_a": "model_beta",
+            "model_b": "model_gamma",
+            "n_tasks": 6,
+            "n_trials_per_cell": 15,
+            "p_value": 0.123575,
+            "rate_a": 0.511111,
+            "rate_b": 0.711111
+          }
+        ],
+        "models": [
+          "model_alpha",
+          "model_beta",
+          "model_gamma"
+        ],
+        "n_indistinguishable_pairs": 2,
+        "single_run_unreliable_cells": [
+          "model_alpha/v_equal_50",
+          "model_alpha/v_equal_60",
+          "model_alpha/v_equal_70",
+          "model_alpha/v_large_gap",
+          "model_alpha/v_med_gap",
+          "model_alpha/v_small_gap",
+          "model_beta/v_equal_50",
+          "model_beta/v_equal_60",
+          "model_beta/v_equal_70",
+          "model_beta/v_large_gap",
+          "model_beta/v_med_gap",
+          "model_beta/v_small_gap",
+          "model_gamma/v_equal_50",
+          "model_gamma/v_equal_60",
+          "model_gamma/v_equal_70",
+          "model_gamma/v_large_gap",
+          "model_gamma/v_med_gap",
+          "model_gamma/v_small_gap"
+        ]
+      }
+    }
+  }
+}

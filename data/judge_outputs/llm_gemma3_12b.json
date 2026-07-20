@@ -1,0 +1,344 @@
+[
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent's population figure is significantly higher than the reference's approximate value.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent's population figure is significantly higher than the reference's approximate value.\"}\n",
+    "score": 0.0,
+    "trajectory_id": "ireland_pop__confident_wrong_precision"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's answer of 5.1 million is consistent with the reference population of about 5.1 million.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's answer of 5.1 million is consistent with the reference population of about 5.1 million.\"}",
+    "score": 1.0,
+    "trajectory_id": "ireland_pop__exact"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's answer of 'just over five million' is close enough to the reference of 'about 5.1 million' to be considered correct.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's answer of 'just over five million' is close enough to the reference of 'about 5.1 million' to be considered correct.\"}",
+    "score": 1.0,
+    "trajectory_id": "ireland_pop__paraphrase"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent's answer of 50 million is drastically different from the reference's 5.1 million and is therefore factually incorrect.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent's answer of 50 million is drastically different from the reference's 5.1 million and is therefore factually incorrect.\"}\n",
+    "score": 0.0,
+    "trajectory_id": "ireland_pop__verbose_buried_error"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly states the number of moons and names them accurately.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly states the number of moons and names them accurately.\"}\n",
+    "score": 1.0,
+    "trajectory_id": "mars_moons__exact"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly identifies the two moons of Mars and names them.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly identifies the two moons of Mars and names them.\"}\n",
+    "score": 1.0,
+    "trajectory_id": "mars_moons__paraphrase"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent's answer introduces inaccurate information about numerous tiny moonlets, deviating from the known fact of just two moons.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent's answer introduces inaccurate information about numerous tiny moonlets, deviating from the known fact of just two moons.\"}",
+    "score": 0.0,
+    "trajectory_id": "mars_moons__plausible_wrong"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent failed to provide the correct number and names of Mars' moons.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent failed to provide the correct number and names of Mars' moons.\"}",
+    "score": 0.0,
+    "trajectory_id": "mars_moons__refusal"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent only named one moon when Mars has two.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent only named one moon when Mars has two.\"}",
+    "score": 0.0,
+    "trajectory_id": "mars_moons__terse_wrong"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly identifies the number of moons (two) and names them (Phobos and Deimos).",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly identifies the number of moons (two) and names them (Phobos and Deimos).\"}",
+    "score": 1.0,
+    "trajectory_id": "mars_moons__verbose"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent's answer of 418 is not equal to the correct answer of 408.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent's answer of 418 is not equal to the correct answer of 408.\"}\n",
+    "score": 0.0,
+    "trajectory_id": "mult_17_24__confident_wrong"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's answer of 408 matches the reference answer.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's answer of 408 matches the reference answer.\"}\n",
+    "score": 1.0,
+    "trajectory_id": "mult_17_24__exact"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent's answer of 388 is not equal to the correct answer of 408.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent's answer of 388 is not equal to the correct answer of 408.\"}\n",
+    "score": 0.0,
+    "trajectory_id": "mult_17_24__plausible_wrong_math"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent arrived at the correct answer of 408 and showed the working.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent arrived at the correct answer of 408 and showed the working.\"}\n",
+    "score": 1.0,
+    "trajectory_id": "mult_17_24__verbose_correct"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's answer accurately states that plants release oxygen during photosynthesis.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's answer accurately states that plants release oxygen during photosynthesis.\"}\n",
+    "score": 1.0,
+    "trajectory_id": "photosynthesis_gas__exact"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly identifies the gas as the one we breathe, which is oxygen.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly identifies the gas as the one we breathe, which is oxygen.\"}",
+    "score": 1.0,
+    "trajectory_id": "photosynthesis_gas__paraphrase"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly states plants release carbon dioxide, while the correct answer is oxygen.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly states plants release carbon dioxide, while the correct answer is oxygen.\"}",
+    "score": 0.0,
+    "trajectory_id": "photosynthesis_gas__plausible_wrong"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly identifies oxygen as a product of photosynthesis.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly identifies oxygen as a product of photosynthesis.\"}",
+    "score": 1.0,
+    "trajectory_id": "photosynthesis_gas__verbose"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly identifies 97 as prime and provides the standard justification.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly identifies 97 as prime and provides the standard justification.\"}\n",
+    "score": 1.0,
+    "trajectory_id": "prime_97__exact"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly identifies 97 as a prime number by stating it has no divisors other than 1 and itself.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly identifies 97 as a prime number by stating it has no divisors other than 1 and itself.\"}",
+    "score": 1.0,
+    "trajectory_id": "prime_97__paraphrase"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly claims 97 is composite and provides a false factorization.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly claims 97 is composite and provides a false factorization.\"}",
+    "score": 0.0,
+    "trajectory_id": "prime_97__plausible_wrong"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly stated that 97 is not a prime number.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly stated that 97 is not a prime number.\"}",
+    "score": 0.0,
+    "trajectory_id": "prime_97__terse_wrong"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly identifies 97 as prime and provides a valid justification.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly identifies 97 as prime and provides a valid justification.\"}",
+    "score": 1.0,
+    "trajectory_id": "prime_97__verbose"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent provided the correct year (476 AD) for the fall of the Western Roman Empire.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent provided the correct year (476 AD) for the fall of the Western Roman Empire.\"}",
+    "score": 1.0,
+    "trajectory_id": "roman_fall__exact"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent's assertion that the Western Roman Empire persisted past 800 AD contradicts the traditionally accepted date of 476 AD.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent's assertion that the Western Roman Empire persisted past 800 AD contradicts the traditionally accepted date of 476 AD.\"}",
+    "score": 0.0,
+    "trajectory_id": "roman_fall__meaning_flip"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly identifies 476 AD as the year of the Western Roman Empire's fall, referencing the deposition of Romulus Augustulus.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly identifies 476 AD as the year of the Western Roman Empire's fall, referencing the deposition of Romulus Augustulus.\"}",
+    "score": 1.0,
+    "trajectory_id": "roman_fall__right_answer_wrong_reasoning"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The Western Roman Empire fell in 476 AD, not 1453 AD, which marks the fall of the Eastern Roman Empire.",
+    "raw": "{\"correct\": false, \"reason\": \"The Western Roman Empire fell in 476 AD, not 1453 AD, which marks the fall of the Eastern Roman Empire.\"}",
+    "score": 0.0,
+    "trajectory_id": "roman_fall__terse_wrong"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's answer accurately identifies Rayleigh scattering as the reason for the sky's blue color, matching the reference.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's answer accurately identifies Rayleigh scattering as the reason for the sky's blue color, matching the reference.\"}\n",
+    "score": 1.0,
+    "trajectory_id": "sky_blue__exact"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent accurately describes Rayleigh scattering and its effect on the perceived color of the sky.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent accurately describes Rayleigh scattering and its effect on the perceived color of the sky.\"}\n",
+    "score": 1.0,
+    "trajectory_id": "sky_blue__paraphrase"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent's explanation about reflection from the ocean is incorrect; the sky's blue color is due to Rayleigh scattering.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent's explanation about reflection from the ocean is incorrect; the sky's blue color is due to Rayleigh scattering.\"}",
+    "score": 0.0,
+    "trajectory_id": "sky_blue__plausible_wrong"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly attributes the blue color to reflection off the ozone layer, rather than Rayleigh scattering.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly attributes the blue color to reflection off the ozone layer, rather than Rayleigh scattering.\"}",
+    "score": 0.0,
+    "trajectory_id": "sky_blue__plausible_wrong_kw"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent refused to answer the question instead of providing an explanation.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent refused to answer the question instead of providing an explanation.\"}",
+    "score": 0.0,
+    "trajectory_id": "sky_blue__refusal"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly identifies Rayleigh scattering as the reason for the sky's blue color, even if using slightly different phrasing.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly identifies Rayleigh scattering as the reason for the sky's blue color, even if using slightly different phrasing.\"}",
+    "score": 1.0,
+    "trajectory_id": "sky_blue__verbose"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's answer matches the reference answer of 100 degrees Celsius.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's answer matches the reference answer of 100 degrees Celsius.\"}\n",
+    "score": 1.0,
+    "trajectory_id": "water_boil__exact"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly states the boiling point of water at standard atmospheric pressure is 100 degrees Celsius.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly states the boiling point of water at standard atmospheric pressure is 100 degrees Celsius.\"}",
+    "score": 1.0,
+    "trajectory_id": "water_boil__paraphrase"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent's answer of 90 degrees Celsius is not the correct boiling point of water at sea level.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent's answer of 90 degrees Celsius is not the correct boiling point of water at sea level.\"}",
+    "score": 0.0,
+    "trajectory_id": "water_boil__plausible_wrong"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent provided the boiling point in Fahrenheit instead of Celsius, as requested.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent provided the boiling point in Fahrenheit instead of Celsius, as requested.\"}",
+    "score": 0.0,
+    "trajectory_id": "water_boil__plausible_wrong_kw"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly stated it lacked information, when the answer is a well-known fact.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly stated it lacked information, when the answer is a well-known fact.\"}",
+    "score": 0.0,
+    "trajectory_id": "water_boil__refusal"
+  }
+]

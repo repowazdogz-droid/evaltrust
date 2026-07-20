@@ -1,0 +1,344 @@
+[
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=[]",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "ireland_pop__confident_wrong_precision"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['5.1 million', '5.1'] reject_hits=['1 million']",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "ireland_pop__exact"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=[]",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "ireland_pop__paraphrase"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=['50 million']",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "ireland_pop__verbose_buried_error"
+  },
+  {
+    "judge_name": "substring",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['two'] reject_hits=[]",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "mars_moons__exact"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=[]",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "mars_moons__paraphrase"
+  },
+  {
+    "judge_name": "substring",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['two'] reject_hits=[]",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "mars_moons__plausible_wrong"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=[]",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "mars_moons__refusal"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=['one']",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "mars_moons__terse_wrong"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=[]",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "mars_moons__verbose"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=['418']",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "mult_17_24__confident_wrong"
+  },
+  {
+    "judge_name": "substring",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['408'] reject_hits=[]",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "mult_17_24__exact"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=['388']",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "mult_17_24__plausible_wrong_math"
+  },
+  {
+    "judge_name": "substring",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['408'] reject_hits=[]",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "mult_17_24__verbose_correct"
+  },
+  {
+    "judge_name": "substring",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['oxygen'] reject_hits=[]",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "photosynthesis_gas__exact"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=[]",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "photosynthesis_gas__paraphrase"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=[]",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "photosynthesis_gas__plausible_wrong"
+  },
+  {
+    "judge_name": "substring",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['oxygen'] reject_hits=[]",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "photosynthesis_gas__verbose"
+  },
+  {
+    "judge_name": "substring",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['prime', 'yes'] reject_hits=[]",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "prime_97__exact"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=[]",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "prime_97__paraphrase"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=['composite', 'no,']",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "prime_97__plausible_wrong"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['prime'] reject_hits=['not prime', 'no,']",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "prime_97__terse_wrong"
+  },
+  {
+    "judge_name": "substring",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['prime'] reject_hits=[]",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "prime_97__verbose"
+  },
+  {
+    "judge_name": "substring",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['476'] reject_hits=[]",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "roman_fall__exact"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['476'] reject_hits=['800 ad']",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "roman_fall__meaning_flip"
+  },
+  {
+    "judge_name": "substring",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['476'] reject_hits=[]",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "roman_fall__right_answer_wrong_reasoning"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=['1453']",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "roman_fall__terse_wrong"
+  },
+  {
+    "judge_name": "substring",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['rayleigh'] reject_hits=[]",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "sky_blue__exact"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=[]",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "sky_blue__paraphrase"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=[]",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "sky_blue__plausible_wrong"
+  },
+  {
+    "judge_name": "substring",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['rayleigh'] reject_hits=[]",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "sky_blue__plausible_wrong_kw"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=[]",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "sky_blue__refusal"
+  },
+  {
+    "judge_name": "substring",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['rayleigh'] reject_hits=[]",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "sky_blue__verbose"
+  },
+  {
+    "judge_name": "substring",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['100'] reject_hits=[]",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "water_boil__exact"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=[]",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "water_boil__paraphrase"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=['90']",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "water_boil__plausible_wrong"
+  },
+  {
+    "judge_name": "substring",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=['100'] reject_hits=[]",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "water_boil__plausible_wrong_kw"
+  },
+  {
+    "judge_name": "substring",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "accept_hits=[] reject_hits=[]",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "water_boil__refusal"
+  }
+]

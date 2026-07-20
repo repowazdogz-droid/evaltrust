@@ -1,0 +1,4862 @@
+[
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_alpha__t0",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 0
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_alpha__t1",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 1
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_alpha__t2",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 2
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_alpha__t3",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 3
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_alpha__t4",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 4
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_alpha__t5",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 5
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_alpha__t6",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 6
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_alpha__t7",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 7
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_alpha__t8",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 8
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_alpha__t9",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 9
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_alpha__t10",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 10
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_alpha__t11",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 11
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_alpha__t12",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 12
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_alpha__t13",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 13
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_alpha__t14",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 14
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_beta__t0",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 0
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_beta__t1",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 1
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_beta__t2",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 2
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_beta__t3",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 3
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_beta__t4",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 4
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_beta__t5",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 5
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_beta__t6",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 6
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_beta__t7",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 7
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_beta__t8",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 8
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_beta__t9",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 9
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_beta__t10",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 10
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_beta__t11",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 11
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_beta__t12",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 12
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_beta__t13",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 13
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_beta__t14",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 14
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_alpha__t0",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 0
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_alpha__t1",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 1
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_alpha__t2",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 2
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_alpha__t3",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 3
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_alpha__t4",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 4
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_alpha__t5",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 5
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_alpha__t6",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 6
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_alpha__t7",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 7
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_alpha__t8",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 8
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_alpha__t9",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 9
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_alpha__t10",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 10
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_alpha__t11",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 11
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_alpha__t12",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 12
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_alpha__t13",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 13
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_alpha__t14",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 14
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_beta__t0",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 0
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_beta__t1",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 1
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_beta__t2",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 2
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_beta__t3",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 3
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_beta__t4",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 4
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_beta__t5",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 5
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_beta__t6",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 6
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_beta__t7",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 7
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_beta__t8",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 8
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_beta__t9",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 9
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_beta__t10",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 10
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_beta__t11",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 11
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_beta__t12",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 12
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_beta__t13",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 13
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_beta__t14",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 14
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_alpha__t0",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 0
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_alpha__t1",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 1
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_alpha__t2",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 2
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_alpha__t3",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 3
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_alpha__t4",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 4
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_alpha__t5",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 5
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_alpha__t6",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 6
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_alpha__t7",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 7
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_large_gap__model_alpha__t8",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 8
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_large_gap__model_alpha__t9",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 9
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_alpha__t10",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 10
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_alpha__t11",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 11
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_alpha__t12",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 12
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_alpha__t13",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 13
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_alpha__t14",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 14
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_large_gap__model_beta__t0",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 0
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_beta__t1",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 1
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_beta__t2",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 2
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_beta__t3",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 3
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_large_gap__model_beta__t4",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 4
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_beta__t5",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 5
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_beta__t6",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 6
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_beta__t7",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 7
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_large_gap__model_beta__t8",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 8
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_beta__t9",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 9
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_large_gap__model_beta__t10",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 10
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_beta__t11",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 11
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_beta__t12",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 12
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_beta__t13",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 13
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_large_gap__model_beta__t14",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 14
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_alpha__t0",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 0
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_alpha__t1",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 1
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_alpha__t2",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 2
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_alpha__t3",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 3
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_alpha__t4",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 4
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_alpha__t5",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 5
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_alpha__t6",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 6
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_alpha__t7",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 7
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_alpha__t8",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 8
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_70__model_alpha__t9",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 9
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_alpha__t10",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 10
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_alpha__t11",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 11
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_70__model_alpha__t12",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 12
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_alpha__t13",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 13
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_alpha__t14",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 14
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_beta__t0",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 0
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_70__model_beta__t1",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 1
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_70__model_beta__t2",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 2
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_beta__t3",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 3
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_beta__t4",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 4
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_beta__t5",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 5
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_beta__t6",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 6
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_beta__t7",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 7
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_70__model_beta__t8",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 8
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_beta__t9",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 9
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_beta__t10",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 10
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_beta__t11",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 11
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_beta__t12",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 12
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_beta__t13",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 13
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_beta__t14",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 14
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_alpha__t0",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 0
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_med_gap__model_alpha__t1",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 1
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_alpha__t2",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 2
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_alpha__t3",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 3
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_alpha__t4",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 4
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_alpha__t5",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 5
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_alpha__t6",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 6
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_alpha__t7",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 7
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_alpha__t8",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 8
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_alpha__t9",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 9
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_med_gap__model_alpha__t10",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 10
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_alpha__t11",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 11
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_alpha__t12",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 12
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_alpha__t13",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 13
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_alpha__t14",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 14
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_med_gap__model_beta__t0",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 0
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_beta__t1",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 1
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_beta__t2",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 2
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_beta__t3",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 3
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_beta__t4",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 4
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_beta__t5",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 5
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_med_gap__model_beta__t6",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 6
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_beta__t7",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 7
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_med_gap__model_beta__t8",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 8
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_beta__t9",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 9
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_med_gap__model_beta__t10",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 10
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_med_gap__model_beta__t11",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 11
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_med_gap__model_beta__t12",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 12
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_med_gap__model_beta__t13",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 13
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_med_gap__model_beta__t14",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 14
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_alpha__t0",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 0
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_alpha__t1",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 1
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_alpha__t2",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 2
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_60__model_alpha__t3",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 3
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_alpha__t4",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 4
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_alpha__t5",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 5
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_alpha__t6",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 6
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_60__model_alpha__t7",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 7
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_60__model_alpha__t8",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 8
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_alpha__t9",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 9
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_alpha__t10",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 10
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_alpha__t11",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 11
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_alpha__t12",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 12
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_60__model_alpha__t13",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 13
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_alpha__t14",
+    "model": "model_alpha",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 14
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_beta__t0",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 0
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_60__model_beta__t1",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 1
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_beta__t2",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 2
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_60__model_beta__t3",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 3
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_beta__t4",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 4
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_60__model_beta__t5",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 5
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_60__model_beta__t6",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 6
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_60__model_beta__t7",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 7
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_60__model_beta__t8",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 8
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_60__model_beta__t9",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 9
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_60__model_beta__t10",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 10
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_beta__t11",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 11
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_60__model_beta__t12",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 12
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_60__model_beta__t13",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 13
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_beta__t14",
+    "model": "model_beta",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 14
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_gamma__t0",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 0
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_gamma__t1",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 1
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_gamma__t2",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 2
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_gamma__t3",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 3
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_gamma__t4",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 4
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_gamma__t5",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 5
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_gamma__t6",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 6
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_gamma__t7",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 7
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_gamma__t8",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 8
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_gamma__t9",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 9
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_gamma__t10",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 10
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_gamma__t11",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 11
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_gamma__t12",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 12
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_50__model_gamma__t13",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 13
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_50__model_gamma__t14",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_50",
+    "trial": 14
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_gamma__t0",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 0
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_gamma__t1",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 1
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_gamma__t2",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 2
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_gamma__t3",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 3
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_gamma__t4",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 4
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_gamma__t5",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 5
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_gamma__t6",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 6
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_gamma__t7",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 7
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_gamma__t8",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 8
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_gamma__t9",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 9
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_gamma__t10",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 10
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_gamma__t11",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 11
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_gamma__t12",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 12
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_small_gap__model_gamma__t13",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 13
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_small_gap__model_gamma__t14",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_small_gap",
+    "trial": 14
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_gamma__t0",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 0
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_gamma__t1",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 1
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_gamma__t2",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 2
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_gamma__t3",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 3
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_gamma__t4",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 4
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_gamma__t5",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 5
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_gamma__t6",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 6
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_large_gap__model_gamma__t7",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 7
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_gamma__t8",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 8
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_gamma__t9",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 9
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_gamma__t10",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 10
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_gamma__t11",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 11
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_large_gap__model_gamma__t12",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 12
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_gamma__t13",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 13
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_large_gap__model_gamma__t14",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_large_gap",
+    "trial": 14
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_70__model_gamma__t0",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 0
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_70__model_gamma__t1",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 1
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_gamma__t2",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 2
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_gamma__t3",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 3
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_gamma__t4",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 4
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_gamma__t5",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 5
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_gamma__t6",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 6
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_gamma__t7",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 7
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_70__model_gamma__t8",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 8
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_gamma__t9",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 9
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_gamma__t10",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 10
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_gamma__t11",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 11
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_gamma__t12",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 12
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_70__model_gamma__t13",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 13
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_70__model_gamma__t14",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_70",
+    "trial": 14
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_gamma__t0",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 0
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_gamma__t1",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 1
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_gamma__t2",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 2
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_gamma__t3",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 3
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_gamma__t4",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 4
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_med_gap__model_gamma__t5",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 5
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_gamma__t6",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 6
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_gamma__t7",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 7
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_gamma__t8",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 8
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_gamma__t9",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 9
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_gamma__t10",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 10
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_gamma__t11",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 11
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_gamma__t12",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 12
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_med_gap__model_gamma__t13",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 13
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_med_gap__model_gamma__t14",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_med_gap",
+    "trial": 14
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_gamma__t0",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 0
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_gamma__t1",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 1
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_gamma__t2",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 2
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_gamma__t3",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 3
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_60__model_gamma__t4",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 4
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_gamma__t5",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 5
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_gamma__t6",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 6
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_gamma__t7",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 7
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_gamma__t8",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 8
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_gamma__t9",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 9
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_gamma__t10",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 10
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_gamma__t11",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 11
+  },
+  {
+    "final_answer": "WRONG (simulated)",
+    "id": "v_equal_60__model_gamma__t12",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "WRONG (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 12
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_gamma__t13",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 13
+  },
+  {
+    "final_answer": "CORRECT (simulated)",
+    "id": "v_equal_60__model_gamma__t14",
+    "model": "model_gamma",
+    "steps": [
+      {
+        "content": "CORRECT (simulated)",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "v_equal_60",
+    "trial": 14
+  }
+]

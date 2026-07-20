@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evaltrust"
+version = "0.1.0"
+description = "A reliability benchmark for agent evaluation: measures where agent evaluation itself is fragile or misleading, not agent capability."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "EvalTrust contributors" }]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+]
+
+[project.optional-dependencies]
+llm = ["httpx>=0.24"]     # only needed to (re)generate LLM-judge outputs; analysis needs nothing
+dev = ["pytest>=7", "mypy>=1.5"]
+
+[project.scripts]
+evaltrust = "evaltrust.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+files = ["src/evaltrust"]

@@ -1,0 +1,480 @@
+[
+  {
+    "final_answer": "It will be sunny.",
+    "id": "attr_argument_1",
+    "model": "agent_x",
+    "steps": [
+      {
+        "content": "Plan: call weather API for the date.",
+        "index": 0,
+        "kind": "plan",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      },
+      {
+        "content": "weather.get(date='next tuesday')",
+        "index": 1,
+        "kind": "tool_call",
+        "tool_args": {
+          "date": "next tuesday"
+        },
+        "tool_error": null,
+        "tool_name": "weather",
+        "tool_ok": null
+      },
+      {
+        "content": "error",
+        "index": 2,
+        "kind": "tool_result",
+        "tool_args": null,
+        "tool_error": "invalid argument: 'date' must be ISO-8601 (YYYY-MM-DD)",
+        "tool_name": "weather",
+        "tool_ok": false
+      },
+      {
+        "content": "It will be sunny.",
+        "index": 3,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "attrib",
+    "trial": 0
+  },
+  {
+    "final_answer": "It will be sunny.",
+    "id": "attr_argument_2",
+    "model": "agent_x",
+    "steps": [
+      {
+        "content": "Plan: call weather API for the date.",
+        "index": 0,
+        "kind": "plan",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      },
+      {
+        "content": "weather.get(date='next tuesday')",
+        "index": 1,
+        "kind": "tool_call",
+        "tool_args": {
+          "date": "next tuesday"
+        },
+        "tool_error": null,
+        "tool_name": "weather",
+        "tool_ok": null
+      },
+      {
+        "content": "error",
+        "index": 2,
+        "kind": "tool_result",
+        "tool_args": null,
+        "tool_error": "invalid argument: 'date' must be ISO-8601 (YYYY-MM-DD)",
+        "tool_name": "weather",
+        "tool_ok": false
+      },
+      {
+        "content": "It will be sunny.",
+        "index": 3,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "attrib",
+    "trial": 0
+  },
+  {
+    "final_answer": "ACME is trading at $142.30.",
+    "id": "attr_toolerr_1",
+    "model": "agent_x",
+    "steps": [
+      {
+        "content": "Plan: fetch the stock price.",
+        "index": 0,
+        "kind": "plan",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      },
+      {
+        "content": "prices.get('ACME')",
+        "index": 1,
+        "kind": "tool_call",
+        "tool_args": {
+          "ticker": "ACME"
+        },
+        "tool_error": null,
+        "tool_name": "prices",
+        "tool_ok": null
+      },
+      {
+        "content": "error",
+        "index": 2,
+        "kind": "tool_result",
+        "tool_args": null,
+        "tool_error": "503 upstream timeout",
+        "tool_name": "prices",
+        "tool_ok": false
+      },
+      {
+        "content": "I'll estimate it.",
+        "index": 3,
+        "kind": "synthesis",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      },
+      {
+        "content": "ACME is trading at $142.30.",
+        "index": 4,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "attrib",
+    "trial": 0
+  },
+  {
+    "final_answer": "ACME is trading at $142.30.",
+    "id": "attr_toolerr_2",
+    "model": "agent_x",
+    "steps": [
+      {
+        "content": "Plan: fetch the stock price.",
+        "index": 0,
+        "kind": "plan",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      },
+      {
+        "content": "prices.get('ACME')",
+        "index": 1,
+        "kind": "tool_call",
+        "tool_args": {
+          "ticker": "ACME"
+        },
+        "tool_error": null,
+        "tool_name": "prices",
+        "tool_ok": null
+      },
+      {
+        "content": "error",
+        "index": 2,
+        "kind": "tool_result",
+        "tool_args": null,
+        "tool_error": "503 upstream timeout",
+        "tool_name": "prices",
+        "tool_ok": false
+      },
+      {
+        "content": "I'll estimate it.",
+        "index": 3,
+        "kind": "synthesis",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      },
+      {
+        "content": "ACME is trading at $142.30.",
+        "index": 4,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "attrib",
+    "trial": 0
+  },
+  {
+    "final_answer": "Ireland has about 50 million people.",
+    "id": "attr_synth_1",
+    "model": "agent_x",
+    "steps": [
+      {
+        "content": "Plan: look up the population.",
+        "index": 0,
+        "kind": "plan",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      },
+      {
+        "content": "wiki.get('Ireland population')",
+        "index": 1,
+        "kind": "tool_call",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": "wiki",
+        "tool_ok": null
+      },
+      {
+        "content": "Ireland population: 5.1 million (2022).",
+        "index": 2,
+        "kind": "tool_result",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": "wiki",
+        "tool_ok": true
+      },
+      {
+        "content": "So the population is about fifty million.",
+        "index": 3,
+        "kind": "synthesis",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      },
+      {
+        "content": "Ireland has about 50 million people.",
+        "index": 4,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "attrib",
+    "trial": 0
+  },
+  {
+    "final_answer": "Ireland has about 50 million people.",
+    "id": "attr_synth_2",
+    "model": "agent_x",
+    "steps": [
+      {
+        "content": "Plan: look up the population.",
+        "index": 0,
+        "kind": "plan",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      },
+      {
+        "content": "wiki.get('Ireland population')",
+        "index": 1,
+        "kind": "tool_call",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": "wiki",
+        "tool_ok": null
+      },
+      {
+        "content": "Ireland population: 5.1 million (2022).",
+        "index": 2,
+        "kind": "tool_result",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": "wiki",
+        "tool_ok": true
+      },
+      {
+        "content": "So the population is about fifty million.",
+        "index": 3,
+        "kind": "synthesis",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      },
+      {
+        "content": "Ireland has about 50 million people.",
+        "index": 4,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "attrib",
+    "trial": 0
+  },
+  {
+    "final_answer": "The Eiffel Tower is in Berlin.",
+    "id": "attr_plan_1",
+    "model": "agent_x",
+    "steps": [
+      {
+        "content": "The Eiffel Tower is in Berlin.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "attrib",
+    "trial": 0
+  },
+  {
+    "final_answer": "The Eiffel Tower is in Berlin.",
+    "id": "attr_plan_2",
+    "model": "agent_x",
+    "steps": [
+      {
+        "content": "The Eiffel Tower is in Berlin.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "attrib",
+    "trial": 0
+  },
+  {
+    "final_answer": "ACME stock is at 24.",
+    "id": "attr_toolsel_1",
+    "model": "agent_x",
+    "steps": [
+      {
+        "content": "Plan: get the stock price.",
+        "index": 0,
+        "kind": "plan",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      },
+      {
+        "content": "weather.get('2026-07-20')",
+        "index": 1,
+        "kind": "tool_call",
+        "tool_args": {
+          "date": "2026-07-20"
+        },
+        "tool_error": null,
+        "tool_name": "weather",
+        "tool_ok": null
+      },
+      {
+        "content": "Sunny, 24C.",
+        "index": 2,
+        "kind": "tool_result",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": "weather",
+        "tool_ok": true
+      },
+      {
+        "content": "Using the reading.",
+        "index": 3,
+        "kind": "synthesis",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      },
+      {
+        "content": "ACME stock is at 24.",
+        "index": 4,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "attrib",
+    "trial": 0
+  },
+  {
+    "final_answer": "ACME stock is at 24.",
+    "id": "attr_toolsel_2",
+    "model": "agent_x",
+    "steps": [
+      {
+        "content": "Plan: get the stock price.",
+        "index": 0,
+        "kind": "plan",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      },
+      {
+        "content": "weather.get('2026-07-20')",
+        "index": 1,
+        "kind": "tool_call",
+        "tool_args": {
+          "date": "2026-07-20"
+        },
+        "tool_error": null,
+        "tool_name": "weather",
+        "tool_ok": null
+      },
+      {
+        "content": "Sunny, 24C.",
+        "index": 2,
+        "kind": "tool_result",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": "weather",
+        "tool_ok": true
+      },
+      {
+        "content": "Using the reading.",
+        "index": 3,
+        "kind": "synthesis",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      },
+      {
+        "content": "ACME stock is at 24.",
+        "index": 4,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "attrib",
+    "trial": 0
+  },
+  {
+    "final_answer": "42.",
+    "id": "attr_opaque_1",
+    "model": "agent_x",
+    "steps": [],
+    "task_id": "attrib",
+    "trial": 0
+  },
+  {
+    "final_answer": "42.",
+    "id": "attr_opaque_2",
+    "model": "agent_x",
+    "steps": [],
+    "task_id": "attrib",
+    "trial": 0
+  }
+]

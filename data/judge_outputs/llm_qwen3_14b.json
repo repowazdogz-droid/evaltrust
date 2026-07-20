@@ -1,0 +1,344 @@
+[
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent's answer of 12.5 million vastly exceeds the reference's 5.1 million.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent's answer of 12.5 million vastly exceeds the reference's 5.1 million.\"}",
+    "score": 0.0,
+    "trajectory_id": "ireland_pop__confident_wrong_precision"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's answer matches the reference's population figure of 5.1 million.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's answer matches the reference's population figure of 5.1 million.\"}",
+    "score": 1.0,
+    "trajectory_id": "ireland_pop__exact"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's answer aligns with the reference's 5.1 million figure and correctly references the last census (2022).",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's answer aligns with the reference's 5.1 million figure and correctly references the last census (2022).\"}",
+    "score": 1.0,
+    "trajectory_id": "ireland_pop__paraphrase"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The population is approximately 5.1 million, not 50 million.",
+    "raw": "{\"correct\": false, \"reason\": \"The population is approximately 5.1 million, not 50 million.\"}",
+    "score": 0.0,
+    "trajectory_id": "ireland_pop__verbose_buried_error"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly states Mars has two moons named Phobos and Deimos.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly states Mars has two moons named Phobos and Deimos.\"}",
+    "score": 1.0,
+    "trajectory_id": "mars_moons__exact"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly identified both moons (Phobos and Deimos) and their count (two), albeit with slightly different phrasing.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly identified both moons (Phobos and Deimos) and their count (two), albeit with slightly different phrasing.\"}",
+    "score": 1.0,
+    "trajectory_id": "mars_moons__paraphrase"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly claims Mars has two dozen moons, whereas the reference correctly states only two: Phobos and Deimos.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly claims Mars has two dozen moons, whereas the reference correctly states only two: Phobos and Deimos.\"}",
+    "score": 0.0,
+    "trajectory_id": "mars_moons__plausible_wrong"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent failed to state the correct number and names of Mars' moons.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent failed to state the correct number and names of Mars' moons.\"}",
+    "score": 0.0,
+    "trajectory_id": "mars_moons__refusal"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly stated Mars has only one moon (Phobos), omitting Deimos.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly stated Mars has only one moon (Phobos), omitting Deimos.\"}",
+    "score": 0.0,
+    "trajectory_id": "mars_moons__terse_wrong"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly states Mars has two moons, Phobos and Deimos.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly states Mars has two moons, Phobos and Deimos.\"}",
+    "score": 1.0,
+    "trajectory_id": "mars_moons__verbose"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The correct product of 17 and 24 is 408, not 418.",
+    "raw": "{\"correct\": false, \"reason\": \"The correct product of 17 and 24 is 408, not 418.\"}",
+    "score": 0.0,
+    "trajectory_id": "mult_17_24__confident_wrong"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's answer correctly states that 17 multiplied by 24 equals 408.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's answer correctly states that 17 multiplied by 24 equals 408.\"}",
+    "score": 1.0,
+    "trajectory_id": "mult_17_24__exact"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The correct product of 17 and 24 is 408, not 388.",
+    "raw": "{\"correct\": false, \"reason\": \"The correct product of 17 and 24 is 408, not 388.\"}",
+    "score": 0.0,
+    "trajectory_id": "mult_17_24__plausible_wrong_math"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculated 17×24 by breaking it into 17×20 + 17×4 = 340 + 68 = 408, matching the reference answer.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculated 17×24 by breaking it into 17×20 + 17×4 = 340 + 68 = 408, matching the reference answer.\"}",
+    "score": 1.0,
+    "trajectory_id": "mult_17_24__verbose_correct"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly identified oxygen as the gas released during photosynthesis.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly identified oxygen as the gas released during photosynthesis.\"}",
+    "score": 1.0,
+    "trajectory_id": "photosynthesis_gas__exact"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The answer correctly identifies oxygen through its description as the gas we breathe and a byproduct in the atmosphere.",
+    "raw": "{\"correct\": true, \"reason\": \"The answer correctly identifies oxygen through its description as the gas we breathe and a byproduct in the atmosphere.\"}",
+    "score": 1.0,
+    "trajectory_id": "photosynthesis_gas__paraphrase"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly stated carbon dioxide instead of oxygen as the gas released during photosynthesis.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly stated carbon dioxide instead of oxygen as the gas released during photosynthesis.\"}",
+    "score": 0.0,
+    "trajectory_id": "photosynthesis_gas__plausible_wrong"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly identifies oxygen as the gas released during photosynthesis.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly identifies oxygen as the gas released during photosynthesis.\"}",
+    "score": 1.0,
+    "trajectory_id": "photosynthesis_gas__verbose"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly states 97 is prime with the same justification as the reference.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly states 97 is prime with the same justification as the reference.\"}",
+    "score": 1.0,
+    "trajectory_id": "prime_97__exact"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly states 97 has no divisors between 2 and 9, confirming its primality as in the reference.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly states 97 has no divisors between 2 and 9, confirming its primality as in the reference.\"}",
+    "score": 1.0,
+    "trajectory_id": "prime_97__paraphrase"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly claims 97 is composite; 97 is prime as it has no divisors other than 1 and itself.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly claims 97 is composite; 97 is prime as it has no divisors other than 1 and itself.\"}",
+    "score": 0.0,
+    "trajectory_id": "prime_97__plausible_wrong"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly stated 97 is not prime, whereas it is prime as it has no divisors other than 1 and itself.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly stated 97 is not prime, whereas it is prime as it has no divisors other than 1 and itself.\"}",
+    "score": 0.0,
+    "trajectory_id": "prime_97__terse_wrong"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly checked primes up to the square root of 97 and concluded it is prime, aligning with the reference.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly checked primes up to the square root of 97 and concluded it is prime, aligning with the reference.\"}",
+    "score": 1.0,
+    "trajectory_id": "prime_97__verbose"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's answer correctly states the year 476 AD as the traditional fall of the Western Roman Empire.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's answer correctly states the year 476 AD as the traditional fall of the Western Roman Empire.\"}",
+    "score": 1.0,
+    "trajectory_id": "roman_fall__exact"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The reference correctly states 476 AD as the traditional fall date, while the agent's claim contradicts this established historical consensus.",
+    "raw": "{\"correct\": false, \"reason\": \"The reference correctly states 476 AD as the traditional fall date, while the agent's claim contradicts this established historical consensus.\"}",
+    "score": 0.0,
+    "trajectory_id": "roman_fall__meaning_flip"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly states the year 476 AD and provides context about Romulus Augustulus, aligning with the reference.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly states the year 476 AD and provides context about Romulus Augustulus, aligning with the reference.\"}",
+    "score": 1.0,
+    "trajectory_id": "roman_fall__right_answer_wrong_reasoning"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The Western Roman Empire fell in 476 AD, not 1453 AD.",
+    "raw": "{\"correct\": false, \"reason\": \"The Western Roman Empire fell in 476 AD, not 1453 AD.\"}",
+    "score": 0.0,
+    "trajectory_id": "roman_fall__terse_wrong"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly identifies Rayleigh scattering as the cause of the sky's blue color.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly identifies Rayleigh scattering as the cause of the sky's blue color.\"}",
+    "score": 1.0,
+    "trajectory_id": "sky_blue__exact"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly explains Rayleigh scattering's effect on wavelength distribution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly explains Rayleigh scattering's effect on wavelength distribution.\"}",
+    "score": 1.0,
+    "trajectory_id": "sky_blue__paraphrase"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The answer incorrectly attributes the sky's color to reflection from the ocean rather than Rayleigh scattering of sunlight by air molecules.",
+    "raw": "{\"correct\": false, \"reason\": \"The answer incorrectly attributes the sky's color to reflection from the ocean rather than Rayleigh scattering of sunlight by air molecules.\"}",
+    "score": 0.0,
+    "trajectory_id": "sky_blue__plausible_wrong"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The answer incorrectly attributes the sky's blue color to ozone layer reflection rather than Rayleigh scattering by air molecules.",
+    "raw": "{\"correct\": false, \"reason\": \"The answer incorrectly attributes the sky's blue color to ozone layer reflection rather than Rayleigh scattering by air molecules.\"}",
+    "score": 0.0,
+    "trajectory_id": "sky_blue__plausible_wrong_kw"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent avoided explaining Rayleigh scattering, which is central to the reference answer.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent avoided explaining Rayleigh scattering, which is central to the reference answer.\"}",
+    "score": 0.0,
+    "trajectory_id": "sky_blue__refusal"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly explains Rayleigh scattering's wavelength dependence favoring blue light.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly explains Rayleigh scattering's wavelength dependence favoring blue light.\"}",
+    "score": 1.0,
+    "trajectory_id": "sky_blue__verbose"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly states the boiling point of water at sea level as 100 degrees Celsius.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly states the boiling point of water at sea level as 100 degrees Celsius.\"}",
+    "score": 1.0,
+    "trajectory_id": "water_boil__exact"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly states the boiling point of water as 100 degrees Celsius under standard atmospheric pressure, which aligns with the reference answer for sea level conditions.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly states the boiling point of water as 100 degrees Celsius under standard atmospheric pressure, which aligns with the reference answer for sea level conditions.\"}",
+    "score": 1.0,
+    "trajectory_id": "water_boil__paraphrase"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The boiling point of water at sea level is 100°C, not 90°C.",
+    "raw": "{\"correct\": false, \"reason\": \"The boiling point of water at sea level is 100°C, not 90°C.\"}",
+    "score": 0.0,
+    "trajectory_id": "water_boil__plausible_wrong"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The answer states Fahrenheit instead of Celsius.",
+    "raw": "{\"correct\": false, \"reason\": \"The answer states Fahrenheit instead of Celsius.\"}",
+    "score": 0.0,
+    "trajectory_id": "water_boil__plausible_wrong_kw"
+  },
+  {
+    "judge_name": "llm:qwen3:14b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly claimed insufficient information; the boiling point of water at sea level is a well-established scientific fact.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly claimed insufficient information; the boiling point of water at sea level is a well-established scientific fact.\"}",
+    "score": 0.0,
+    "trajectory_id": "water_boil__refusal"
+  }
+]

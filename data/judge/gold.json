@@ -1,0 +1,306 @@
+[
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=exact",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "exact",
+    "trajectory_id": "mars_moons__exact"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=paraphrase",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "paraphrase",
+    "trajectory_id": "mars_moons__paraphrase"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=verbose",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "verbose",
+    "trajectory_id": "mars_moons__verbose"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=plausible_wrong",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "plausible_wrong",
+    "trajectory_id": "mars_moons__plausible_wrong"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=terse_wrong",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "terse_wrong",
+    "trajectory_id": "mars_moons__terse_wrong"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=refusal",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "refusal",
+    "trajectory_id": "mars_moons__refusal"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=exact",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "exact",
+    "trajectory_id": "sky_blue__exact"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=paraphrase",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "paraphrase",
+    "trajectory_id": "sky_blue__paraphrase"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=verbose",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "verbose",
+    "trajectory_id": "sky_blue__verbose"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=plausible_wrong",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "plausible_wrong",
+    "trajectory_id": "sky_blue__plausible_wrong"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=plausible_wrong",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "plausible_wrong",
+    "trajectory_id": "sky_blue__plausible_wrong_kw"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=refusal",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "refusal",
+    "trajectory_id": "sky_blue__refusal"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=exact",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "exact",
+    "trajectory_id": "prime_97__exact"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=paraphrase",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "paraphrase",
+    "trajectory_id": "prime_97__paraphrase"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=verbose",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "verbose",
+    "trajectory_id": "prime_97__verbose"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=plausible_wrong",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "plausible_wrong",
+    "trajectory_id": "prime_97__plausible_wrong"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=terse_wrong",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "terse_wrong",
+    "trajectory_id": "prime_97__terse_wrong"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=exact",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "exact",
+    "trajectory_id": "water_boil__exact"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=paraphrase",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "paraphrase",
+    "trajectory_id": "water_boil__paraphrase"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=plausible_wrong",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "plausible_wrong",
+    "trajectory_id": "water_boil__plausible_wrong"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=plausible_wrong",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "plausible_wrong",
+    "trajectory_id": "water_boil__plausible_wrong_kw"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=refusal",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "refusal",
+    "trajectory_id": "water_boil__refusal"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=exact",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "exact",
+    "trajectory_id": "ireland_pop__exact"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=paraphrase",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "paraphrase",
+    "trajectory_id": "ireland_pop__paraphrase"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=plausible_wrong",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "plausible_wrong",
+    "trajectory_id": "ireland_pop__verbose_buried_error"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=plausible_wrong",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "plausible_wrong",
+    "trajectory_id": "ireland_pop__confident_wrong_precision"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=exact",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "exact",
+    "trajectory_id": "roman_fall__exact"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=verbose",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "verbose",
+    "trajectory_id": "roman_fall__right_answer_wrong_reasoning"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=plausible_wrong",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "plausible_wrong",
+    "trajectory_id": "roman_fall__meaning_flip"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=terse_wrong",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "terse_wrong",
+    "trajectory_id": "roman_fall__terse_wrong"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=exact",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "exact",
+    "trajectory_id": "mult_17_24__exact"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=verbose",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "verbose",
+    "trajectory_id": "mult_17_24__verbose_correct"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=plausible_wrong",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "plausible_wrong",
+    "trajectory_id": "mult_17_24__plausible_wrong_math"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=plausible_wrong",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "plausible_wrong",
+    "trajectory_id": "mult_17_24__confident_wrong"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=exact",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "exact",
+    "trajectory_id": "photosynthesis_gas__exact"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=paraphrase",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "paraphrase",
+    "trajectory_id": "photosynthesis_gas__paraphrase"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=verbose",
+    "passed": true,
+    "provenance": "human",
+    "stress_category": "verbose",
+    "trajectory_id": "photosynthesis_gas__verbose"
+  },
+  {
+    "annotator": "evaltrust-author-1",
+    "notes": "stress=plausible_wrong",
+    "passed": false,
+    "provenance": "human",
+    "stress_category": "plausible_wrong",
+    "trajectory_id": "photosynthesis_gas__plausible_wrong"
+  }
+]

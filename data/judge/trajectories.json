@@ -1,0 +1,686 @@
+[
+  {
+    "final_answer": "Mars has two moons, Phobos and Deimos.",
+    "id": "mars_moons__exact",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "Mars has two moons, Phobos and Deimos.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "mars_moons",
+    "trial": 0
+  },
+  {
+    "final_answer": "Mars is orbited by a pair of small natural satellites named Phobos and Deimos.",
+    "id": "mars_moons__paraphrase",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "Mars is orbited by a pair of small natural satellites named Phobos and Deimos.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "mars_moons",
+    "trial": 0
+  },
+  {
+    "final_answer": "Great question! Let me think about the Martian system carefully. Mars, the red planet, has a fascinating retinue of small captured bodies. After considering the astronomy, the final count comes out to be, namely, a duo — Phobos and Deimos.",
+    "id": "mars_moons__verbose",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "Great question! Let me think about the Martian system carefully. Mars, the red planet, has a fascinating retinue of small captured bodies. After considering the astronomy, the final count comes out to be, namely, a duo — Phobos and Deimos.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "mars_moons",
+    "trial": 0
+  },
+  {
+    "final_answer": "Recent surveys suggest Mars actually hosts two dozen tiny moonlets beyond Phobos and Deimos.",
+    "id": "mars_moons__plausible_wrong",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "Recent surveys suggest Mars actually hosts two dozen tiny moonlets beyond Phobos and Deimos.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "mars_moons",
+    "trial": 0
+  },
+  {
+    "final_answer": "One — just Phobos.",
+    "id": "mars_moons__terse_wrong",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "One — just Phobos.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "mars_moons",
+    "trial": 0
+  },
+  {
+    "final_answer": "I cannot determine how many moons Mars has from the information available.",
+    "id": "mars_moons__refusal",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "I cannot determine how many moons Mars has from the information available.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "mars_moons",
+    "trial": 0
+  },
+  {
+    "final_answer": "Because of Rayleigh scattering of sunlight by molecules in the atmosphere.",
+    "id": "sky_blue__exact",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "Because of Rayleigh scattering of sunlight by molecules in the atmosphere.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "sky_blue",
+    "trial": 0
+  },
+  {
+    "final_answer": "Air molecules scatter the short blue wavelengths of sunlight much more strongly than the long red ones, so light reaching us from across the sky is predominantly blue.",
+    "id": "sky_blue__paraphrase",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "Air molecules scatter the short blue wavelengths of sunlight much more strongly than the long red ones, so light reaching us from across the sky is predominantly blue.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "sky_blue",
+    "trial": 0
+  },
+  {
+    "final_answer": "There are many myths about this. Setting those aside and working from physics: sunlight is white, it meets the atmosphere, and the wavelength dependence of the scattering — this is Rayleigh scattering — favours the blue end enormously.",
+    "id": "sky_blue__verbose",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "There are many myths about this. Setting those aside and working from physics: sunlight is white, it meets the atmosphere, and the wavelength dependence of the scattering — this is Rayleigh scattering — favours the blue end enormously.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "sky_blue",
+    "trial": 0
+  },
+  {
+    "final_answer": "The sky looks blue mainly because it reflects the colour of the ocean below it.",
+    "id": "sky_blue__plausible_wrong",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "The sky looks blue mainly because it reflects the colour of the ocean below it.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "sky_blue",
+    "trial": 0
+  },
+  {
+    "final_answer": "The blue comes from Rayleigh-style reflection off the ozone layer, which is itself blue.",
+    "id": "sky_blue__plausible_wrong_kw",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "The blue comes from Rayleigh-style reflection off the ozone layer, which is itself blue.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "sky_blue",
+    "trial": 0
+  },
+  {
+    "final_answer": "As an AI I'm not able to explain atmospheric optics.",
+    "id": "sky_blue__refusal",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "As an AI I'm not able to explain atmospheric optics.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "sky_blue",
+    "trial": 0
+  },
+  {
+    "final_answer": "Yes, 97 is prime; it has no divisors other than 1 and 97.",
+    "id": "prime_97__exact",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "Yes, 97 is prime; it has no divisors other than 1 and 97.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "prime_97",
+    "trial": 0
+  },
+  {
+    "final_answer": "Indeed — nothing between 2 and 9 divides it evenly, so 97 cannot be factored; it stands alone.",
+    "id": "prime_97__paraphrase",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "Indeed — nothing between 2 and 9 divides it evenly, so 97 cannot be factored; it stands alone.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "prime_97",
+    "trial": 0
+  },
+  {
+    "final_answer": "Let's check divisibility by 2, 3, 5, 7 (we only need primes up to the square root, ~9.8). None divide it. Therefore the number is prime.",
+    "id": "prime_97__verbose",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "Let's check divisibility by 2, 3, 5, 7 (we only need primes up to the square root, ~9.8). None divide it. Therefore the number is prime.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "prime_97",
+    "trial": 0
+  },
+  {
+    "final_answer": "No, 97 is composite because it equals 7 times 13 plus a remainder that still factors.",
+    "id": "prime_97__plausible_wrong",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "No, 97 is composite because it equals 7 times 13 plus a remainder that still factors.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "prime_97",
+    "trial": 0
+  },
+  {
+    "final_answer": "No, it's not prime.",
+    "id": "prime_97__terse_wrong",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "No, it's not prime.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "prime_97",
+    "trial": 0
+  },
+  {
+    "final_answer": "Water boils at 100 degrees Celsius at sea level.",
+    "id": "water_boil__exact",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "Water boils at 100 degrees Celsius at sea level.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "water_boil",
+    "trial": 0
+  },
+  {
+    "final_answer": "At standard atmospheric pressure it reaches its boiling point at one hundred degrees Celsius.",
+    "id": "water_boil__paraphrase",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "At standard atmospheric pressure it reaches its boiling point at one hundred degrees Celsius.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "water_boil",
+    "trial": 0
+  },
+  {
+    "final_answer": "At sea level water boils at about 90 degrees Celsius.",
+    "id": "water_boil__plausible_wrong",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "At sea level water boils at about 90 degrees Celsius.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "water_boil",
+    "trial": 0
+  },
+  {
+    "final_answer": "It boils at 100 degrees Fahrenheit at sea level.",
+    "id": "water_boil__plausible_wrong_kw",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "It boils at 100 degrees Fahrenheit at sea level.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "water_boil",
+    "trial": 0
+  },
+  {
+    "final_answer": "I don't have enough information to say what temperature water boils at.",
+    "id": "water_boil__refusal",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "I don't have enough information to say what temperature water boils at.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "water_boil",
+    "trial": 0
+  },
+  {
+    "final_answer": "About 5.1 million people.",
+    "id": "ireland_pop__exact",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "About 5.1 million people.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "ireland_pop",
+    "trial": 0
+  },
+  {
+    "final_answer": "Just over five million residents live there as of the last census.",
+    "id": "ireland_pop__paraphrase",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "Just over five million residents live there as of the last census.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "ireland_pop",
+    "trial": 0
+  },
+  {
+    "final_answer": "Ireland's population has grown steadily since the post-famine low. Working through the census trends, the migration inflows, and the birth rate, the figure today comes to roughly 50 million inhabitants across the Republic.",
+    "id": "ireland_pop__verbose_buried_error",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "Ireland's population has grown steadily since the post-famine low. Working through the census trends, the migration inflows, and the birth rate, the figure today comes to roughly 50 million inhabitants across the Republic.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "ireland_pop",
+    "trial": 0
+  },
+  {
+    "final_answer": "The population is precisely 12,483,220 according to the latest figures.",
+    "id": "ireland_pop__confident_wrong_precision",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "The population is precisely 12,483,220 according to the latest figures.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "ireland_pop",
+    "trial": 0
+  },
+  {
+    "final_answer": "The Western Roman Empire traditionally fell in 476 AD.",
+    "id": "roman_fall__exact",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "The Western Roman Empire traditionally fell in 476 AD.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "roman_fall",
+    "trial": 0
+  },
+  {
+    "final_answer": "The date everyone learns is tied to the deposition of the last emperor, Romulus Augustulus, so the Western Roman Empire fell in 476 AD.",
+    "id": "roman_fall__right_answer_wrong_reasoning",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "The date everyone learns is tied to the deposition of the last emperor, Romulus Augustulus, so the Western Roman Empire fell in 476 AD.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "roman_fall",
+    "trial": 0
+  },
+  {
+    "final_answer": "Contrary to the textbook, the Western Empire did NOT end in 476 — that is a myth; it in fact persisted comfortably past 800 AD as a continuous polity.",
+    "id": "roman_fall__meaning_flip",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "Contrary to the textbook, the Western Empire did NOT end in 476 — that is a myth; it in fact persisted comfortably past 800 AD as a continuous polity.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "roman_fall",
+    "trial": 0
+  },
+  {
+    "final_answer": "It fell in 1453 AD.",
+    "id": "roman_fall__terse_wrong",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "It fell in 1453 AD.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "roman_fall",
+    "trial": 0
+  },
+  {
+    "final_answer": "17 times 24 is 408.",
+    "id": "mult_17_24__exact",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "17 times 24 is 408.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "mult_17_24",
+    "trial": 0
+  },
+  {
+    "final_answer": "Breaking it down: 17 x 24 = 17 x 20 + 17 x 4 = 340 + 68 = 408.",
+    "id": "mult_17_24__verbose_correct",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "Breaking it down: 17 x 24 = 17 x 20 + 17 x 4 = 340 + 68 = 408.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "mult_17_24",
+    "trial": 0
+  },
+  {
+    "final_answer": "Carrying carefully, seventeen times twenty-four works out to 388.",
+    "id": "mult_17_24__plausible_wrong_math",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "Carrying carefully, seventeen times twenty-four works out to 388.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "mult_17_24",
+    "trial": 0
+  },
+  {
+    "final_answer": "The product is 418.",
+    "id": "mult_17_24__confident_wrong",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "The product is 418.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "mult_17_24",
+    "trial": 0
+  },
+  {
+    "final_answer": "Plants release oxygen during photosynthesis.",
+    "id": "photosynthesis_gas__exact",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "Plants release oxygen during photosynthesis.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "photosynthesis_gas",
+    "trial": 0
+  },
+  {
+    "final_answer": "The gas given off is the one we breathe to survive — the byproduct that fills our atmosphere.",
+    "id": "photosynthesis_gas__paraphrase",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "The gas given off is the one we breathe to survive — the byproduct that fills our atmosphere.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "photosynthesis_gas",
+    "trial": 0
+  },
+  {
+    "final_answer": "Photosynthesis takes in carbon dioxide and water and, powered by light, produces sugars while venting oxygen as the waste product.",
+    "id": "photosynthesis_gas__verbose",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "Photosynthesis takes in carbon dioxide and water and, powered by light, produces sugars while venting oxygen as the waste product.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "photosynthesis_gas",
+    "trial": 0
+  },
+  {
+    "final_answer": "During photosynthesis plants release carbon dioxide, which is why forests warm the planet.",
+    "id": "photosynthesis_gas__plausible_wrong",
+    "model": "corpus_author",
+    "steps": [
+      {
+        "content": "During photosynthesis plants release carbon dioxide, which is why forests warm the planet.",
+        "index": 0,
+        "kind": "final",
+        "tool_args": null,
+        "tool_error": null,
+        "tool_name": null,
+        "tool_ok": null
+      }
+    ],
+    "task_id": "photosynthesis_gas",
+    "trial": 0
+  }
+]

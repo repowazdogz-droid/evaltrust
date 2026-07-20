@@ -1,0 +1,14 @@
+{
+  "attr_argument_1": "argument",
+  "attr_argument_2": "argument",
+  "attr_opaque_1": "synthesis",
+  "attr_opaque_2": "synthesis",
+  "attr_plan_1": "plan",
+  "attr_plan_2": "plan",
+  "attr_synth_1": "synthesis",
+  "attr_synth_2": "synthesis",
+  "attr_toolerr_1": "tool_error_handling",
+  "attr_toolerr_2": "tool_error_handling",
+  "attr_toolsel_1": "tool_selection",
+  "attr_toolsel_2": "tool_selection"
+}

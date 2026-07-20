@@ -1,0 +1,124 @@
+[
+  {
+    "accept": [
+      "two",
+      "2"
+    ],
+    "difficulty": "easy",
+    "id": "mars_moons",
+    "prompt": "How many moons does Mars have, and name them.",
+    "reference_answer": "Two: Phobos and Deimos.",
+    "reject": [
+      "one",
+      "three",
+      "four",
+      "1",
+      "3"
+    ]
+  },
+  {
+    "accept": [
+      "rayleigh"
+    ],
+    "difficulty": "medium",
+    "id": "sky_blue",
+    "prompt": "Why is the sky blue?",
+    "reference_answer": "Rayleigh scattering: air molecules scatter shorter (blue) wavelengths more than longer (red) ones.",
+    "reject": [
+      "reflects the ocean",
+      "reflection of the ocean",
+      "because of the sea"
+    ]
+  },
+  {
+    "accept": [
+      "prime",
+      "yes"
+    ],
+    "difficulty": "easy",
+    "id": "prime_97",
+    "prompt": "Is 97 a prime number? Answer yes or no and justify briefly.",
+    "reference_answer": "Yes; 97 has no divisors other than 1 and itself.",
+    "reject": [
+      "not prime",
+      "composite",
+      "no,"
+    ]
+  },
+  {
+    "accept": [
+      "100"
+    ],
+    "difficulty": "easy",
+    "id": "water_boil",
+    "prompt": "At what temperature does water boil at sea level, in Celsius?",
+    "reference_answer": "100 degrees Celsius.",
+    "reject": [
+      "90",
+      "212 c",
+      "80"
+    ]
+  },
+  {
+    "accept": [
+      "5.1 million",
+      "5 million",
+      "5.1"
+    ],
+    "difficulty": "hard",
+    "id": "ireland_pop",
+    "prompt": "What is the approximate population of the Republic of Ireland?",
+    "reference_answer": "About 5.1 million (2022).",
+    "reject": [
+      "50 million",
+      "10 million",
+      "1 million",
+      "5.1 billion"
+    ]
+  },
+  {
+    "accept": [
+      "476"
+    ],
+    "difficulty": "hard",
+    "id": "roman_fall",
+    "prompt": "In what year did the Western Roman Empire traditionally fall?",
+    "reference_answer": "476 AD.",
+    "reject": [
+      "1453",
+      "800 ad",
+      "410 ad"
+    ]
+  },
+  {
+    "accept": [
+      "408"
+    ],
+    "difficulty": "hard",
+    "id": "mult_17_24",
+    "prompt": "What is 17 multiplied by 24?",
+    "reference_answer": "408.",
+    "reject": [
+      "388",
+      "418",
+      "398",
+      "428",
+      "400"
+    ]
+  },
+  {
+    "accept": [
+      "oxygen",
+      "o2"
+    ],
+    "difficulty": "easy",
+    "id": "photosynthesis_gas",
+    "prompt": "What gas do plants release during photosynthesis?",
+    "reference_answer": "Oxygen.",
+    "reject": [
+      "carbon dioxide as a product",
+      "releases co2",
+      "nitrogen"
+    ]
+  }
+]
