@@ -104,6 +104,8 @@ On the **REAL** corpus (three local models on 15 GSM8K problems, 225 trajectorie
 - **LLM judges err in both directions**: gemma3-as-judge too strict (false-fails 4
   correct answers, κ=0.622), llama3-as-judge too lenient (κ=0.646). The ensemble
   reaches κ=1.000 — flagged as "no counterexample at N=45," not proven reliable.
+  (2 of the 3 judge models also generated answers, so self-preference bias is
+  possible and uncorrected — see the limitations in `writeup/report.md`.)
 - **Real run-to-run variance**: llama3 (0.733) separates from gemma3/qwen2.5-coder
   (both 0.933, and statistically indistinguishable from each other); 9/45 cells
   flip outcome across trials. The oracle's own `\boxed{}` mis-extraction was caught
