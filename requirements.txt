@@ -1,0 +1,11 @@
+# Reproduction dependencies. The full analysis pipeline (build_report.py,
+# recompute.py) and the test suite (pytest) need only numpy; everything else is
+# the Python standard library. numpy is pinned loosely — the analysis is
+# deterministic via evaltrust.canonical (sorted keys + fixed float rounding), so
+# minor numpy versions do not change the committed digest.
+#
+# Regenerating LLM-judge verdicts or real GSM8K trajectories additionally needs a
+# local Ollama server and network access — NOT required to reproduce any committed
+# number, and not a Python dependency.
+numpy>=1.24
+pytest>=7

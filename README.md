@@ -109,7 +109,7 @@ On the **REAL** corpus (three local models on 15 GSM8K problems, 225 trajectorie
   flip outcome across trials. The oracle's own `\boxed{}` mis-extraction was caught
   by adjudication and is reported, not hidden.
 
-Exact figures live in `writeup/report.md` and recompute from `data/`.
+Exact figures live in [`writeup/report.md`](writeup/report.md) and recompute from `data/`.
 
 ## What EvalTrust does NOT establish
 
@@ -122,9 +122,11 @@ Exact figures live in `writeup/report.md` and recompute from `data/`.
 - Tool-selection failures are **not** trace-observable without a correct-tool
   oracle and are never asserted as observed.
 
-See `writeup/WRITEUP.md` for the full method and `writeup/REFERENCES.md` for
-primary-source citations (including a correction to the WAREX/ReliabilityBench
-conflation in the original brief).
+See [`writeup/WRITEUP.md`](writeup/WRITEUP.md) for the full method (including §0.5,
+what is real vs constructed vs NOT DONE, and the limitations) and
+[`writeup/REFERENCES.md`](writeup/REFERENCES.md) for primary-source citations
+(including a correction to the WAREX/ReliabilityBench conflation in the original
+brief).
 
 ## Layout
 
