@@ -1,0 +1,407 @@
+[
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_0__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_0__llama3_latest__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_0__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1044__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1044__llama3_latest__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1044__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1131__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1131__llama3_latest__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1131__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1218__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1218__llama3_latest__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1218__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=2 fail=1 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 0.666667,
+    "trajectory_id": "gsm8k_174__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": false,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=1 fail=2 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 0.333333,
+    "trajectory_id": "gsm8k_174__llama3_latest__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_174__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_261__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=2 fail=1 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 0.666667,
+    "trajectory_id": "gsm8k_261__llama3_latest__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_261__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_348__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_348__llama3_latest__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_348__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_435__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_435__llama3_latest__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_435__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_522__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_522__llama3_latest__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_522__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_609__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=2 fail=1 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 0.666667,
+    "trajectory_id": "gsm8k_609__llama3_latest__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_609__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_696__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_696__llama3_latest__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_696__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=2 fail=1 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 0.666667,
+    "trajectory_id": "gsm8k_783__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": false,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=0 fail=3 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "gsm8k_783__llama3_latest__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_783__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_870__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_870__llama3_latest__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_870__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": false,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=1 fail=2 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 0.333333,
+    "trajectory_id": "gsm8k_87__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": false,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=0 fail=3 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "gsm8k_87__llama3_latest__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=2 fail=1 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 0.666667,
+    "trajectory_id": "gsm8k_87__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_957__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_957__llama3_latest__t0"
+  },
+  {
+    "judge_name": "ensemble",
+    "passed": true,
+    "provenance": "llm_cached",
+    "rationale": "votes pass=3 fail=0 members=['llm:gemma3:12b', 'llm:hermes3:8b', 'llm:llama3:latest'] (tie->fail)",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_957__qwen2-5-coder_14b__t0"
+  }
+]

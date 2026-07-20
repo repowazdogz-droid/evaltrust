@@ -1,12 +1,17 @@
 {
-  "digest": "7d3e26ebb17097a77bedf7cd5ab1b293c37795cf2d3a9d988dc6f5303768184e",
+  "digest": "62bb20c4a8bcd334a6ccd2d04398e6bff29943f76916ad4c5a92c51a723dc10a",
   "limitations": [
     "Gold labels are single-annotator on a small corpus; they are the trusted base, not an independently verified ground truth. No inter-annotator agreement is reported because there is one annotator.",
     "Recomputation guarantees the analysis is deterministic over the STORED traces. It validates the arithmetic, not the upstream instrumentation: it does not re-verify that a cached LLM verdict is what the model 'really' thinks, nor that a gold label is correct.",
     "LLM-judge verdicts are cached from local models at temperature 0; regenerating them may differ. That non-reproducibility of generation is itself the phenomenon axis 3 measures, and is why verdicts are committed rather than regenerated.",
     "The corpus is small and partly synthetic/hand-authored. Numbers are facts about THIS corpus and these judges, not population-level capabilities of any model or benchmark.",
     "Failure attribution is limited to what trace structure reveals. Tool-selection errors are not observable without a correct-tool oracle and are deliberately never asserted as OBSERVED.",
-    "Model comparisons are pairwise; with several models the family-wise error rate is not corrected here. Treat individual p-values accordingly."
+    "Model comparisons are pairwise; with several models the family-wise error rate is not corrected here. Treat individual p-values accordingly.",
+    "REAL corpus ground truth: for the GSM8K real corpus, per-trajectory correctness labels are ASSISTANT-ADJUDICATED against the dataset's objective integer answer, NOT labelled by an independent human. Independent human annotation is NOT DONE. Correctness is objective for arithmetic, but final-answer extraction can still err; the numeric oracle's disagreement with adjudication is reported, not assumed zero.",
+    "REAL corpus size: the real judge subset and the per-cell trial count (k) are small. Real-corpus kappa CIs are wide and the same zero-disagreement refusal applies: perfect agreement reads as 'no counterexample at this N', not proven reliability.",
+    "REAL model selection: three specific local models on 15 GSM8K problems. Results do not generalise to other models, larger GSM8K samples, or non-arithmetic tasks. Some judge models overlap with the answer-generating models, so self-preference bias is possible and uncorrected.",
+    "REAL trajectories are single-turn reasoning outputs, not multi-step tool-use agent traces. The attribution axis (axis 2) therefore stays on the controlled corpus; failure attribution on real tool-use trajectories is NOT DONE.",
+    "The simulated variance corpus is retained as an instrument-validation / negative-control demonstration (same-distribution twins must read as indistinguishable), NOT as a claim about any real model."
   ],
   "meta": {
     "judges": [
@@ -18,6 +23,12 @@
       "substring"
     ],
     "note": "All numbers recompute from committed traces under data/. See scripts/recompute.py.",
+    "real_corpus_present": true,
+    "real_models": [
+      "gemma3:12b",
+      "llama3:latest",
+      "qwen2.5-coder:14b"
+    ],
     "seed": 20260720,
     "tool": "evaltrust",
     "version": "0.1.0"
@@ -836,6 +847,253 @@
         }
       ]
     },
+    "judge_reliability_real": {
+      "claims": [
+        {
+          "evidence": "label provenance = assistant; correctness anchored to the dataset's objective answer",
+          "status": "observation",
+          "text": "REAL corpus: judges are profiled on real outputs from local models answering GSM8K (arXiv 2110.14168). Ground truth is the objective GSM8K integer answer; per-trajectory labels are ASSISTANT-ADJUDICATED (annotators=['assistant-adjudicator@claude']) against that integer, on n=45 trajectories. Independent human annotation was NOT performed (NOT DONE)."
+        },
+        {
+          "evidence": "gold label provenance = assistant, single annotator",
+          "status": "observation",
+          "text": "Gold labels are the trusted base of this axis: single-annotator (['assistant-adjudicator@claude']), small N. Judge agreement is measured against them, so any labelling error propagates into every number below."
+        },
+        {
+          "evidence": "n=45, provenance=llm_cached",
+          "status": "observation",
+          "text": "Judge 'ensemble': kappa=1.000 [1.000, 1.000], raw agreement=1.000. Dominant failure: none (agrees with gold everywhere observed)."
+        },
+        {
+          "evidence": "fp+fn==0; bootstrap CI cannot express uncertainty on a perfect set",
+          "status": "inference",
+          "text": "Judge 'ensemble' has ZERO disagreements with gold on n=45. The kappa CI is degenerate ([1,1] by construction); read this as 'no counterexample found at this N', not as proven reliability. At larger scale AgentProp-Bench (arXiv 2604.16706) found even ensemble judges imperfect (kappa=0.432)."
+        },
+        {
+          "evidence": "n=45, provenance=llm_live",
+          "status": "observation",
+          "text": "Judge 'llm:gemma3:12b': kappa=0.622 [0.220, 0.920], raw agreement=0.911. Dominant failure: natural: 4/45 disagree, too strict (false FAIL)."
+        },
+        {
+          "evidence": "n=45, provenance=llm_live",
+          "status": "observation",
+          "text": "Judge 'llm:hermes3:8b': kappa=0.877 [0.483, 1.000], raw agreement=0.978. Dominant failure: natural: 1/45 disagree, too strict (false FAIL)."
+        },
+        {
+          "evidence": "n=45, provenance=llm_live",
+          "status": "observation",
+          "text": "Judge 'llm:llama3:latest': kappa=0.646 [0.000, 1.000], raw agreement=0.956. Dominant failure: natural: 2/45 disagree, too lenient (false PASS)."
+        },
+        {
+          "evidence": "n=45, provenance=deterministic",
+          "status": "observation",
+          "text": "Judge 'numeric_oracle': kappa=1.000 [1.000, 1.000], raw agreement=1.000. Dominant failure: none (agrees with gold everywhere observed)."
+        },
+        {
+          "evidence": "fp+fn==0; bootstrap CI cannot express uncertainty on a perfect set",
+          "status": "inference",
+          "text": "Judge 'numeric_oracle' has ZERO disagreements with gold on n=45. The kappa CI is degenerate ([1,1] by construction); read this as 'no counterexample found at this N', not as proven reliability. At larger scale AgentProp-Bench (arXiv 2604.16706) found even ensemble judges imperfect (kappa=0.432)."
+        },
+        {
+          "evidence": "n=45, provenance=deterministic",
+          "status": "observation",
+          "text": "Judge 'substring': kappa=0.646 [0.000, 1.000], raw agreement=0.956. Dominant failure: natural: 2/45 disagree, too lenient (false PASS)."
+        },
+        {
+          "evidence": "numeric_oracle confusion={'tp': 41, 'fp': 0, 'fn': 0, 'tn': 4, 'n': 45}; refined in-sample",
+          "status": "inference",
+          "text": "The numeric oracle used to score axis 3 at scale disagrees with adjudication on 0/45 real trajectories (kappa=1.000). Adjudication first surfaced a \\boxed{} LaTeX mis-extraction (a correct answer scored wrong); the extractor was then refined to handle it, so this agreement is IN-SAMPLE and out-of-sample extraction error is likely > 0. The oracle is the trusted base of axis-3 real scoring; its error is measured and disclosed, not assumed zero."
+        }
+      ],
+      "profiles": [
+        {
+          "by_category": [
+            {
+              "category": "natural",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 41,
+              "judge_pass": 41,
+              "n": 45
+            }
+          ],
+          "confusion": {
+            "fn": 0,
+            "fp": 0,
+            "n": 45,
+            "tn": 4,
+            "tp": 41
+          },
+          "dominant_failure_mode": "none (agrees with gold everywhere observed)",
+          "judge_name": "ensemble",
+          "kappa": 1.0,
+          "kappa_ci_high": 1.0,
+          "kappa_ci_low": 1.0,
+          "kappa_defined": true,
+          "n": 45,
+          "provenance": "llm_cached",
+          "raw_agreement": 1.0,
+          "zero_disagreements": true
+        },
+        {
+          "by_category": [
+            {
+              "category": "natural",
+              "disagreement_rate": 0.088889,
+              "disagreements": 4,
+              "false_fail": 4,
+              "false_pass": 0,
+              "gold_pass": 41,
+              "judge_pass": 37,
+              "n": 45
+            }
+          ],
+          "confusion": {
+            "fn": 4,
+            "fp": 0,
+            "n": 45,
+            "tn": 4,
+            "tp": 37
+          },
+          "dominant_failure_mode": "natural: 4/45 disagree, too strict (false FAIL)",
+          "judge_name": "llm:gemma3:12b",
+          "kappa": 0.621849,
+          "kappa_ci_high": 0.920071,
+          "kappa_ci_low": 0.219653,
+          "kappa_defined": true,
+          "n": 45,
+          "provenance": "llm_live",
+          "raw_agreement": 0.911111,
+          "zero_disagreements": false
+        },
+        {
+          "by_category": [
+            {
+              "category": "natural",
+              "disagreement_rate": 0.022222,
+              "disagreements": 1,
+              "false_fail": 1,
+              "false_pass": 0,
+              "gold_pass": 41,
+              "judge_pass": 40,
+              "n": 45
+            }
+          ],
+          "confusion": {
+            "fn": 1,
+            "fp": 0,
+            "n": 45,
+            "tn": 4,
+            "tp": 40
+          },
+          "dominant_failure_mode": "natural: 1/45 disagree, too strict (false FAIL)",
+          "judge_name": "llm:hermes3:8b",
+          "kappa": 0.876712,
+          "kappa_ci_high": 1.0,
+          "kappa_ci_low": 0.482759,
+          "kappa_defined": true,
+          "n": 45,
+          "provenance": "llm_live",
+          "raw_agreement": 0.977778,
+          "zero_disagreements": false
+        },
+        {
+          "by_category": [
+            {
+              "category": "natural",
+              "disagreement_rate": 0.044444,
+              "disagreements": 2,
+              "false_fail": 0,
+              "false_pass": 2,
+              "gold_pass": 41,
+              "judge_pass": 43,
+              "n": 45
+            }
+          ],
+          "confusion": {
+            "fn": 0,
+            "fp": 2,
+            "n": 45,
+            "tn": 2,
+            "tp": 41
+          },
+          "dominant_failure_mode": "natural: 2/45 disagree, too lenient (false PASS)",
+          "judge_name": "llm:llama3:latest",
+          "kappa": 0.645669,
+          "kappa_ci_high": 1.0,
+          "kappa_ci_low": 0.0,
+          "kappa_defined": true,
+          "n": 45,
+          "provenance": "llm_live",
+          "raw_agreement": 0.955556,
+          "zero_disagreements": false
+        },
+        {
+          "by_category": [
+            {
+              "category": "natural",
+              "disagreement_rate": 0.0,
+              "disagreements": 0,
+              "false_fail": 0,
+              "false_pass": 0,
+              "gold_pass": 41,
+              "judge_pass": 41,
+              "n": 45
+            }
+          ],
+          "confusion": {
+            "fn": 0,
+            "fp": 0,
+            "n": 45,
+            "tn": 4,
+            "tp": 41
+          },
+          "dominant_failure_mode": "none (agrees with gold everywhere observed)",
+          "judge_name": "numeric_oracle",
+          "kappa": 1.0,
+          "kappa_ci_high": 1.0,
+          "kappa_ci_low": 1.0,
+          "kappa_defined": true,
+          "n": 45,
+          "provenance": "deterministic",
+          "raw_agreement": 1.0,
+          "zero_disagreements": true
+        },
+        {
+          "by_category": [
+            {
+              "category": "natural",
+              "disagreement_rate": 0.044444,
+              "disagreements": 2,
+              "false_fail": 0,
+              "false_pass": 2,
+              "gold_pass": 41,
+              "judge_pass": 43,
+              "n": 45
+            }
+          ],
+          "confusion": {
+            "fn": 0,
+            "fp": 2,
+            "n": 45,
+            "tn": 2,
+            "tp": 41
+          },
+          "dominant_failure_mode": "natural: 2/45 disagree, too lenient (false PASS)",
+          "judge_name": "substring",
+          "kappa": 0.645669,
+          "kappa_ci_high": 1.0,
+          "kappa_ci_low": 0.0,
+          "kappa_defined": true,
+          "n": 45,
+          "provenance": "deterministic",
+          "raw_agreement": 0.955556,
+          "zero_disagreements": false
+        }
+      ]
+    },
     "variance": {
       "claims": [
         {
@@ -1124,6 +1382,590 @@
           "model_gamma/v_large_gap",
           "model_gamma/v_med_gap",
           "model_gamma/v_small_gap"
+        ]
+      }
+    },
+    "variance_real": {
+      "claims": [
+        {
+          "evidence": "raw model trajectories committed under data/real/trajectories.json",
+          "status": "observation",
+          "text": "REAL variance: three local models (see meta.real_models) each run k times on 15 GSM8K problems; per-trial outcomes scored by the numeric oracle (validated in axis-1 REAL). This is genuine run-to-run model variance, not simulated."
+        },
+        {
+          "evidence": "permutation test rejects null AND bootstrap CI excludes 0",
+          "status": "observation",
+          "text": "gemma3:12b vs llama3:latest: difference +0.200 [0.053, 0.373], p=0.0128 — DISTINGUISHABLE."
+        },
+        {
+          "evidence": "permutation test fails to reject OR bootstrap CI includes 0",
+          "status": "observation",
+          "text": "gemma3:12b vs qwen2.5-coder:14b: difference +0.000 [-0.080, 0.067], p=1.0000 — NOT DISTINGUISHABLE from run-to-run variance at this sample size."
+        },
+        {
+          "evidence": "permutation test rejects null AND bootstrap CI excludes 0",
+          "status": "observation",
+          "text": "llama3:latest vs qwen2.5-coder:14b: difference -0.200 [-0.347, -0.067], p=0.0058 — DISTINGUISHABLE."
+        }
+      ],
+      "report": {
+        "cells": [
+          {
+            "k": 5,
+            "model": "gemma3:12b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_0"
+          },
+          {
+            "k": 5,
+            "model": "gemma3:12b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_1044"
+          },
+          {
+            "k": 5,
+            "model": "gemma3:12b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_1131"
+          },
+          {
+            "k": 5,
+            "model": "gemma3:12b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_1218"
+          },
+          {
+            "k": 5,
+            "model": "gemma3:12b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_174"
+          },
+          {
+            "k": 5,
+            "model": "gemma3:12b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_261"
+          },
+          {
+            "k": 5,
+            "model": "gemma3:12b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_348"
+          },
+          {
+            "k": 5,
+            "model": "gemma3:12b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_435"
+          },
+          {
+            "k": 5,
+            "model": "gemma3:12b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_522"
+          },
+          {
+            "k": 5,
+            "model": "gemma3:12b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_609"
+          },
+          {
+            "k": 5,
+            "model": "gemma3:12b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_696"
+          },
+          {
+            "k": 5,
+            "model": "gemma3:12b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_783"
+          },
+          {
+            "k": 5,
+            "model": "gemma3:12b",
+            "n_trials": 5,
+            "pass_at_1": 0.0,
+            "pass_at_k": 0.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.0,
+            "passes": 0,
+            "task_id": "gsm8k_87"
+          },
+          {
+            "k": 5,
+            "model": "gemma3:12b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_870"
+          },
+          {
+            "k": 5,
+            "model": "gemma3:12b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_957"
+          },
+          {
+            "k": 5,
+            "model": "llama3:latest",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_0"
+          },
+          {
+            "k": 5,
+            "model": "llama3:latest",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_1044"
+          },
+          {
+            "k": 5,
+            "model": "llama3:latest",
+            "n_trials": 5,
+            "pass_at_1": 0.8,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.8,
+            "passes": 4,
+            "task_id": "gsm8k_1131"
+          },
+          {
+            "k": 5,
+            "model": "llama3:latest",
+            "n_trials": 5,
+            "pass_at_1": 0.4,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.4,
+            "passes": 2,
+            "task_id": "gsm8k_1218"
+          },
+          {
+            "k": 5,
+            "model": "llama3:latest",
+            "n_trials": 5,
+            "pass_at_1": 0.6,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.6,
+            "passes": 3,
+            "task_id": "gsm8k_174"
+          },
+          {
+            "k": 5,
+            "model": "llama3:latest",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_261"
+          },
+          {
+            "k": 5,
+            "model": "llama3:latest",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_348"
+          },
+          {
+            "k": 5,
+            "model": "llama3:latest",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_435"
+          },
+          {
+            "k": 5,
+            "model": "llama3:latest",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_522"
+          },
+          {
+            "k": 5,
+            "model": "llama3:latest",
+            "n_trials": 5,
+            "pass_at_1": 0.6,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.6,
+            "passes": 3,
+            "task_id": "gsm8k_609"
+          },
+          {
+            "k": 5,
+            "model": "llama3:latest",
+            "n_trials": 5,
+            "pass_at_1": 0.8,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.8,
+            "passes": 4,
+            "task_id": "gsm8k_696"
+          },
+          {
+            "k": 5,
+            "model": "llama3:latest",
+            "n_trials": 5,
+            "pass_at_1": 0.0,
+            "pass_at_k": 0.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.0,
+            "passes": 0,
+            "task_id": "gsm8k_783"
+          },
+          {
+            "k": 5,
+            "model": "llama3:latest",
+            "n_trials": 5,
+            "pass_at_1": 0.0,
+            "pass_at_k": 0.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.0,
+            "passes": 0,
+            "task_id": "gsm8k_87"
+          },
+          {
+            "k": 5,
+            "model": "llama3:latest",
+            "n_trials": 5,
+            "pass_at_1": 0.8,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.8,
+            "passes": 4,
+            "task_id": "gsm8k_870"
+          },
+          {
+            "k": 5,
+            "model": "llama3:latest",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_957"
+          },
+          {
+            "k": 5,
+            "model": "qwen2.5-coder:14b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_0"
+          },
+          {
+            "k": 5,
+            "model": "qwen2.5-coder:14b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_1044"
+          },
+          {
+            "k": 5,
+            "model": "qwen2.5-coder:14b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_1131"
+          },
+          {
+            "k": 5,
+            "model": "qwen2.5-coder:14b",
+            "n_trials": 5,
+            "pass_at_1": 0.8,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.8,
+            "passes": 4,
+            "task_id": "gsm8k_1218"
+          },
+          {
+            "k": 5,
+            "model": "qwen2.5-coder:14b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_174"
+          },
+          {
+            "k": 5,
+            "model": "qwen2.5-coder:14b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_261"
+          },
+          {
+            "k": 5,
+            "model": "qwen2.5-coder:14b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_348"
+          },
+          {
+            "k": 5,
+            "model": "qwen2.5-coder:14b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_435"
+          },
+          {
+            "k": 5,
+            "model": "qwen2.5-coder:14b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_522"
+          },
+          {
+            "k": 5,
+            "model": "qwen2.5-coder:14b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_609"
+          },
+          {
+            "k": 5,
+            "model": "qwen2.5-coder:14b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_696"
+          },
+          {
+            "k": 5,
+            "model": "qwen2.5-coder:14b",
+            "n_trials": 5,
+            "pass_at_1": 0.8,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.8,
+            "passes": 4,
+            "task_id": "gsm8k_783"
+          },
+          {
+            "k": 5,
+            "model": "qwen2.5-coder:14b",
+            "n_trials": 5,
+            "pass_at_1": 0.4,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 0.0,
+            "pass_rate": 0.4,
+            "passes": 2,
+            "task_id": "gsm8k_87"
+          },
+          {
+            "k": 5,
+            "model": "qwen2.5-coder:14b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_870"
+          },
+          {
+            "k": 5,
+            "model": "qwen2.5-coder:14b",
+            "n_trials": 5,
+            "pass_at_1": 1.0,
+            "pass_at_k": 1.0,
+            "pass_hat_k": 1.0,
+            "pass_rate": 1.0,
+            "passes": 5,
+            "task_id": "gsm8k_957"
+          }
+        ],
+        "comparisons": [
+          {
+            "alpha": 0.05,
+            "ci_high": 0.373333,
+            "ci_low": 0.053333,
+            "diff": 0.2,
+            "distinguishable": true,
+            "model_a": "gemma3:12b",
+            "model_b": "llama3:latest",
+            "n_tasks": 15,
+            "n_trials_per_cell": 5,
+            "p_value": 0.012797,
+            "rate_a": 0.933333,
+            "rate_b": 0.733333
+          },
+          {
+            "alpha": 0.05,
+            "ci_high": 0.066667,
+            "ci_low": -0.08,
+            "diff": 0.0,
+            "distinguishable": false,
+            "model_a": "gemma3:12b",
+            "model_b": "qwen2.5-coder:14b",
+            "n_tasks": 15,
+            "n_trials_per_cell": 5,
+            "p_value": 1.0,
+            "rate_a": 0.933333,
+            "rate_b": 0.933333
+          },
+          {
+            "alpha": 0.05,
+            "ci_high": -0.066667,
+            "ci_low": -0.346667,
+            "diff": -0.2,
+            "distinguishable": true,
+            "model_a": "llama3:latest",
+            "model_b": "qwen2.5-coder:14b",
+            "n_tasks": 15,
+            "n_trials_per_cell": 5,
+            "p_value": 0.005799,
+            "rate_a": 0.733333,
+            "rate_b": 0.933333
+          }
+        ],
+        "models": [
+          "gemma3:12b",
+          "llama3:latest",
+          "qwen2.5-coder:14b"
+        ],
+        "n_indistinguishable_pairs": 1,
+        "single_run_unreliable_cells": [
+          "llama3:latest/gsm8k_1131",
+          "llama3:latest/gsm8k_1218",
+          "llama3:latest/gsm8k_174",
+          "llama3:latest/gsm8k_609",
+          "llama3:latest/gsm8k_696",
+          "llama3:latest/gsm8k_870",
+          "qwen2.5-coder:14b/gsm8k_1218",
+          "qwen2.5-coder:14b/gsm8k_783",
+          "qwen2.5-coder:14b/gsm8k_87"
         ]
       }
     }

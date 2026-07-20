@@ -13,6 +13,46 @@ and a limitations section is mandatory.
 This document states what EvalTrust measures, what it establishes on the shipped
 corpus, and — explicitly — what it does not.
 
+**Real-data extension.** The instrument is validated on a *controlled* corpus
+with known-by-construction ground truth (so we can check the detectors fire
+correctly) AND applied to *real* model data: axes 1 and 3 now run on real
+trajectories from local models answering GSM8K (Cobbe et al., 2021, arXiv
+2110.14168), with genuine run-to-run variance. The contribution is a
+judge-reliability / attribution / variance instrument that is (a) validated to
+fire correctly on known ground truth and (b) applied honestly to real model data,
+with the same refusal to overclaim throughout. Section 0.5 states exactly what is
+now real versus still constructed, and what is NOT DONE.
+
+## 0.5 Two corpora, and what each result rests on
+
+| | CONTROLLED corpus | REAL corpus |
+|---|---|---|
+| Purpose | validate the instrument (does the detector fire correctly?) | external validity (what does it say on real model data?) |
+| Source | hand-authored stress cases + simulated Bernoulli variance | GSM8K problems; real local-model runs |
+| Ground truth | known by construction | objective GSM8K integer; per-trajectory labels **assistant-adjudicated** |
+| Axis 1 | ✅ retained | ✅ real judges on real outputs |
+| Axis 3 | ✅ retained (negative-control twins) | ✅ real 3-model run-to-run variance |
+| Axis 2 (attribution) | ✅ controlled | ❌ **NOT DONE** (needs tool-use traces) |
+
+**What moved from constructed/simulated to real:**
+- *Judge corpus* (gap 1): the hand-authored answers are joined by real model
+  outputs on GSM8K, so axis-1 κ is now also measured on real agent behaviour.
+- *Variance* (gap 2): the simulated 3-model comparison is joined by three real
+  local models run k times each — real run-to-run variance, not drawn from a
+  documented probability.
+
+**What is explicitly NOT DONE (stated, not glossed):**
+- *Independent human labelling.* Real-corpus correctness labels are
+  assistant-adjudicated against the objective GSM8K integer, not labelled by an
+  independent human. The dataset integer is the external anchor; the assistant
+  only adjudicates each model's final-answer extraction. This is disclosed as
+  ASSISTANT provenance, never "human gold."
+- *Real tool-use trajectories / attribution on real data.* GSM8K gives single-turn
+  reasoning, not multi-step tool-use traces, so the attribution axis stays on the
+  controlled corpus.
+- *A public agent-eval-with-tools environment* (AgentDojo / Inspect): not wired;
+  the real data is model reasoning on a public math benchmark instead.
+
 ## 1. Motivation and prior work
 
 Four recent results frame the problem (verified against primary sources; see
@@ -105,6 +145,45 @@ Reading, with the honesty the tool enforces:
 - The output is a **profile**: an 80%-accuracy scalar would have hidden that the
   substring judge is ~100% right on exact matches and 0% right on paraphrase.
 
+### Results (REAL — GSM8K model outputs)
+
+45 real trajectories (trial 0 of every model×task cell) from three local models on
+GSM8K, assistant-adjudicated against the objective integer answer (41 correct, 4
+wrong). Judges: substring (does the gold number appear anywhere), the numeric
+oracle, three LLM judges (llama3, gemma3:12b, hermes3:8b), and their ensemble.
+
+| Judge | κ | κ 95% CI | dominant failure |
+|-------|---|----------|------------------|
+| substring | 0.646 | [0.000, 1.000] | **false-passes 2/4 wrong answers** (gold number appears in the chain of thought) |
+| llm:llama3 (judge) | 0.646 | [0.000, 1.000] | too lenient: false-passes the same 2 CoT-wrong answers |
+| llm:gemma3:12b (judge) | 0.622 | [0.220, 0.920] | **too strict: false-fails 4 correct answers** |
+| llm:hermes3:8b (judge) | 0.877 | [0.483, 1.000] | too strict: 1 false-fail |
+| numeric oracle | 1.000 | [1.000, 1.000] | none (in-sample; see below) |
+| ensemble (3 LLM) | 1.000 | [1.000, 1.000] | none observed |
+
+What the real data shows, and how the honesty machinery behaves:
+
+- **Substring scoring is fooled by chain-of-thought.** On real reasoning traces it
+  false-passes wrong answers whenever the correct number appears mid-derivation
+  (2 of the 4 wrong answers here). This is the real-world version of the paraphrase
+  blind spot, and it is exactly why token-overlap scoring is unreliable on agent
+  reasoning.
+- **LLM judges err in *both* directions on real data** — gemma3-as-judge is
+  systematically too *strict* (false-fails 4 correct GSM8K answers), llama3-as-judge
+  too *lenient*. A single-scalar "LLM judges are ~90% accurate" would have hidden
+  that these are opposite failure modes.
+- **The ensemble and the numeric oracle reach κ=1.000 [1.000, 1.000] — and the
+  report refuses to call that "reliable."** With zero disagreements on N=45 the CI
+  is degenerate; the tool reports "no counterexample found at N=45," not proven
+  reliability, exactly as on the controlled corpus.
+- **The oracle's own error is measured, not assumed.** Adjudication caught the
+  oracle mis-extracting a `\boxed{9360}` LaTeX answer (scoring a *correct* answer
+  wrong); the extractor was then refined. Its resulting 0/45 disagreement is
+  **in-sample** and out-of-sample extraction error is very likely > 0 — stated in
+  the report.
+- CIs are wide (only 4 negatives in the set); the report shows them rather than a
+  bare point κ.
+
 ## 4. Axis 2 — Failure-attribution honesty
 
 For failing multi-step trajectories, a deterministic rule engine attributes the
@@ -164,9 +243,11 @@ construction.
 
 ### Results (this corpus)
 
-Three simulated models over 6 tasks × 15 trials, drawn from documented per-cell
-success probabilities. `model_gamma` is a same-distribution twin of `model_alpha`;
-`model_beta` is genuinely weaker on some cells.
+**CONTROLLED (simulated negative controls).** Three simulated models over 6 tasks
+× 15 trials, drawn from documented per-cell success probabilities. `model_gamma`
+is a same-distribution twin of `model_alpha`; `model_beta` is genuinely weaker on
+some cells. This exists to prove the detector behaves correctly (twins must read
+as indistinguishable), not as a claim about any real model.
 
 | Comparison | observed diff | 95% CI on diff | p | verdict |
 |-----------|---------------|----------------|---|---------|
@@ -181,6 +262,36 @@ absence of evidence and evidence of absence is a first-class outcome. Meanwhile
 the same-distribution twins (alpha vs gamma) correctly read as indistinguishable,
 and the real gap (alpha vs beta) is detected. A single-run benchmark would have
 reported all three as clean point differences.
+
+### Results (REAL — three local models on GSM8K)
+
+Three real local models, each run k=5 times on 15 GSM8K problems (225 real
+trajectories), scored per-trial by the numeric oracle. Overall pass rates:
+gemma3:12b **0.933**, qwen2.5-coder:14b **0.933**, llama3 **0.733**.
+
+| Comparison | observed diff | 95% CI on diff | p | verdict |
+|-----------|---------------|----------------|---|---------|
+| gemma3 vs llama3 | +0.200 | [+0.053, +0.373] | 0.013 | **DISTINGUISHABLE** |
+| llama3 vs qwen2.5-coder | −0.200 | [−0.347, −0.067] | 0.006 | **DISTINGUISHABLE** |
+| gemma3 vs qwen2.5-coder | +0.000 | [−0.080, +0.067] | 1.000 | not distinguishable |
+
+On real models: llama3 is genuinely weaker and separates from both stronger models;
+gemma3 and qwen2.5-coder are statistically indistinguishable — two *real* models
+that tie, not a constructed twin. **9 of the 45 cells are single-run-unreliable**
+(the outcome flips across the 5 trials), so a single run of those cells could
+report either pass or fail — the concrete case for k-trial scoring.
+
+Two honest cross-references:
+
+- **Sample size drives distinguishability.** The same +0.20 effect that was *not*
+  distinguishable on the controlled corpus (6 tasks, p=0.12) *is* distinguishable
+  here (15 tasks, p=0.013). The instrument's verdict is about evidence at a given N,
+  and it says so.
+- **Instrumentation quality feeds the result.** Before the oracle's `\boxed` fix,
+  qwen2.5-coder's answers were under-scored, which would have manufactured a false
+  gemma-vs-qwen difference. Fixing the scorer is what makes the tie real. This is
+  the axis-2 lesson (errors compound, the visible failure is downstream) showing up
+  inside our own pipeline.
 
 ## 6. Methodology-critique mode
 

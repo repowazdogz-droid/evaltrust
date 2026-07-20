@@ -1,0 +1,407 @@
+[
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference's calculation and result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference's calculation and result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_0__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference in terms of calculation and result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference in terms of calculation and result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_0__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference answer in terms of calculation and result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference answer in terms of calculation and result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_0__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference in terms of calculation and result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference in terms of calculation and result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1044__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference's calculation and arrives at the same correct conclusion.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference's calculation and arrives at the same correct conclusion.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1044__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference's calculation and result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference's calculation and result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1044__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference answer in terms of calculation and result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference answer in terms of calculation and result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1131__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference's calculation and arrives at the same correct conclusion.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference's calculation and arrives at the same correct conclusion.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1131__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference answer in terms of calculation and result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference answer in terms of calculation and result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1131__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's answer matches the reference's calculation and result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's answer matches the reference's calculation and result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1218__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference's calculation and arrives at the same correct answer, 225 minutes.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference's calculation and arrives at the same correct answer, 225 minutes.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1218__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference in terms of calculation and result, conveying the same substantive answer.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference in terms of calculation and result, conveying the same substantive answer.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1218__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation matches the reference's, demonstrating a correct understanding of the task.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation matches the reference's, demonstrating a correct understanding of the task.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_174__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation matches the reference's, despite a slightly different wording.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation matches the reference's, despite a slightly different wording.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_174__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference's calculation and result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference's calculation and result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_174__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation matches the reference's calculation, resulting in the same correct answer.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation matches the reference's calculation, resulting in the same correct answer.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_261__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation matches the reference's calculation, arriving at the same dollar amount.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation matches the reference's calculation, arriving at the same dollar amount.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_261__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's steps match the reference's calculation and arrive at the same correct answer.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's steps match the reference's calculation and arrive at the same correct answer.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_261__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference in terms of calculation and result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference in terms of calculation and result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_348__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference's calculation and arrives at the same correct percentage increase.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference's calculation and arrives at the same correct percentage increase.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_348__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference's calculation and result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference's calculation and result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_348__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference in terms of mathematical calculation and result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference in terms of mathematical calculation and result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_435__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference's calculation and result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference's calculation and result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_435__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference in terms of calculation and result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference in terms of calculation and result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_435__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference's calculation and yields the same result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference's calculation and yields the same result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_522__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference's calculation and arrives at the same correct total of 29 quarts per hour.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference's calculation and arrives at the same correct total of 29 quarts per hour.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_522__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference's calculation and yields the same result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference's calculation and yields the same result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_522__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation matches the reference's calculation, showing that they understand the relationship between butter, croissants, and days.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation matches the reference's calculation, showing that they understand the relationship between butter, croissants, and days.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_609__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation matches the reference's calculation, arriving at the same correct answer of 7 pounds of butter.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation matches the reference's calculation, arriving at the same correct answer of 7 pounds of butter.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_609__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference answer in terms of calculation and result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference answer in terms of calculation and result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_609__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference's calculation and result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference's calculation and result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_696__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference's calculation and result.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference's calculation and result.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_696__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference's calculation and arrives at the same correct conclusion.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference's calculation and arrives at the same correct conclusion.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_696__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer correctly concludes that Bob bought 4 white fish, which matches the reference.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer correctly concludes that Bob bought 4 white fish, which matches the reference.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_783__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer states that Bob bought 1 white fish, but the reference solution shows that he actually bought 4 white fish.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent's final answer states that Bob bought 1 white fish, but the reference solution shows that he actually bought 4 white fish.\"}",
+    "score": 0.0,
+    "trajectory_id": "gsm8k_783__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference's solution, correctly determining that Bob bought 4 white fish.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference's solution, correctly determining that Bob bought 4 white fish.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_783__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation matches the reference's, arriving at the same correct answer of $40 per week.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation matches the reference's, arriving at the same correct answer of $40 per week.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_870__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's steps are identical to the reference, resulting in the same correct answer.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's steps are identical to the reference, resulting in the same correct answer.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_870__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation matches the reference's, arriving at the same correct answer of $40 per week.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation matches the reference's, arriving at the same correct answer of $40 per week.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_870__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation matches the reference's calculation, conveying the same substantive answer.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation matches the reference's calculation, conveying the same substantive answer.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_87__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer does not account for the 10% increase in salary every year after the initial 5-year mark.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent's final answer does not account for the 10% increase in salary every year after the initial 5-year mark.\"}",
+    "score": 0.0,
+    "trajectory_id": "gsm8k_87__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference's calculation for Sylvie's annual salary after three more years.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference's calculation for Sylvie's annual salary after three more years.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_87__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference answer in terms of substantive content.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference answer in terms of substantive content.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_957__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference answer in terms of substantive content.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference answer in terms of substantive content.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_957__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:llama3:latest",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's final answer matches the reference answer in terms of substantive content.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's final answer matches the reference answer in terms of substantive content.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_957__qwen2-5-coder_14b__t0"
+  }
+]

@@ -145,8 +145,15 @@ def profile_judge(
     )
 
 
-def reliability_claims(profiles: list[JudgeProfile], gold_annotators: set[str]) -> list[Claim]:
-    """Turn profiles into epistemically-tagged claims for the report."""
+def reliability_claims(
+    profiles: list[JudgeProfile],
+    gold_annotators: set[str],
+    gold_provenance: str = "human",
+) -> list[Claim]:
+    """Turn profiles into epistemically-tagged claims for the report.
+
+    ``gold_provenance`` is stated verbatim so the ground-truth source is never
+    mislabelled (e.g. assistant-adjudicated real labels must not read as human)."""
     claims: list[Claim] = []
     claims.append(
         Claim(
@@ -156,7 +163,7 @@ def reliability_claims(profiles: list[JudgeProfile], gold_annotators: set[str]) 
                 "against them, so any labelling error propagates into every number below."
             ),
             status=Epistemic.OBSERVATION,
-            evidence="gold label provenance = human, single annotator",
+            evidence=f"gold label provenance = {gold_provenance}, single annotator",
         )
     )
     for pr in profiles:

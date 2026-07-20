@@ -74,3 +74,14 @@ They exist and state the described claims, but are not landmark consensus works.
 ### Metric / determinism heritage EvalTrust reuses
 13. pass@k unbiased estimator: *Evaluating Large Language Models Trained on Code*
     (Codex/HumanEval), Chen et al., **arXiv 2107.03374** (2021).
+
+### Real task set
+14. **GSM8K** — *Training Verifiers to Solve Math Word Problems*, Cobbe, Kosaraju,
+    Bavarian, Chen, Jun, Kaiser, Plappert, Tworek, Hilton, Nakano, Hesse, Schulman,
+    **arXiv 2110.14168** (2021). Data: github.com/openai/grade-school-math
+    (**MIT license**, "Copyright (c) 2021 OpenAI"; repo archived read-only Apr 2026).
+    Verified against the arXiv page and the LICENSE file; test-split schema
+    (`question`, `answer` ending in `#### N`) confirmed from the raw file.
+    _Caveat carried from verification:_ integer-only final answers were confirmed on
+    sampled lines, not enumerated over all 1,319 test rows; the parser fails loudly
+    rather than mislabel if a selected item is non-integer.

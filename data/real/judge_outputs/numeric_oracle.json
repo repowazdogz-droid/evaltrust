@@ -1,0 +1,407 @@
+[
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=18.0 gold=18.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_0__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=18.0 gold=18.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_0__llama3_latest__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=18.0 gold=18.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_0__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=1.0 gold=1.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1044__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=1.0 gold=1.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1044__llama3_latest__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=1.0 gold=1.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1044__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=96.0 gold=96.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1131__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=96.0 gold=96.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1131__llama3_latest__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=96.0 gold=96.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1131__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=225.0 gold=225.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1218__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=225.0 gold=225.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1218__llama3_latest__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=225.0 gold=225.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1218__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=95.0 gold=95.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_174__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "extracted=87.0 gold=95.0",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "gsm8k_174__llama3_latest__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=95.0 gold=95.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_174__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=62.0 gold=62.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_261__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=62.0 gold=62.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_261__llama3_latest__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=62.0 gold=62.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_261__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=10.0 gold=10.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_348__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=10.0 gold=10.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_348__llama3_latest__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=10.0 gold=10.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_348__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=5.0 gold=5.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_435__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=5.0 gold=5.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_435__llama3_latest__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=5.0 gold=5.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_435__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=29.0 gold=29.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_522__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=29.0 gold=29.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_522__llama3_latest__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=29.0 gold=29.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_522__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=7.0 gold=7.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_609__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=7.0 gold=7.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_609__llama3_latest__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=7.0 gold=7.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_609__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=145.0 gold=145.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_696__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=145.0 gold=145.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_696__llama3_latest__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=145.0 gold=145.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_696__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=4.0 gold=4.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_783__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "extracted=1.0 gold=4.0",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "gsm8k_783__llama3_latest__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=4.0 gold=4.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_783__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=40.0 gold=40.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_870__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=40.0 gold=40.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_870__llama3_latest__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=40.0 gold=40.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_870__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "extracted=878.46 gold=9360.0",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "gsm8k_87__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": false,
+    "provenance": "deterministic",
+    "rationale": "extracted=660.0 gold=9360.0",
+    "raw": "",
+    "score": 0.0,
+    "trajectory_id": "gsm8k_87__llama3_latest__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=9360.0 gold=9360.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_87__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=45.0 gold=45.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_957__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=45.0 gold=45.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_957__llama3_latest__t0"
+  },
+  {
+    "judge_name": "numeric_oracle",
+    "passed": true,
+    "provenance": "deterministic",
+    "rationale": "extracted=45.0 gold=45.0",
+    "raw": "",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_957__qwen2-5-coder_14b__t0"
+  }
+]

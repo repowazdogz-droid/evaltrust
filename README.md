@@ -42,18 +42,39 @@ pip install -e '.[dev]'       # + pytest, mypy
 # Regenerating LLM-judge verdicts additionally needs a local Ollama server.
 ```
 
+## Two corpora: instrument validation + external validity
+
+- **CONTROLLED** — hand-authored stress cases and simulated variance, with ground
+  truth known by construction. This validates that the detectors *fire correctly*
+  (it is the right tool for negative controls).
+- **REAL** — real local-model runs on GSM8K (Cobbe et al., 2021, arXiv 2110.14168),
+  with objective integer ground truth and genuine run-to-run variance. This tests
+  *external validity*: what the instrument says on real model data.
+
+Axes 1 and 3 report **both**, clearly labelled. Axis 2 (attribution) stays on the
+controlled corpus — GSM8K gives single-turn reasoning, not tool-use traces — so
+real-trajectory attribution is **NOT DONE** and marked as such. Real-corpus
+correctness labels are **assistant-adjudicated** against the objective GSM8K
+integer, never called "human gold"; independent human labelling is **NOT DONE**.
+
 ## Reproduce every number
 
+Analysis (no model access needed — committed traces + cached verdicts):
 ```bash
-python scripts/build_corpus.py     # write raw traces + gold + ground truth
-python scripts/run_judges.py       # deterministic judges (+ LLM judges if Ollama is up)
 python scripts/build_report.py     # assemble writeup/report.{json,md}
 python scripts/recompute.py        # rebuild and assert byte-identical digest
 pytest -q                          # unit tests + negative controls
 ```
 
-The committed `data/` already contains raw traces and cached judge verdicts, so
-`build_report.py` and `recompute.py` run with no model access.
+Regenerate from scratch (needs Ollama + network for the real corpus):
+```bash
+python scripts/build_corpus.py      # controlled raw traces + gold + ground truth
+python scripts/run_judges.py        # controlled judges (deterministic + LLM)
+python scripts/fetch_gsm8k.py       # real task set (GSM8K test slice, committed)
+python scripts/run_real_agents.py   # real model trajectories (3 models x 15 tasks x k)
+python scripts/adjudicate_subset.py # emit subset to adjudicate -> data/real/adjudicated.json
+python scripts/run_real_judges.py   # judges over the adjudicated real subset
+```
 
 ## What a real run finds (this corpus)
 
@@ -73,6 +94,20 @@ On the 38-item human-gold judge corpus:
   **not statistically distinguishable** at k=15 (p=0.12) — a "difference" that
   does not survive run-to-run variance — while a same-distribution twin correctly
   reads as indistinguishable and a real gap is detected.
+
+On the **REAL** corpus (three local models on 15 GSM8K problems, 225 trajectories;
+45 assistant-adjudicated for axis 1):
+
+- **substring is fooled by chain-of-thought** — it false-passes wrong answers when
+  the correct number appears mid-derivation (κ=0.646), while the numeric oracle,
+  reading the *final* answer, does not.
+- **LLM judges err in both directions**: gemma3-as-judge too strict (false-fails 4
+  correct answers, κ=0.622), llama3-as-judge too lenient (κ=0.646). The ensemble
+  reaches κ=1.000 — flagged as "no counterexample at N=45," not proven reliable.
+- **Real run-to-run variance**: llama3 (0.733) separates from gemma3/qwen2.5-coder
+  (both 0.933, and statistically indistinguishable from each other); 9/45 cells
+  flip outcome across trials. The oracle's own `\boxed{}` mis-extraction was caught
+  by adjudication and is reported, not hidden.
 
 Exact figures live in `writeup/report.md` and recompute from `data/`.
 

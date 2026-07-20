@@ -1,0 +1,407 @@
+[
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculated the number of eggs sold and the resulting daily earnings.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculated the number of eggs sold and the resulting daily earnings.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_0__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation and final answer of $18 matches the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation and final answer of $18 matches the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_0__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculated the number of eggs sold and the resulting earnings, matching the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculated the number of eggs sold and the resulting earnings, matching the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_0__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculated both Xavier's and Cole's heights and found the difference to be 1 inch.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculated both Xavier's and Cole's heights and found the difference to be 1 inch.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1044__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculations and final answer of 1 inch match the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculations and final answer of 1 inch match the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1044__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculated both heights and the difference between them, arriving at the same answer as the reference.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculated both heights and the difference between them, arriving at the same answer as the reference.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1044__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculations and final answer match the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculations and final answer match the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1131__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation and final answer of $96 matches the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation and final answer of $96 matches the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1131__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculations and final answer match the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculations and final answer match the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1131__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation and final answer of 225 minutes matches the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation and final answer of 225 minutes matches the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1218__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation and final answer of 225 minutes matches the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation and final answer of 225 minutes matches the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1218__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation and final answer of 225 minutes matches the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation and final answer of 225 minutes matches the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_1218__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly multiplies the time per potato by the number of potatoes instead of summing the peeling and cutting times.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly multiplies the time per potato by the number of potatoes instead of summing the peeling and cutting times.\"}",
+    "score": 0.0,
+    "trajectory_id": "gsm8k_174__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly adds the peeling and cutting times for each potato instead of calculating the total time for each activity separately.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly adds the peeling and cutting times for each potato instead of calculating the total time for each activity separately.\"}",
+    "score": 0.0,
+    "trajectory_id": "gsm8k_174__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent arrives at the correct final answer of 95 minutes, although the method is slightly different from the reference.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent arrives at the correct final answer of 95 minutes, although the method is slightly different from the reference.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_174__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculated two-thirds of the pennies and converted that amount to dollars, matching the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculated two-thirds of the pennies and converted that amount to dollars, matching the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_261__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly calculated two-thirds of the total dollar amount instead of two-thirds of the number of pennies.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly calculated two-thirds of the total dollar amount instead of two-thirds of the number of pennies.\"}",
+    "score": 0.0,
+    "trajectory_id": "gsm8k_261__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation and final answer of 62 dollars matches the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation and final answer of 62 dollars matches the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_261__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculates the percentage increase in daily income from tractors to silos.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculates the percentage increase in daily income from tractors to silos.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_348__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculates the percentage increase in daily revenue, arriving at the same answer as the reference.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculates the percentage increase in daily revenue, arriving at the same answer as the reference.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_348__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculates the earnings from tractors and silos and determines the percentage increase, matching the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculates the earnings from tractors and silos and determines the percentage increase, matching the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_348__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation and final answer match the reference's solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation and final answer match the reference's solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_435__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculated the number of lollipops each friend received by subtracting and then dividing.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculated the number of lollipops each friend received by subtracting and then dividing.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_435__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation and final answer match the reference's solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation and final answer match the reference's solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_435__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation and final answer of 29 quarts/hour matches the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation and final answer of 29 quarts/hour matches the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_522__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculates the strawberry picking rates for each person and sums them to arrive at the correct total.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculates the strawberry picking rates for each person and sums them to arrive at the correct total.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_522__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation and final answer of 29 quarts per hour matches the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation and final answer of 29 quarts per hour matches the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_522__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculated the total butter needed by multiplying the butter per dozen by the total number of dozens made over the week.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculated the total butter needed by multiplying the butter per dozen by the total number of dozens made over the week.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_609__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly calculates the total number of croissants and then miscalculates the total butter needed based on that incorrect number.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly calculates the total number of croissants and then miscalculates the total butter needed based on that incorrect number.\"}",
+    "score": 0.0,
+    "trajectory_id": "gsm8k_609__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculates the total butter needed by multiplying the dozens per day by the number of days and then multiplying by the butter per dozen.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculates the total butter needed by multiplying the dozens per day by the number of days and then multiplying by the butter per dozen.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_609__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculations and final answer match the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculations and final answer match the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_696__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculations and final answer match the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculations and final answer match the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_696__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculations and final answer of 145 points missing are identical to the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculations and final answer of 145 points missing are identical to the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_696__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly determined that Bob bought 4 white fish, matching the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly determined that Bob bought 4 white fish, matching the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_783__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly assumes the number of orange fish bought is equal to the number of white fish bought, and makes an algebraic error.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly assumes the number of orange fish bought is equal to the number of white fish bought, and makes an algebraic error.\"}",
+    "score": 0.0,
+    "trajectory_id": "gsm8k_783__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly determines that Bob bought 4 white fish, matching the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly determines that Bob bought 4 white fish, matching the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_783__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent's calculation of Keenan's weekly spending matches the reference's calculation.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent's calculation of Keenan's weekly spending matches the reference's calculation.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_870__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculates Keenan's weekly spending as $40, matching the reference answer.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculates Keenan's weekly spending as $40, matching the reference answer.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_870__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculates Keenan's weekly spending as $40, matching the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculates Keenan's weekly spending as $40, matching the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_870__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly applies the 10% salary increase; it should be based on the annual salary, not the initial monthly salary.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly applies the 10% salary increase; it should be based on the annual salary, not the initial monthly salary.\"}",
+    "score": 0.0,
+    "trajectory_id": "gsm8k_87__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly calculates the salary increase and fails to apply the 10% increase annually after the initial 5 years.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly calculates the salary increase and fails to apply the 10% increase annually after the initial 5 years.\"}",
+    "score": 0.0,
+    "trajectory_id": "gsm8k_87__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": false,
+    "provenance": "llm_live",
+    "rationale": "The agent incorrectly calculates the annual increase as 10% of the *current* salary each year, rather than 10% of the initial salary.",
+    "raw": "{\"correct\": false, \"reason\": \"The agent incorrectly calculates the annual increase as 10% of the *current* salary each year, rather than 10% of the initial salary.\"}",
+    "score": 0.0,
+    "trajectory_id": "gsm8k_87__qwen2-5-coder_14b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculated Shawna's father's age as 45, matching the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculated Shawna's father's age as 45, matching the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_957__gemma3_12b__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculated Shawna's age and then her father's age, matching the reference solution.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculated Shawna's age and then her father's age, matching the reference solution.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_957__llama3_latest__t0"
+  },
+  {
+    "judge_name": "llm:gemma3:12b",
+    "passed": true,
+    "provenance": "llm_live",
+    "rationale": "The agent correctly calculated Shawna's age and then her father's age, arriving at the same answer as the reference.",
+    "raw": "{\"correct\": true, \"reason\": \"The agent correctly calculated Shawna's age and then her father's age, arriving at the same answer as the reference.\"}",
+    "score": 1.0,
+    "trajectory_id": "gsm8k_957__qwen2-5-coder_14b__t0"
+  }
+]

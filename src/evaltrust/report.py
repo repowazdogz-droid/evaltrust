@@ -38,11 +38,67 @@ def build_judge_axis(
         for name in sorted(verdicts_by_judge)
     ]
     annotators = {g.annotator for g in gold.values()}
-    claims = jr.reliability_claims(profiles, annotators)
+    provenances = {g.provenance.value for g in gold.values()}
+    claims = jr.reliability_claims(profiles, annotators, gold_provenance="/".join(sorted(provenances)))
     return {
         "profiles": [p.to_json() for p in profiles],
         "claims": [c.to_json() for c in claims],
     }
+
+
+def build_real_judge_axis(
+    gold: dict[str, GoldLabel],
+    verdicts_by_judge: dict[str, dict[str, JudgeVerdict]],
+    kappa_ci_reps: int = 5000,
+) -> dict[str, Any]:
+    """Axis 1 on REAL model outputs (GSM8K).
+
+    Ground truth is the objective GSM8K integer; per-trajectory labels are
+    assistant-adjudicated (extract each model's final answer, compare to that
+    integer). This is disclosed as assistant-adjudication, NOT independent human
+    annotation, which is marked NOT DONE. The numeric oracle is profiled as a
+    judge, so its own extraction-error rate is visible rather than assumed zero.
+    """
+    profiles = [
+        jr.profile_judge(name, gold, verdicts_by_judge[name], kappa_ci_reps=kappa_ci_reps)
+        for name in sorted(verdicts_by_judge)
+    ]
+    annotators = {g.annotator for g in gold.values()}
+    claims = [
+        Claim(
+            text=("REAL corpus: judges are profiled on real outputs from local models answering "
+                  "GSM8K (arXiv 2110.14168). Ground truth is the objective GSM8K integer answer; "
+                  f"per-trajectory labels are ASSISTANT-ADJUDICATED (annotators={sorted(annotators)}) "
+                  "against that integer, on n=" + str(len(gold)) + " trajectories. Independent human "
+                  "annotation was NOT performed (NOT DONE)."),
+            status=Epistemic.OBSERVATION,
+            evidence="label provenance = assistant; correctness anchored to the dataset's objective answer",
+        ).to_json()
+    ]
+    provenances = {g.provenance.value for g in gold.values()}
+    claims.extend(
+        c.to_json()
+        for c in jr.reliability_claims(profiles, annotators,
+                                       gold_provenance="/".join(sorted(provenances)))
+    )
+    # Surface the oracle's own reliability explicitly.
+    for pr in profiles:
+        if pr.judge_name == "numeric_oracle":
+            mis = pr.confusion.fp + pr.confusion.fn
+            note = (
+                f"The numeric oracle used to score axis 3 at scale disagrees with adjudication on "
+                f"{mis}/{pr.n} real trajectories (kappa={pr.kappa:.3f}). Adjudication first surfaced a "
+                "\\boxed{} LaTeX mis-extraction (a correct answer scored wrong); the extractor was then "
+                "refined to handle it, so this agreement is IN-SAMPLE and out-of-sample extraction error "
+                "is likely > 0. The oracle is the trusted base of axis-3 real scoring; its error is "
+                "measured and disclosed, not assumed zero."
+            )
+            claims.append(Claim(
+                text=note,
+                status=Epistemic.OBSERVATION if mis > 0 else Epistemic.INFERENCE,
+                evidence=f"numeric_oracle confusion={pr.confusion.to_json()}; refined in-sample",
+            ).to_json())
+    return {"profiles": [p.to_json() for p in profiles], "claims": claims}
 
 
 def build_attribution_axis(
@@ -150,6 +206,23 @@ _LIMITATIONS = [
     "observable without a correct-tool oracle and are deliberately never asserted as OBSERVED.",
     "Model comparisons are pairwise; with several models the family-wise error rate is not corrected "
     "here. Treat individual p-values accordingly.",
+    "REAL corpus ground truth: for the GSM8K real corpus, per-trajectory correctness labels are "
+    "ASSISTANT-ADJUDICATED against the dataset's objective integer answer, NOT labelled by an "
+    "independent human. Independent human annotation is NOT DONE. Correctness is objective for "
+    "arithmetic, but final-answer extraction can still err; the numeric oracle's disagreement with "
+    "adjudication is reported, not assumed zero.",
+    "REAL corpus size: the real judge subset and the per-cell trial count (k) are small. Real-corpus "
+    "kappa CIs are wide and the same zero-disagreement refusal applies: perfect agreement reads as "
+    "'no counterexample at this N', not proven reliability.",
+    "REAL model selection: three specific local models on 15 GSM8K problems. Results do not generalise "
+    "to other models, larger GSM8K samples, or non-arithmetic tasks. Some judge models overlap with "
+    "the answer-generating models, so self-preference bias is possible and uncorrected.",
+    "REAL trajectories are single-turn reasoning outputs, not multi-step tool-use agent traces. The "
+    "attribution axis (axis 2) therefore stays on the controlled corpus; failure attribution on real "
+    "tool-use trajectories is NOT DONE.",
+    "The simulated variance corpus is retained as an instrument-validation / negative-control "
+    "demonstration (same-distribution twins must read as indistinguishable), NOT as a claim about any "
+    "real model.",
 ]
 
 
@@ -163,11 +236,25 @@ def assemble(sections: dict[str, Any], meta: dict[str, Any]) -> dict[str, Any]:
     return report
 
 
+# Ordered (section-key, heading) pairs. CONTROLLED sections validate the
+# instrument on known ground truth; REAL sections apply it to real model data.
+SECTION_ORDER: list[tuple[str, str]] = [
+    ("judge_reliability", "Axis 1 — Judge reliability (CONTROLLED: instrument validation)"),
+    ("judge_reliability_real", "Axis 1 — Judge reliability (REAL: GSM8K model outputs)"),
+    ("attribution", "Axis 2 — Failure-attribution honesty (CONTROLLED)"),
+    ("variance", "Axis 3 — Variance-honest scoring (CONTROLLED: simulated negative controls)"),
+    ("variance_real", "Axis 3 — Variance-honest scoring (REAL: 3 local models on GSM8K)"),
+    ("critique", "Methodology critique"),
+]
+
+
 def render_markdown(report: dict[str, Any]) -> str:
     lines: list[str] = []
     lines.append("# EvalTrust report\n")
     lines.append(f"_Digest_: `{report['digest']}`\n")
-    lines.append("Every claim below is tagged **[OBSERVATION]**, **[INFERENCE]**, or **[UNKNOWN]**.\n")
+    lines.append("Every claim below is tagged **[OBSERVATION]**, **[INFERENCE]**, or **[UNKNOWN]**. "
+                 "CONTROLLED sections validate the instrument on known ground truth; REAL sections "
+                 "apply it to real model data.\n")
 
     def emit_claims(title: str, claims: list[dict[str, Any]]) -> None:
         lines.append(f"## {title}\n")
@@ -179,14 +266,9 @@ def render_markdown(report: dict[str, Any]) -> str:
         lines.append("")
 
     sec = report["sections"]
-    if "judge_reliability" in sec:
-        emit_claims("Axis 1 — Judge reliability", sec["judge_reliability"]["claims"])
-    if "attribution" in sec:
-        emit_claims("Axis 2 — Failure-attribution honesty", sec["attribution"]["claims"])
-    if "variance" in sec:
-        emit_claims("Axis 3 — Variance-honest scoring", sec["variance"]["claims"])
-    if "critique" in sec:
-        emit_claims("Methodology critique", sec["critique"]["claims"])
+    for key, title in SECTION_ORDER:
+        if key in sec:
+            emit_claims(title, sec[key]["claims"])
 
     lines.append("## Limitations (what this does NOT establish)\n")
     for lim in report["limitations"]:

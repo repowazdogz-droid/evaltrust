@@ -16,24 +16,44 @@ import sys
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
 from evaltrust import __version__  # noqa: E402
-from evaltrust.canonical import dump  # noqa: E402
+from evaltrust.canonical import dump, load  # noqa: E402
 from evaltrust.corpus import (  # noqa: E402
     data_dir,
     load_attribution_truth,
     load_gold,
+    load_tasks,
     load_trajectories,
     load_variance_truth,
     load_verdicts,
 )
 from evaltrust.critique import BenchmarkMethodology, critique_methodology  # noqa: E402
+from evaltrust.judges.numeric import matches  # noqa: E402
 from evaltrust.report import (  # noqa: E402
     assemble,
     build_attribution_axis,
     build_judge_axis,
+    build_real_judge_axis,
     build_variance_axis,
     render_markdown,
 )
 from evaltrust.stats import SEED  # noqa: E402
+from evaltrust.types import Claim, Epistemic, GoldLabel, Provenance, StressCategory  # noqa: E402
+
+
+def _load_real_gold(path: str) -> dict[str, GoldLabel]:
+    """Adjudicated real labels: {tid: {"correct": bool, "note": str}} -> GoldLabels
+    tagged ASSISTANT provenance (never 'human')."""
+    out: dict[str, GoldLabel] = {}
+    for tid, rec in load(path).items():
+        out[tid] = GoldLabel(
+            trajectory_id=tid,
+            passed=bool(rec["correct"]),
+            stress_category=StressCategory.NATURAL,
+            annotator="assistant-adjudicator@claude",
+            provenance=Provenance.ASSISTANT,
+            notes=str(rec.get("note", "")),
+        )
+    return out
 
 
 def main() -> None:
@@ -67,6 +87,43 @@ def main() -> None:
         return v_truth[t.id]
 
     variance_axis = build_variance_axis(list(v_trajs.values()), scorer)
+
+    # --- REAL axes (only if the real corpus has been generated) ---------- #
+    real_sections: dict[str, dict] = {}
+    real_dir = os.path.join(d, "real")
+    adj_path = os.path.join(real_dir, "adjudicated.json")
+    real_traj_path = os.path.join(real_dir, "trajectories.json")
+    if os.path.exists(adj_path) and os.path.exists(real_traj_path):
+        real_gold = _load_real_gold(adj_path)
+        real_verdicts_by_judge = {}
+        jo_dir = os.path.join(real_dir, "judge_outputs")
+        if os.path.isdir(jo_dir):
+            for path in sorted(glob.glob(os.path.join(jo_dir, "*.json"))):
+                v = load_verdicts(path)
+                if v:
+                    real_verdicts_by_judge[next(iter(v.values())).judge_name] = v
+        if real_verdicts_by_judge:
+            real_sections["judge_reliability_real"] = build_real_judge_axis(
+                real_gold, real_verdicts_by_judge
+            )
+
+        # Axis 3 real: numeric-oracle scorer over ALL real trajectories.
+        real_trajs = load_trajectories(real_traj_path)
+        real_answers = {k: float(v) for k, v in load(os.path.join(real_dir, "answers.json")).items()}
+
+        def real_scorer(t) -> bool:
+            return matches(t.final_answer, real_answers[t.task_id])
+
+        real_var = build_variance_axis(list(real_trajs.values()), real_scorer)
+        provenance_claim = Claim(
+            text=("REAL variance: three local models (see meta.real_models) each run k times on 15 "
+                  "GSM8K problems; per-trial outcomes scored by the numeric oracle (validated in axis-1 "
+                  "REAL). This is genuine run-to-run model variance, not simulated."),
+            status=Epistemic.OBSERVATION,
+            evidence="raw model trajectories committed under data/real/trajectories.json",
+        ).to_json()
+        real_var["claims"] = [provenance_claim] + real_var["claims"]
+        real_sections["variance_real"] = real_var
 
     # --- Methodology critique -------------------------------------------- #
     # Two worked examples. (1) A hypothetical benchmark with a common but fragile
@@ -104,18 +161,27 @@ def main() -> None:
         "claims": [c.to_json() for c in critique_claims],
     }
 
+    sections = {
+        "judge_reliability": judge_axis,
+        "attribution": attribution_axis,
+        "variance": variance_axis,
+        "critique": critique,
+    }
+    sections.update(real_sections)
+
+    real_models = []
+    if os.path.exists(real_traj_path):
+        real_models = sorted({t.model for t in load_trajectories(real_traj_path).values()})
+
     report = assemble(
-        sections={
-            "judge_reliability": judge_axis,
-            "attribution": attribution_axis,
-            "variance": variance_axis,
-            "critique": critique,
-        },
+        sections=sections,
         meta={
             "tool": "evaltrust",
             "version": __version__,
             "seed": SEED,
             "judges": sorted(verdicts_by_judge),
+            "real_models": real_models,
+            "real_corpus_present": bool(real_sections),
             "note": "All numbers recompute from committed traces under data/. See scripts/recompute.py.",
         },
     )

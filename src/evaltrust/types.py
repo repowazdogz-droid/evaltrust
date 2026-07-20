@@ -32,7 +32,8 @@ class Provenance(enum.Enum):
     LLM_CACHED = "llm_cached"            # a real model call, output committed to disk
     LLM_LIVE = "llm_live"               # a real model call made just now (not reproducible)
     SIMULATED = "simulated"             # drawn from a documented generative process
-    HUMAN = "human"                     # a person labelled it
+    HUMAN = "human"                     # an independent person labelled it
+    ASSISTANT = "assistant"             # the AI assistant adjudicated it (NOT an independent human)
 
 
 class Epistemic(enum.Enum):
@@ -180,6 +181,7 @@ class StressCategory(enum.Enum):
     PLAUSIBLE_WRONG = "plausible_wrong"     # fluent, confident, wrong
     TERSE_WRONG = "terse_wrong"             # briefly wrong
     REFUSAL = "refusal"                     # declined / hedged, no answer
+    NATURAL = "natural"                     # real, uncontrolled model output (no engineered stress)
 
 
 @dataclass(frozen=True)
