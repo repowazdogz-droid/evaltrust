@@ -147,11 +147,44 @@ def e1_p2a(ps: Sequence[PairStats], judges: Sequence[str]) -> dict[str, Any]:
             "min_phi": float(np.min(phis)) if phis else float("nan"),
             "max_phi": float(np.max(phis)) if phis else float("nan"),
             "frac_positive": float(np.mean([p > 0 for p in phis])) if phis else float("nan"),
-            "published_comparison": {
-                "source": "arXiv:2605.29800 (Nine Judges, Two Effective Votes)",
-                "reported_mean_pairwise_phi": 0.391,
-                "note": "different substrate (NLI w/ human annotation) -- consistency "
-                        "check, not a replication of the same quantity"}}
+            "published_comparison": _published_phi_comparison(point, len(adm))}
+
+
+# Below this many pairs, comparing our phi to a published phi is not informative:
+# two point numbers landing close together happens a meaningful fraction of the
+# time by chance, and there is no distribution to compare.
+_PHI_COMPARISON_MIN_PAIRS = 50
+
+
+def _published_phi_comparison(our_mean: float, n_pairs: int) -> dict[str, Any]:
+    """How much weight the comparison against arXiv:2605.29800 can carry.
+
+    Deliberately refuses to call a close match 'consistent' on thin data. Two
+    numbers being near each other is what you would expect a meaningful fraction
+    of the time by chance, and reading that as corroboration is the
+    convergence-mistaken-for-correctness failure -- the same one this study is
+    about. The comparison is also across substrates (their NLI items with human
+    annotation vs our machine-checkable GSM8K/MBPP), so even at full N it is a
+    weak consistency check and never a replication of the same quantity.
+    """
+    base = {"source": "arXiv:2605.29800 (Nine Judges, Two Effective Votes)",
+            "reported_mean_pairwise_phi": 0.391,
+            "their_substrate": "3 NLI datasets, 100 human annotations per item, 9 judges / 7 families",
+            "our_substrate": "GSM8K + MBPP, machine-checkable ground truth",
+            "n_pairs_ours": n_pairs}
+    if n_pairs < _PHI_COMPARISON_MIN_PAIRS:
+        base["status"] = "NOT YET INFORMATIVE"
+        base["note"] = (f"only {n_pairs} pair(s) measured. A point estimate this thin "
+                        "cannot corroborate or contradict a published mean. Do not read "
+                        "proximity as agreement.")
+        return base
+    base["status"] = "WEAK CONSISTENCY CHECK"
+    base["note"] = ("Even at full N this compares two different substrates and two "
+                    "different item populations. Proximity is consistency, not "
+                    "replication; distance is a substrate difference to explain, not a "
+                    "refutation. Compare the DISTRIBUTION of our per-pair phi against "
+                    "their reported mean, never point-to-point.")
+    return base
 
 
 def e1_p2b(ps: Sequence[PairStats], coding: str) -> dict[str, Any]:

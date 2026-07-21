@@ -116,3 +116,72 @@ The oracle's row is still printed in the per-judge table, with the reason stated
 inline, so a reader can see the number and why it is not evidence. Its 1.000 is
 also in-sample in a second sense already flagged in the base repository:
 out-of-sample extraction error is very likely greater than zero.
+
+### Where this argument stops working — the part that makes it auditable
+
+The reasoning above is **not** a general licence to drop judges after seeing
+their numbers, and it should not be reusable as one. It holds because of a
+specific, checkable property of *this* judge, and it fails the moment that
+property fails.
+
+**The load-bearing condition:** `exec-oracle` sits at accuracy exactly 1.000, so
+it is *incapable* of appearing in a low-accuracy pair. E1-P1 hunts for pairs with
+high agreement and mean accuracy ≤ 0.75. A judge at 1.000 drags every pair mean
+it enters upward by construction — the pair mean is `(1.000 + accB)/2 ≥ 0.5`, and
+reaching ≤ 0.75 would require its partner to be at ≤ 0.50. So the oracle can only
+ever *suppress* witnesses. Removing it is therefore an operation that can add
+witnesses but cannot remove one, which is the opposite direction from the one
+that would flatter the pre-registered prediction.
+
+**What would invalidate it.** The same-sounding argument would be illegitimate
+for any judge that could plausibly participate in a witness:
+
+- Excluding a judge at, say, accuracy 0.62 would be indefensible on these
+  grounds even with an equally tidy structural story attached, because such a
+  judge is exactly the kind that *generates* E1-P1 witnesses. Removing it could
+  delete a witness and flip the pre-registered outcome from CONFIRMED to NOT
+  CONFIRMED, or the reverse.
+- Excluding a judge whose accuracy is merely *high* (0.95, say) would also fail
+  this test. "High" is not "1.000": a 0.95 judge paired with a 0.55 judge gives a
+  pair mean of 0.75, which is exactly at the threshold. The argument depends on
+  the boundary case being arithmetically unreachable, not on the judge being
+  good.
+- Excluding a judge for a reason that is *correlated with the outcome* — "it
+  behaved strangely", "its verdicts look unreliable", "it disagreed with
+  everything" — is never defensible post-hoc, however structural the
+  justification sounds, because those are all descriptions of the result.
+
+**The general rule this instance obeys:** a post-hoc exclusion is admissible only
+when the excluded unit's possible contributions are bounded *away* from the
+outcome of interest by arithmetic that can be checked independently of the data —
+and when the direction of the bound is against the author's own prediction, not
+in favour of it. Both hold here. Neither would hold for a judge that could have
+been in a witness pair, and no future exclusion in this study will be justified
+by pointing at D7.
+
+---
+
+## D8 — per-judge verdict storage after a lost-update race *(data-handling fix)*
+
+Not a change to the design, but recorded because it briefly destroyed data.
+
+API judges and local judges are deliberately run **concurrently** (different
+hardware). Both processes loaded a single shared `data/agreement/verdicts.json`
+at start and wrote it at the end, so the later writer silently clobbered the
+earlier one's judges. This deleted 600 completed `hermes3-8b` verdicts.
+
+**How it was caught:** the completeness gate added for exactly this purpose. The
+local run's own log reported `hermes3-8b n=600 errors=0 unparsed=0` while the
+report's gate listed `hermes3-8b` as missing. Two sources disagreeing about
+whether a judge exists is what surfaced it; without the gate the run would have
+proceeded with a silently absent judge.
+
+**No model calls were lost.** The per-call disk cache is keyed by content hash
+and was untouched, so re-running replayed every completed call from cache.
+
+**Fix:** `evaltrust.agreement.store` writes one file per judge, making concurrent
+writes safe by construction rather than by locking, and merges them at read time.
+
+**Effect on results: none.** The verdicts are identical — they were re-loaded from
+the same cached model responses. Recorded because "we lost data and recovered it"
+belongs in the audit trail whether or not it changed a number.

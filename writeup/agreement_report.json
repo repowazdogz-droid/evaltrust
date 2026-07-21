@@ -1,4 +1,62 @@
 {
+ "completeness": {
+  "complete": false,
+  "expected_judges": [
+   "claude-opus-4-5",
+   "claude-opus-4-8",
+   "claude-sonnet-4-6",
+   "claude-sonnet-5",
+   "deepseek-r1-32b",
+   "gemini-2.5-flash",
+   "gemini-2.5-pro",
+   "gemini-3-flash",
+   "gemma3-12b",
+   "gpt-4.1",
+   "gpt-4.1-mini",
+   "gpt-4.1-nano",
+   "gpt-5",
+   "gpt-5-mini",
+   "hermes3-8b",
+   "qwen2.5-coder-14b",
+   "qwen3-14b",
+   "qwen3-32b",
+   "substring"
+  ],
+  "missing_or_partial": [
+   "claude-opus-4-8",
+   "claude-sonnet-5",
+   "deepseek-r1-32b",
+   "gemini-2.5-flash",
+   "gemini-2.5-pro",
+   "gemini-3-flash",
+   "gemma3-12b",
+   "hermes3-8b",
+   "qwen2.5-coder-14b",
+   "qwen3-14b",
+   "qwen3-32b"
+  ],
+  "verdict_counts": {
+   "claude-opus-4-5": 600,
+   "claude-opus-4-8": 0,
+   "claude-sonnet-4-6": 600,
+   "claude-sonnet-5": 0,
+   "deepseek-r1-32b": 0,
+   "gemini-2.5-flash": 0,
+   "gemini-2.5-pro": 0,
+   "gemini-3-flash": 0,
+   "gemma3-12b": 0,
+   "gpt-4.1": 571,
+   "gpt-4.1-mini": 600,
+   "gpt-4.1-nano": 600,
+   "gpt-5": 600,
+   "gpt-5-mini": 600,
+   "hermes3-8b": 0,
+   "qwen2.5-coder-14b": 0,
+   "qwen3-14b": 0,
+   "qwen3-32b": 0,
+   "substring": 600
+  }
+ },
  "corpus": {
   "by_domain": {
    "gsm8k": {
@@ -22,162 +80,34 @@
   }
  },
  "e1": {
-  "pairs": {
-   "GSM8K": {
-    "E1_P1": {
-     "accuracy_threshold": 0.75,
-     "confirmed": false,
-     "control_fired": false,
-     "control_n_high_agreement": 0,
-     "control_n_witnesses": 0,
-     "kappa_threshold": 0.8,
-     "min_mean_acc_among_high_agreement": NaN,
-     "n_high_agreement": 0,
-     "n_pairs_admissible": 1,
-     "n_witnesses": 0,
-     "witnesses": []
-    },
-    "E1_P2a": {
-     "ci95_judge_level": [
-      0.37957861440237467,
-      0.37957861440237467
-     ],
-     "frac_positive": 1.0,
-     "max_phi": 0.37957861440237467,
-     "mean_phi": 0.37957861440237467,
-     "median_phi": 0.37957861440237467,
-     "min_phi": 0.37957861440237467,
-     "n_pairs": 1,
-     "published_comparison": {
-      "note": "different substrate (NLI w/ human annotation) -- consistency check, not a replication of the same quantity",
-      "reported_mean_pairwise_phi": 0.391,
-      "source": "arXiv:2605.29800 (Nine Judges, Two Effective Votes)"
-     }
-    },
-    "E1_P2b_base": {
-     "coding": "base",
-     "n_excluded_unverifiable": 1,
-     "n_pairs": 0,
-     "note": "no contrast available under this coding",
-     "usable": false
-    },
-    "E1_P2b_vendor": {
-     "coding": "vendor",
-     "n_excluded_unverifiable": 0,
-     "n_pairs": 1,
-     "note": "no contrast available under this coding",
-     "usable": false
-    },
-    "E1_S1": {
-     "frac_pairs_within_0.05_of_floor": 0.0,
-     "mean_slack_above_floor": 0.06000000000000005,
-     "n_pairs": 1,
-     "note": "corr(kappa, mean accuracy) is partly forced: agreement cannot fall below 2*mean_acc-1. corr(excess, mean accuracy) removes the forced part, since excess = 2*Cov(a,b) is unconstrained by accuracy.",
-     "pearson_excess_vs_meanacc": NaN,
-     "pearson_kappa_vs_meanacc": NaN,
-     "spearman_kappa_vs_meanacc": NaN
-    },
-    "n_pairs": 1,
-    "pairs": [
-     {
-      "acc_a": 0.9125,
-      "acc_b": 0.9425,
-      "ceiling": 0.97,
-      "excess": 0.04993749999999997,
-      "floor": 0.855,
-      "judge_a": "claude-sonnet-4-6",
-      "judge_b": "substring",
-      "kappa": 0.6954360191696153,
-      "kappa_defined": true,
-      "mean_acc": 0.9275,
-      "n": 400,
-      "p_indep": 0.8650625000000001,
-      "phi": 0.37957861440237467,
-      "phi_defined": true,
-      "raw_agreement": 0.915,
-      "slack": 0.06000000000000005
-     }
-    ]
-   },
-   "POOLED": {
-    "E1_P1": {
-     "accuracy_threshold": 0.75,
-     "confirmed": false,
-     "control_fired": false,
-     "control_n_high_agreement": 0,
-     "control_n_witnesses": 0,
-     "kappa_threshold": 0.8,
-     "min_mean_acc_among_high_agreement": NaN,
-     "n_high_agreement": 0,
-     "n_pairs_admissible": 1,
-     "n_witnesses": 0,
-     "witnesses": []
-    },
-    "E1_P2a": {
-     "ci95_judge_level": [
-      0.37957861440237467,
-      0.37957861440237467
-     ],
-     "frac_positive": 1.0,
-     "max_phi": 0.37957861440237467,
-     "mean_phi": 0.37957861440237467,
-     "median_phi": 0.37957861440237467,
-     "min_phi": 0.37957861440237467,
-     "n_pairs": 1,
-     "published_comparison": {
-      "note": "different substrate (NLI w/ human annotation) -- consistency check, not a replication of the same quantity",
-      "reported_mean_pairwise_phi": 0.391,
-      "source": "arXiv:2605.29800 (Nine Judges, Two Effective Votes)"
-     }
-    },
-    "E1_P2b_base": {
-     "coding": "base",
-     "n_excluded_unverifiable": 1,
-     "n_pairs": 0,
-     "note": "no contrast available under this coding",
-     "usable": false
-    },
-    "E1_P2b_vendor": {
-     "coding": "vendor",
-     "n_excluded_unverifiable": 0,
-     "n_pairs": 1,
-     "note": "no contrast available under this coding",
-     "usable": false
-    },
-    "E1_S1": {
-     "frac_pairs_within_0.05_of_floor": 0.0,
-     "mean_slack_above_floor": 0.06000000000000005,
-     "n_pairs": 1,
-     "note": "corr(kappa, mean accuracy) is partly forced: agreement cannot fall below 2*mean_acc-1. corr(excess, mean accuracy) removes the forced part, since excess = 2*Cov(a,b) is unconstrained by accuracy.",
-     "pearson_excess_vs_meanacc": NaN,
-     "pearson_kappa_vs_meanacc": NaN,
-     "spearman_kappa_vs_meanacc": NaN
-    },
-    "n_pairs": 1,
-    "pairs": [
-     {
-      "acc_a": 0.9125,
-      "acc_b": 0.9425,
-      "ceiling": 0.97,
-      "excess": 0.04993749999999997,
-      "floor": 0.855,
-      "judge_a": "claude-sonnet-4-6",
-      "judge_b": "substring",
-      "kappa": 0.6954360191696153,
-      "kappa_defined": true,
-      "mean_acc": 0.9275,
-      "n": 400,
-      "p_indep": 0.8650625000000001,
-      "phi": 0.37957861440237467,
-      "phi_defined": true,
-      "raw_agreement": 0.915,
-      "slack": 0.06000000000000005
-     }
-    ]
-   }
-  },
   "per_judge": {
    "GSM8K": {
+    "adv-ctrl-openai": {
+     "accuracy": 0.595,
+     "bias": -0.43209876543209874,
+     "bias_defined": true,
+     "fn_rate": 0.3790849673202614,
+     "fp_rate": 0.48936170212765956,
+     "judge": "adv-ctrl-openai",
+     "n": 400,
+     "n_error": 0,
+     "n_fn": 116,
+     "n_fp": 46,
+     "n_unparsed": 0
+    },
+    "claude-opus-4-5": {
+     "accuracy": 0.9575,
+     "bias": 0.5294117647058824,
+     "bias_defined": true,
+     "fn_rate": 0.013071895424836602,
+     "fp_rate": 0.13829787234042554,
+     "judge": "claude-opus-4-5",
+     "n": 400,
+     "n_error": 0,
+     "n_fn": 4,
+     "n_fp": 13,
+     "n_unparsed": 0
+    },
     "claude-sonnet-4-6": {
      "accuracy": 0.9125,
      "bias": 0.8857142857142857,
@@ -202,6 +132,71 @@
      "n_error": 0,
      "n_fn": 0,
      "n_fp": 0,
+     "n_unparsed": 0
+    },
+    "gpt-4.1": {
+     "accuracy": 0.8733509234828496,
+     "bias": 0.4583333333333333,
+     "bias_defined": true,
+     "fn_rate": 0.04482758620689655,
+     "fp_rate": 0.39325842696629215,
+     "judge": "gpt-4.1",
+     "n": 379,
+     "n_error": 21,
+     "n_fn": 13,
+     "n_fp": 35,
+     "n_unparsed": 21
+    },
+    "gpt-4.1-mini": {
+     "accuracy": 0.875,
+     "bias": 0.44,
+     "bias_defined": true,
+     "fn_rate": 0.0457516339869281,
+     "fp_rate": 0.3829787234042553,
+     "judge": "gpt-4.1-mini",
+     "n": 400,
+     "n_error": 0,
+     "n_fn": 14,
+     "n_fp": 36,
+     "n_unparsed": 0
+    },
+    "gpt-4.1-nano": {
+     "accuracy": 0.725,
+     "bias": -0.7454545454545455,
+     "bias_defined": true,
+     "fn_rate": 0.3137254901960784,
+     "fp_rate": 0.14893617021276595,
+     "judge": "gpt-4.1-nano",
+     "n": 400,
+     "n_error": 0,
+     "n_fn": 96,
+     "n_fp": 14,
+     "n_unparsed": 0
+    },
+    "gpt-5": {
+     "accuracy": 0.955,
+     "bias": 0.6666666666666666,
+     "bias_defined": true,
+     "fn_rate": 0.00980392156862745,
+     "fp_rate": 0.1595744680851064,
+     "judge": "gpt-5",
+     "n": 400,
+     "n_error": 0,
+     "n_fn": 3,
+     "n_fp": 15,
+     "n_unparsed": 0
+    },
+    "gpt-5-mini": {
+     "accuracy": 0.955,
+     "bias": 0.6666666666666666,
+     "bias_defined": true,
+     "fn_rate": 0.00980392156862745,
+     "fp_rate": 0.1595744680851064,
+     "judge": "gpt-5-mini",
+     "n": 400,
+     "n_error": 0,
+     "n_fn": 3,
+     "n_fp": 15,
      "n_unparsed": 0
     },
     "substring": {
@@ -219,6 +214,32 @@
     }
    },
    "MBPP": {
+    "claude-opus-4-5": {
+     "accuracy": 0.78,
+     "bias": 0.6363636363636364,
+     "bias_defined": true,
+     "fn_rate": 0.06956521739130435,
+     "fp_rate": 0.4235294117647059,
+     "judge": "claude-opus-4-5",
+     "n": 200,
+     "n_error": 0,
+     "n_fn": 8,
+     "n_fp": 36,
+     "n_unparsed": 0
+    },
+    "claude-sonnet-4-6": {
+     "accuracy": 0.695,
+     "bias": 0.7377049180327869,
+     "bias_defined": true,
+     "fn_rate": 0.06956521739130435,
+     "fp_rate": 0.6235294117647059,
+     "judge": "claude-sonnet-4-6",
+     "n": 200,
+     "n_error": 0,
+     "n_fn": 8,
+     "n_fp": 53,
+     "n_unparsed": 0
+    },
     "exec-oracle": {
      "accuracy": 1.0,
      "bias": 0.0,
@@ -230,6 +251,71 @@
      "n_error": 0,
      "n_fn": 0,
      "n_fp": 0,
+     "n_unparsed": 0
+    },
+    "gpt-4.1": {
+     "accuracy": 0.703125,
+     "bias": 0.43859649122807015,
+     "bias_defined": true,
+     "fn_rate": 0.14414414414414414,
+     "fp_rate": 0.5061728395061729,
+     "judge": "gpt-4.1",
+     "n": 192,
+     "n_error": 8,
+     "n_fn": 16,
+     "n_fp": 41,
+     "n_unparsed": 8
+    },
+    "gpt-4.1-mini": {
+     "accuracy": 0.7,
+     "bias": 0.5333333333333333,
+     "bias_defined": true,
+     "fn_rate": 0.12173913043478261,
+     "fp_rate": 0.5411764705882353,
+     "judge": "gpt-4.1-mini",
+     "n": 200,
+     "n_error": 0,
+     "n_fn": 14,
+     "n_fp": 46,
+     "n_unparsed": 0
+    },
+    "gpt-4.1-nano": {
+     "accuracy": 0.715,
+     "bias": 0.2982456140350877,
+     "bias_defined": true,
+     "fn_rate": 0.17391304347826086,
+     "fp_rate": 0.43529411764705883,
+     "judge": "gpt-4.1-nano",
+     "n": 200,
+     "n_error": 0,
+     "n_fn": 20,
+     "n_fp": 37,
+     "n_unparsed": 0
+    },
+    "gpt-5": {
+     "accuracy": 0.775,
+     "bias": 0.4222222222222222,
+     "bias_defined": true,
+     "fn_rate": 0.11304347826086956,
+     "fp_rate": 0.3764705882352941,
+     "judge": "gpt-5",
+     "n": 200,
+     "n_error": 0,
+     "n_fn": 13,
+     "n_fp": 32,
+     "n_unparsed": 0
+    },
+    "gpt-5-mini": {
+     "accuracy": 0.745,
+     "bias": 0.5686274509803921,
+     "bias_defined": true,
+     "fn_rate": 0.09565217391304348,
+     "fp_rate": 0.47058823529411764,
+     "judge": "gpt-5-mini",
+     "n": 200,
+     "n_error": 0,
+     "n_fn": 11,
+     "n_fp": 40,
      "n_unparsed": 0
     },
     "substring": {
@@ -247,17 +333,43 @@
     }
    },
    "POOLED": {
-    "claude-sonnet-4-6": {
-     "accuracy": 0.9125,
-     "bias": 0.8857142857142857,
+    "adv-ctrl-openai": {
+     "accuracy": 0.595,
+     "bias": -0.43209876543209874,
      "bias_defined": true,
-     "fn_rate": 0.006535947712418301,
-     "fp_rate": 0.35106382978723405,
-     "judge": "claude-sonnet-4-6",
+     "fn_rate": 0.3790849673202614,
+     "fp_rate": 0.48936170212765956,
+     "judge": "adv-ctrl-openai",
      "n": 400,
      "n_error": 0,
-     "n_fn": 2,
-     "n_fp": 33,
+     "n_fn": 116,
+     "n_fp": 46,
+     "n_unparsed": 0
+    },
+    "claude-opus-4-5": {
+     "accuracy": 0.8983333333333333,
+     "bias": 0.6065573770491803,
+     "bias_defined": true,
+     "fn_rate": 0.028503562945368172,
+     "fp_rate": 0.2737430167597765,
+     "judge": "claude-opus-4-5",
+     "n": 600,
+     "n_error": 0,
+     "n_fn": 12,
+     "n_fp": 49,
+     "n_unparsed": 0
+    },
+    "claude-sonnet-4-6": {
+     "accuracy": 0.84,
+     "bias": 0.7916666666666666,
+     "bias_defined": true,
+     "fn_rate": 0.023752969121140142,
+     "fp_rate": 0.48044692737430167,
+     "judge": "claude-sonnet-4-6",
+     "n": 600,
+     "n_error": 0,
+     "n_fn": 10,
+     "n_fp": 86,
      "n_unparsed": 0
     },
     "exec-oracle": {
@@ -271,6 +383,71 @@
      "n_error": 0,
      "n_fn": 0,
      "n_fp": 0,
+     "n_unparsed": 0
+    },
+    "gpt-4.1": {
+     "accuracy": 0.8161120840630472,
+     "bias": 0.44761904761904764,
+     "bias_defined": true,
+     "fn_rate": 0.07231920199501247,
+     "fp_rate": 0.4470588235294118,
+     "judge": "gpt-4.1",
+     "n": 571,
+     "n_error": 29,
+     "n_fn": 29,
+     "n_fp": 76,
+     "n_unparsed": 29
+    },
+    "gpt-4.1-mini": {
+     "accuracy": 0.8166666666666667,
+     "bias": 0.4909090909090909,
+     "bias_defined": true,
+     "fn_rate": 0.0665083135391924,
+     "fp_rate": 0.4581005586592179,
+     "judge": "gpt-4.1-mini",
+     "n": 600,
+     "n_error": 0,
+     "n_fn": 28,
+     "n_fp": 82,
+     "n_unparsed": 0
+    },
+    "gpt-4.1-nano": {
+     "accuracy": 0.7216666666666667,
+     "bias": -0.38922155688622756,
+     "bias_defined": true,
+     "fn_rate": 0.2755344418052256,
+     "fp_rate": 0.2849162011173184,
+     "judge": "gpt-4.1-nano",
+     "n": 600,
+     "n_error": 0,
+     "n_fn": 116,
+     "n_fp": 51,
+     "n_unparsed": 0
+    },
+    "gpt-5": {
+     "accuracy": 0.895,
+     "bias": 0.49206349206349204,
+     "bias_defined": true,
+     "fn_rate": 0.03800475059382423,
+     "fp_rate": 0.26256983240223464,
+     "judge": "gpt-5",
+     "n": 600,
+     "n_error": 0,
+     "n_fn": 16,
+     "n_fp": 47,
+     "n_unparsed": 0
+    },
+    "gpt-5-mini": {
+     "accuracy": 0.885,
+     "bias": 0.5942028985507246,
+     "bias_defined": true,
+     "fn_rate": 0.0332541567695962,
+     "fp_rate": 0.30726256983240224,
+     "judge": "gpt-5-mini",
+     "n": 600,
+     "n_error": 0,
+     "n_fn": 14,
+     "n_fp": 55,
      "n_unparsed": 0
     },
     "substring": {

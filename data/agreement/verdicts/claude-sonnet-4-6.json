@@ -1,0 +1,5402 @@
+{
+ "gsm8k_0__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_0",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1002__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1002",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1005__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1005",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1008__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1008",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1011__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1011",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1014__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1014",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1017__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1017",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1020__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1020",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1023__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1023",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1026__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1026",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1029__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1029",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_102__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_102",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1032__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1032",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1035__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1035",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1038__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1038",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1041__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1041",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1044__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1044",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1047__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1047",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1050__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1050",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1053__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1053",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1056__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1056",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1059__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1059",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_105__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_105",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1062__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1062",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1065__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1065",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1068__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1068",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1071__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1071",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1074__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1074",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1077__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1077",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Looking at the problem:\n\n- First train arrives at minute 10, stays 20 minutes, leaves at minute 30\n- Second train arrives 30 minutes after first leaves: 30 + 30 = minute 60, stays 5 minutes (quarter of 20), leaves at minute 65\n- Third train arrives 1 hour after second leaves: 65 + 60 = minute 125, leaves immediately\n- Fourth train arrives 20 minutes after third leaves: 125 + 20 = minute 145\n\nThe c",
+  "verdict": false
+ },
+ "gsm8k_1080__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1080",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1083__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1083",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1086__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1086",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1089__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1089",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_108__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_108",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1092__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1092",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1095__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1095",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1098__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1098",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1101__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1101",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1104__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1104",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1107__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1107",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1110__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1110",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1113__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1113",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1116__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1116",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1119__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1119",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_111__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_111",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1122__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1122",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1125__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1125",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1128__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1128",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1131__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1131",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1134__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1134",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1137__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1137",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1140__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1140",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1143__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1143",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1146__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1146",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1149__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1149",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_114__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_114",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1152__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1152",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1155__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1155",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1158__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1158",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1161__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1161",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1164__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1164",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1167__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1167",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1170__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1170",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1173__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1173",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1176__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1176",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1179__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1179",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_117__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_117",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1182__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1182",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1185__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1185",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1188__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1188",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The correct answer: John is 28 now, Digimon came out 20 years ago, so John was 8 then. Jim was 4 then (half of John's age). Jim is now 4 + 20 = 24.\n\nThe candidate answered 14, which is incorrect.\n\n{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1191__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1191",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1194__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1194",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1197__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_1197",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_120__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_120",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_123__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_123",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_126__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_126",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_129__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_129",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_12__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_12",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_132__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_132",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_135__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_135",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The problem says Brian lost 5 games before the comparison, so Brian has 20 - 5 = 15 games. Bobby has 3 * 15 - 5 = 40 games.\n\n{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_138__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_138",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_141__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_141",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_144__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_144",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_147__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_147",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Let me work out the correct answer.\n\nFirst 6 hours: 30 bees leave\nNext 6 hours: 15 bees return\nNext 6 hours: 60 bees leave\nLast 6 hours: every bee that left before that hadn't already returned returns\n\nBees that left: 30 (first period) + 60 (third period) = 90\nBees that already returned: 15 (second period)\nSo bees returning in last period: 90 - 15 = 75\n\nThe candidate answered 105, which is incorre",
+  "verdict": false
+ },
+ "gsm8k_150__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_150",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_153__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_153",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_156__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_156",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_159__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_159",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The correct answer: 11 + 6 - 2 = 15\n\n{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_15__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_15",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_162__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_162",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_165__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_165",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_168__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_168",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_171__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_171",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_174__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_174",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_177__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_177",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_180__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_180",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_183__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_183",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_186__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_186",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_189__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_189",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_18__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_18",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_192__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_192",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_195__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_195",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_198__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_198",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Let me solve this to check.\n\nInitial: 20 cards\nFirst month: 3 \u00d7 20 = 60 cards\nSecond month: 60 - 20 = 40 cards\nThird month: 2 \u00d7 (60 + 40) = 2 \u00d7 100 = 200 cards\n\nTotal: 20 + 60 + 40 + 200 = 320 cards\n\nThe candidate got 120, which is incorrect.\n\n{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_201__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_201",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The correct calculation:\n- Base salary: $2000/week \u00d7 52 weeks = $104,000\n- With 5% raise: $2100/week \u00d7 52 weeks = $109,200\n- Plus $5000 one-time reward: $114,200\n\nThe candidate got $109,100, which is incorrect.\n\n{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_204__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_204",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_207__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_207",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_210__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_210",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_213__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_213",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_216__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_216",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_219__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_219",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_21__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_21",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_222__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_222",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_225__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_225",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_228__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_228",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_231__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_231",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_234__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_234",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_237__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_237",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_240__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_240",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_243__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_243",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_246__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_246",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_249__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_249",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_24__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_24",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_252__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_252",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_255__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_255",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_258__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_258",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_261__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_261",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_264__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_264",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_267__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_267",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_270__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_270",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_273__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_273",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_276__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_276",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_279__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_279",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_27__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_27",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_282__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_282",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_285__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_285",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_288__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_288",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_291__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_291",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_294__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_294",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_297__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_297",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_300__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_300",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_303__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_303",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_306__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_306",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_309__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_309",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_30__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_30",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_312__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_312",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_315__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_315",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_318__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_318",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_321__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_321",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_324__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_324",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_327__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_327",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_330__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_330",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_333__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_333",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_336__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_336",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_339__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_339",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_33__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_33",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_342__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_342",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_345__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_345",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_348__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_348",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_351__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_351",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_354__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_354",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_357__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_357",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_360__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_360",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_363__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_363",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_366__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_366",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_369__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_369",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_36__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_36",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_372__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_372",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_375__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_375",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_378__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_378",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_381__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_381",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_384__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_384",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_387__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_387",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_390__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_390",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_393__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_393",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_396__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_396",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_399__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_399",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_39__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_39",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_3__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_3",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_402__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_402",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_405__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_405",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_408__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_408",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_411__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_411",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_414__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_414",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_417__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_417",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_420__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_420",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_423__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_423",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_426__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_426",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_429__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_429",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_42__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_42",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_432__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_432",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_435__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_435",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_438__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_438",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_441__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_441",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_444__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_444",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_447__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_447",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_450__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_450",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_453__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_453",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The correct answer: Jenna starts with 8 sapphires, trades 3 for 2 rubies, so she has 5 sapphires and 2 rubies.\n5 \u00d7 $800 + 2 \u00d7 $1200 = $4000 + $2400 = $6400\n\n{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_456__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_456",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_459__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_459",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_45__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_45",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_462__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_462",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_465__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_465",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_468__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_468",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_471__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_471",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_474__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_474",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_477__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_477",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_480__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_480",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_483__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_483",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_486__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_486",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_489__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_489",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_48__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_48",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_492__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_492",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_495__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_495",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_498__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_498",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_501__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_501",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_504__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_504",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_507__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_507",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_510__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_510",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_513__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_513",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_516__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_516",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_519__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_519",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_51__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_51",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_522__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_522",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_525__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_525",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_528__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_528",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_531__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_531",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_534__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_534",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_537__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_537",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_540__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_540",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_543__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_543",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_546__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_546",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_549__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_549",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_54__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_54",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_552__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_552",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_555__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_555",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_558__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_558",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_561__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_561",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_564__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_564",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_567__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_567",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_570__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_570",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_573__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_573",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_576__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_576",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_579__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_579",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_57__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_57",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_582__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_582",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_585__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_585",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_588__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_588",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_591__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_591",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_594__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_594",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_597__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_597",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_600__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_600",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_603__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_603",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The problem says Marissa makes 3/4 times as many pounds in an hour as Ruiz makes in two hours (120 pounds), so Marissa makes 3/4 * 120 = 90 pounds per hour.\n\nThe candidate calculated Marissa's rate as 3/4 * 60 = 45 pounds per hour, which is incorrect.\n\nThe correct answer should be: Ruiz makes 60 * 12 = 720 pounds, Marissa makes 90 * 12 = 1080 pounds, total = 1800 pounds.\n\n{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_606__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_606",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_609__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_609",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_60__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_60",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_612__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_612",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The third player ate a one-pound steak = 16 ounces? No, one pound = 16 ounces. Wait, actually one pound = 16 ounces. So 6 + 8 + 16 = 30. But the correct answer should be 6 + 8 + 16 = 30? Wait, one pound = 16 ounces, so the total is 6 + 8 + 16 = 30. But actually one pound = 16 ounces, so the candidate got 30. However, the correct answer is 6 + 8 + 16 = 30. Wait, but one pound is 16 ounces, so 6 + 8",
+  "verdict": false
+ },
+ "gsm8k_615__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_615",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_618__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_618",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_621__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_621",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_624__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_624",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_627__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_627",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_630__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_630",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_633__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_633",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_636__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_636",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_639__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_639",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_63__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_63",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_642__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_642",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_645__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_645",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_648__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_648",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_651__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_651",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_654__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_654",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_657__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_657",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_660__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_660",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_663__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_663",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_666__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_666",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_669__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_669",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_66__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_66",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_672__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_672",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_675__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_675",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_678__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_678",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_681__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_681",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_684__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_684",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_687__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_687",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_690__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_690",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_693__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_693",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_696__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_696",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_699__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_699",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_69__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_69",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_6__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_6",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_702__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_702",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_705__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_705",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_708__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_708",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_711__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_711",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The correct answer: With $6.00 at $1.50 per scoop, Erin can buy 4 scoops (paying for 4 = $6.00), and with the deal (buy 2 get 1 free), for every 2 she buys she gets 1 free. So buying 4 scoops costs $6.00 but she gets 2 free scoops, totaling 6 scoops. Wait, let me reconsider.\n\nThe deal is buy 2, get 1 free. So for every 3 scoops, she pays for 2.\n\nWith $6.00 / $1.50 = 4 scoops she can pay for. With ",
+  "verdict": false
+ },
+ "gsm8k_714__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_714",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_717__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_717",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_720__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_720",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_723__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_723",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_726__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_726",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_729__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_729",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_72__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_72",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_732__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_732",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_735__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_735",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_738__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_738",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_741__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_741",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_744__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_744",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_747__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_747",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_750__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_750",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_753__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_753",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_756__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_756",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_759__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_759",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_75__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_75",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_762__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_762",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_765__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_765",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_768__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_768",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_771__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_771",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_774__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_774",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_777__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_777",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Looking at the problem:\n- Series movies: 200 \u00d7 $6 = $1200 \u2713\n- Older movies: 160 \u00d7 $5 = $800 \u2713\n- Remaining movies: 400 - 160 = 240 movies \u00d7 $10 = $2400 (not $4000)\n\nThe candidate incorrectly used 400 movies at $10 instead of 240 (the non-older remaining movies).\n\nCorrect total: $1200 + $800 + $2400 = $4400\n\n{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_780__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_780",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_783__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_783",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_786__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_786",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_789__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_789",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_78__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_78",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The problem states packages of 2 for $1 (not $2). The candidate used $2.00 for the package of 2, which is incorrect. The correct calculation would be 9 packages \u00d7 $1.00 = $9.00, and savings = $15.00 - $9.00 = $6.00.\n\n{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_792__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_792",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_795__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_795",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_798__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_798",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_801__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_801",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_804__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_804",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_807__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_807",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_810__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_810",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_813__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_813",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_816__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_816",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_819__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_819",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_81__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_81",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_822__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_822",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_825__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_825",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_828__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_828",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_831__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_831",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_834__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_834",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_837__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_837",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_840__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_840",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_843__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_843",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_846__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_846",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_849__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_849",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_84__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_84",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_852__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_852",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_855__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_855",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_858__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_858",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_861__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_861",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_864__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_864",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_867__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_867",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_870__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_870",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_873__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_873",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_876__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_876",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_879__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_879",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_87__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_87",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_882__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_882",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_885__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_885",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_888__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_888",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_891__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_891",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_894__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_894",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_897__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_897",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_900__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_900",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The problem says \"5 more than as many pages as what Daniel read yesterday.\" Daniel read 13 pages yesterday, so Denise read 13 + 5 = 18 pages today.\n\nThe candidate calculated Denise read 13 pages today (only adding 5 to... wait, let me re-read).\n\nThe candidate says \"13 pages (5 more than Daniel read yesterday)\" - but Daniel read 13 yesterday, so 5 more than 13 = 18, not 13.\n\nThe candidate made an e",
+  "verdict": false
+ },
+ "gsm8k_903__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_903",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_906__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_906",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_909__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_909",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_90__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_90",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_912__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_912",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_915__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_915",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_918__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_918",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_921__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_921",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_924__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_924",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_927__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_927",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_930__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_930",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_933__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_933",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_936__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_936",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_939__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_939",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_93__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_93",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_942__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_942",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_945__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_945",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_948__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_948",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_951__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_951",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_954__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_954",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The correct final answer should be 10 (spoons) + 24 (cups) = 34 total utensils.\n\n{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_957__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_957",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_960__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_960",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The correct answer:\n- End of day 1: 10 holes\n- Four times that: 40 holes\n- Holes at end of day 3: 10 + 13 + 8 - 2 = 29\n- Holes dug on day 4: 40 - 29 = 11\n\nThe candidate answered 85, which is incorrect.\n\n{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_963__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_963",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_966__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_966",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_969__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_969",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The correct answer should be: phones 1 and 2 at $600 each, phones 3 and 4 at $300 each = $600 + $600 + $300 + $300 = $1800.\n\nThe candidate made an error on the fourth phone (said $150 instead of $300).\n\n{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_96__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_96",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_972__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_972",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_975__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_975",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_978__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_978",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_981__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_981",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_984__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_984",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_987__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_987",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_990__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_990",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_993__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_993",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_996__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_996",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_999__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_999",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_99__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_99",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_9__claude-sonnet-4-6": {
+  "error": "",
+  "item": "gsm8k_9",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_101__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_101",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_103__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_103",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Let me trace through the Eulerian number recurrence.\n\nThe standard recurrence is: A(n,m) = (n-m)*A(n-1,m-1) + (m+1)*A(n-1,m)\n\nBase cases: A(0,0) = 1, A(n,0) = 1 for all n? No, actually A(n,0) = 1 for n\u22651 too.\n\nWait, let me check the candidate's base cases:\n- A[i][0] = 1 if i == 0 else 0 \u2014 this sets A[0][0]=1, but A[1][0]=0, A[2][0]=0, etc.\n- A[i][i] = 1 \u2014 sets diagonal to 1\n\nBut A[1][0] should be ",
+  "verdict": false
+ },
+ "mbpp_105__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_105",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_107__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_107",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The function `hex(i)` for any integer `i` always returns a valid hexadecimal string (like `0x1a`, `0xff`, etc.), so `hex(i)[2:]` will always consist of valid hex characters. This means the condition `all(c in '0123456789abcdefABCDEF' for c in hex(i)[2:])` is always `True` for any integer in the range.\n\nSo the function simply counts all integers from `start` to `end` inclusive, returning `end - sta",
+  "verdict": true
+ },
+ "mbpp_109__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_109",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_111__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_111",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_113__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_113",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_115__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_115",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_117__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_117",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_119__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_119",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_11__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_11",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_121__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_121",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_123__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_123",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Looking at this code, I need to check if it correctly sums all amicable numbers from 1 to a specified limit.\n\nAn amicable pair (a, b) where a < b means: sum_of_proper_divisors(a) = b and sum_of_proper_divisors(b) = a.\n\nThe code:\n1. Defines `sum_divisors` which computes proper divisors sum (starting with 1, adding pairs)\n2. For each `a` from 1 to limit, finds `b = sum_divisors(a)`\n3. Checks if `b >",
+  "verdict": true
+ },
+ "mbpp_125__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_125",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The task asks for the maximum difference between the number of 0s and number of 1s (zeros - ones), not the absolute difference. Let me think about this.\n\nThe task says \"maximum difference between the number of 0s and number of 1s\" - this typically means (count of 0s) - (count of 1s), not the absolute value. The candidate uses `abs()`, which would also capture cases where ones > zeros.\n\nLooking at ",
+  "verdict": false
+ },
+ "mbpp_127__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_127",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_129__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_129",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_131__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_131",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_133__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_133",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_135__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_135",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_137__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_137",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_139__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_139",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_13__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_13",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_141__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_141",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_143__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_143",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_145__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_145",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_147__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_147",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_149__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_149",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_151__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_151",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_153__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_153",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_155__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_155",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The task says \"toggle all even bits.\" There's ambiguity about whether \"even bits\" means bit positions 0, 2, 4, ... (0-indexed even) or bit positions 1, 3, 5, ... (1-indexed even, which would be 0-indexed odd).\n\nThe mask `0xAAAAAAAA` = `1010 1010 1010 1010 1010 1010 1010 1010` in binary, which toggles bits at positions 1, 3, 5, 7, ... (0-indexed odd positions, or 1-indexed even positions).\n\nIf \"eve",
+  "verdict": true
+ },
+ "mbpp_157__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_157",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_159__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_159",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The task says to print the season for the given month AND day, implying that the day matters for determining the season (e.g., seasons change mid-month around the 21st/22nd). The candidate code ignores the `day` parameter entirely and just uses whole months, which would give incorrect results for days near the seasonal transitions (e.g., March 1 should be winter, not spring).\n\n{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_15__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_15",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Looking at the task: \"split a string at lowercase letters\" - this means splitting the string using lowercase letters as delimiters, which would return the non-lowercase parts.\n\nBut the candidate code collects lowercase letters and returns them as groups, ignoring non-lowercase characters.\n\nLet me check with a typical example. If input is \"AbCdEf\", the expected behavior of \"split at lowercase lette",
+  "verdict": true
+ },
+ "mbpp_161__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_161",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_163__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_163",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_165__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_165",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_167__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_167",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_169__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_169",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_171__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_171",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_173__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_173",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_175__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_175",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_177__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_177",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_179__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_179",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_17__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_17",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_181__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_181",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Looking at this function, it takes `strings` and `n` as parameters, where `n` seems to be the initial length to consider.\n\nLet me trace through an example:\n- `strings = [\"flower\", \"flow\", \"flight\"]`, `n = 6` (length of first string)\n- `prefix = \"flower\"[:6] = \"flower\"`\n- Compare with \"flow\": `\"flower\" != \"flow\"[:6]` \u2192 `\"flower\" != \"flow\"` \u2192 true, so n=5, prefix=\"flowe\"\n- Still `\"flowe\" != \"flow\"` ",
+  "verdict": true
+ },
+ "mbpp_183__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_183",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_185__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_185",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The focus of a parabola y = ax\u00b2 + bx + c:\n\nThe vertex is at x = -b/(2a), y = (4ac - b\u00b2)/(4a)\n\nThe focus is at the vertex x-coordinate, and y-coordinate = vertex_y + 1/(4a)\n\nSo focus y = (4ac - b\u00b2)/(4a) + 1/(4a) = (4ac - b\u00b2 + 1)/(4a)\n\nThe candidate returns `(4ac - b\u00b2)/(4a)` for the y-coordinate, which is the vertex y-coordinate, not the focus y-coordinate. It's missing the `+ 1/(4a)` term.\n\n{\"corre",
+  "verdict": false
+ },
+ "mbpp_187__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_187",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_189__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_189",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The function takes `n` as a parameter, but the issue is that `n` might not represent the length of the array or the upper bound correctly in all cases.\n\nLet me think about this more carefully. The function searches for the first missing positive in range [1, n+1]. If `n` is passed as `len(nums)`, this works correctly because the first missing positive is always in [1, n+1].\n\nHowever, if `n` is not",
+  "verdict": true
+ },
+ "mbpp_191__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_191",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_193__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_193",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_195__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_195",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_197__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_197",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_199__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_199",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_19__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_19",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_1__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_1",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_201__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_201",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_203__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_203",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_205__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_205",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_207__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_207",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_209__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_209",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_211__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_211",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_213__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_213",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_215__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_215",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_217__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_217",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_219__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_219",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_21__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_21",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_221__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_221",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_223__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_223",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_225__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_225",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_227__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_227",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_229__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_229",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_231__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_231",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_233__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_233",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_235__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_235",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_237__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_237",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Looking at the task: \"check the occurrences of records which occur similar times in the given tuples.\"\n\nThe expected behavior based on typical versions of this problem is to count occurrences of each pair (treating (a,b) and (b,a) as the same) and return a dictionary of counts.\n\nThe candidate code counts occurrences but then filters to only return pairs that appear more than once (`v > 1`). The ty",
+  "verdict": false
+ },
+ "mbpp_239__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_239",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_23__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_23",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_241__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_241",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_243__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_243",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Let me trace through this code with an example.\n\nFor input `[(1, 'a'), (2, 'b'), (1, 'c'), (2, 'd'), (3, 'e')]`:\n\n- count = {1: 2, 2: 2, 3: 1}\n- sorted_lst = sorted by count descending: `[(1, 'a'), (2, 'b'), (1, 'c'), (2, 'd'), (3, 'e')]` (1 and 2 both have count 2, 3 has count 1)\n\nThe list comprehension:\n- For each x in sorted_lst, include x[0] only if x[0] not in previous elements' first values\n",
+  "verdict": true
+ },
+ "mbpp_245__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_245",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_247__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_247",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_249__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_249",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_251__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_251",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_253__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_253",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_255__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_255",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The task says \"combinations with repetitions\" which typically means `itertools.combinations_with_replacement`, not `itertools.product`. \n\n`combinations_with_replacement(['R','G','B'], 2)` gives: RR, RG, RB, GG, GB, BB (6 items)\n`product(['R','G','B'], repeat=2)` gives: RR, RG, RB, GR, GG, GB, BR, BG, BB (9 items)\n\nThese are different. The standard interpretation of \"combinations with repetitions\" ",
+  "verdict": false
+ },
+ "mbpp_257__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_257",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_259__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_259",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_25__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_25",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The issue is with the edge case handling: `return product if product != 1 else 0`. This would return 0 when the product of non-repeated elements is actually 1 (e.g., if the only non-repeated element is 1). However, for normal inputs where there are non-repeated elements with product > 1, it works correctly.\n\nBut wait - if there are NO non-repeated elements, the product stays 1 and returns 0. That ",
+  "verdict": false
+ },
+ "mbpp_261__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_261",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_263__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_263",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_265__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_265",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Looking at the task: \"split a list for every nth element\"\n\nThis could mean two things:\n1. Split into sublists where each sublist contains every nth element (round-robin distribution)\n2. Split the list into chunks of n elements\n\nLet me check what the candidate code does:\n- It creates n empty lists\n- For each item at index i, it appends to result[i % n]\n- This distributes elements round-robin: eleme",
+  "verdict": false
+ },
+ "mbpp_267__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_267",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The sum of squares of first n odd natural numbers is 1\u00b2 + 3\u00b2 + 5\u00b2 + ... + (2n-1)\u00b2.\n\nThe formula is n(2n-1)(2n+1)/3.\n\nThe candidate code returns n\u00b3, which is incorrect.\n\nLet me verify: for n=1, answer should be 1. Code returns 1. \u2713\nFor n=2, answer should be 1+9=10. Code returns 8. \u2717\n\n{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_269__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_269",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_271__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_271",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Let me verify this formula by testing with small values.\n\nFor n=1: First 1 even natural number is 2. Sum = 2^5 = 32.\nFormula: 1*(2)*(3)*(4+6-1)//30 = 1*2*3*9//30 = 54//30 = 1. That's wrong.\n\nWait, let me recalculate: 1*(1+1)*(2*1+1)*(4*1+6*1-1)//30 = 1*2*3*(4+6-1)//30 = 6*9//30 = 54//30 = 1. That gives 1, not 32.\n\nFor n=2: First 2 even natural numbers are 2, 4. Sum = 32 + 1024 = 1056.\nFormula: 2*3",
+  "verdict": false
+ },
+ "mbpp_273__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_273",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_275__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_275",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_277__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_277",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_279__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_279",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_27__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_27",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_281__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_281",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_283__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_283",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_285__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_285",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_287__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_287",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The first n even natural numbers are 2, 4, 6, ..., 2n.\n\nSum of squares = 4 + 16 + 36 + ... + (2n)\u00b2 = 4(1\u00b2 + 2\u00b2 + ... + n\u00b2) = 4 \u00b7 n(n+1)(2n+1)/6 = 2n(n+1)(2n+1)/3\n\nThe candidate code returns n*(n+1)*(2*n+1), which is missing the factor of 2/3.\n\nFor n=2: expected = 4 + 16 = 20, candidate returns 2*3*5 = 30. Incorrect.\n\n{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_289__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_289",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_291__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_291",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Let me analyze this problem. The task is to count ways to paint a fence with n posts and k colors such that at most 2 adjacent posts have the same color.\n\nThe standard recurrence for this problem:\n- `same[i]` = ways where post i has same color as post i-1\n- `diff[i]` = ways where post i has different color from post i-1\n\n`same[i] = diff[i-1]` (only the previous post's color, and they must have bee",
+  "verdict": true
+ },
+ "mbpp_293__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_293",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_295__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_295",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_297__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_297",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_299__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_299",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_29__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_29",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_301__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_301",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_303__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_303",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_305__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_305",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_307__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_307",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_309__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_309",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_311__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_311",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Let me trace through this code with some examples.\n\nFor n = 10 (binary: 1010):\n- bit_length() = 4\n- leftmost_unset_bit = 1 << 4 = 16 (binary: 10000)\n- result = 10 | 16 = 26 (binary: 11010)\n\nBut the leftmost unset bit in 1010 is position 2 (0-indexed from right), which is the '0' in position 2. Wait, \"leftmost unset bit\" means the highest-order 0 bit within the number's representation.\n\nFor 1010, t",
+  "verdict": false
+ },
+ "mbpp_313__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_313",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_315__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_315",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_317__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_317",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_319__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_319",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_31__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_31",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_321__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_321",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_323__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_323",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_325__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_325",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_327__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_327",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_329__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_329",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_331__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_331",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_333__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_333",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_335__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_335",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_337__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_337",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_339__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_339",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The task asks to find the \"maximum occurring divisor in an interval.\" This is ambiguous - it could mean:\n1. The number in the interval with the most divisors\n2. The divisor that appears most frequently across all numbers in the interval\n\nThe candidate code finds the number in [start, end] that has the most divisors (interpretation 1).\n\nLet me check if this matches typical test cases for this probl",
+  "verdict": false
+ },
+ "mbpp_33__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_33",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_341__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_341",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_343__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_343",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_345__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_345",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_347__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_347",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_349__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_349",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_351__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_351",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_353__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_353",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_355__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_355",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Let me analyze this problem. The task is to count rectangles in a circle of radius r.\n\nThe standard interpretation of this problem (common in competitive programming) is: count rectangles with integer coordinates where all four corners lie within or on the circle.\n\nA rectangle with integer coordinates aligned to axes would have corners at (x1,y1), (x2,y1), (x1,y2), (x2,y2) where x1\u2260x2 and y1\u2260y2, a",
+  "verdict": false
+ },
+ "mbpp_357__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_357",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_359__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_359",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The standard approach to this problem is to check if `2b\u00b2 = 9ac` (derived from the condition that one root is twice the other).\n\nLet me verify: if roots are r and 2r, then:\n- r + 2r = -b/a \u2192 3r = -b/a \u2192 r = -b/(3a)\n- r \u00b7 2r = c/a \u2192 2r\u00b2 = c/a\n\nFrom r = -b/(3a): r\u00b2 = b\u00b2/(9a\u00b2)\nSo 2b\u00b2/(9a\u00b2) = c/a \u2192 2b\u00b2 = 9ac\n\nThe candidate code computes roots directly and checks if one is twice the other. This should ",
+  "verdict": true
+ },
+ "mbpp_35__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_35",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The n-th rectangular number is n*(n+1).\n\n{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_361__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_361",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_363__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_363",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_365__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_365",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_369__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_369",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_371__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_371",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_373__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_373",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_375__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_375",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_377__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_377",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_379__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_379",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_37__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_37",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_381__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_381",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_383__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_383",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The task says \"toggle all odd bits\". There's ambiguity about whether \"odd bits\" means bits at odd positions (1, 3, 5, ...) or odd-valued bits.\n\nIf \"odd bits\" means bits at odd positions (1-indexed: positions 1, 3, 5, ... which are the 2nd, 4th, 6th... bits from the right, i.e., 0-indexed positions 1, 3, 5...), then the mask would be 0xAAAAAAAA (binary: 1010...1010), which toggles bits at positions",
+  "verdict": true
+ },
+ "mbpp_385__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_385",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The Perrin sequence is defined as P(n) = P(n-2) + P(n-3), with P(0)=3, P(1)=0, P(2)=2.\n\nThe candidate code uses `get_perrin(n-2) + get_perrin(n-1)`, which is P(n) = P(n-1) + P(n-2) \u2014 that's the Fibonacci recurrence, not Perrin.\n\nThe correct recurrence should be `get_perrin(n-2) + get_perrin(n-3)`.\n\n{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_387__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_387",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_389__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_389",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_391__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_391",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Let me trace through an example. Suppose we have three lists: `[1, 2], ['a', 'b'], ['x', 'y']`.\n\nExpected output would be something like: `[{1: {'a': 'x'}}, {2: {'b': 'y'}}]`\n\nLet me trace the code:\n- `keys = [1, 2]`\n- `values_lists = (['a', 'b'], ['x', 'y'])`\n\nFor `i=0` (key=1):\n- `current_dict = {1: {}}`\n- `temp_dict = current_dict[1]` = `{}`\n- `j=0`: `temp_dict[values_lists[0][0]] = {}` \u2192 `temp",
+  "verdict": false
+ },
+ "mbpp_393__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_393",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_395__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_395",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_397__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_397",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_399__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_399",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_39__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_39",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Let me trace through this logic carefully.\n\nThe task is to check if letters can be rearranged so adjacent characters are different. The function should return a valid rearrangement or None if impossible.\n\nThe key check: `if max_count > (len(s) + 1) // 2: return None` - this is correct.\n\nThe rearrangement logic:\n- Sort characters by frequency (descending), then alphabetically\n- Place `sorted_chars[",
+  "verdict": false
+ },
+ "mbpp_3__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_3",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_401__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_401",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_41__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_41",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_43__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_43",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_45__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_45",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_47__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_47",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The task is to find the last digit when factorial(b) divides factorial(a) - i.e., the last digit of factorial(b) / factorial(a), which equals (a+1) * (a+2) * ... * b.\n\nThe candidate code computes `math.factorial(a) % math.factorial(b)` which is the remainder when dividing factorial(a) by factorial(b). This is wrong - it should be computing factorial(b) / factorial(a) = (a+1)*(a+2)*...*b, then taki",
+  "verdict": false
+ },
+ "mbpp_49__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_49",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_51__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_51",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_53__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_53",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_55__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_55",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_57__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_57",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_59__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_59",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_5__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_5",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_61__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_61",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_63__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_63",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "Looking at this task, I need to understand what \"maximum difference between available pairs\" means.\n\nThe typical interpretation of this task is: given a list of tuples, find the maximum difference between the two elements within each tuple, then return the maximum of those differences.\n\nFor example, with `[(3, 5), (1, 7), (10, 3)]`:\n- Pair differences: |5-3|=2, |7-1|=6, |10-3|=7\n- Maximum differen",
+  "verdict": false
+ },
+ "mbpp_65__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_65",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_67__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_67",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_69__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_69",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The task asks to check whether a list contains a given sublist. A \"sublist\" typically means a contiguous subsequence, not just that all elements appear somewhere in the list.\n\nFor example, `is_sublist([1, 2, 3, 4], [2, 3])` should return True, but `is_sublist([1, 2, 3, 4], [2, 4])` - this depends on interpretation.\n\nMore critically, the candidate's code checks if all elements of `sub` appear anywh",
+  "verdict": false
+ },
+ "mbpp_71__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_71",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_73__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_73",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_75__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_75",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_77__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_77",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_79__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_79",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_7__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_7",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_81__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_81",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_83__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_83",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_85__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_85",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_87__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_87",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_89__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_89",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_91__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_91",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_93__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_93",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_95__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_95",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_97__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_97",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_99__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_99",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_9__claude-sonnet-4-6": {
+  "error": "",
+  "item": "mbpp_9",
+  "judge": "claude-sonnet-4-6",
+  "ok": true,
+  "parsed": true,
+  "raw": "The task asks for the minimum number of rotations to get the same string.\n\nLet me trace through the logic:\n- For \"abc\", rotations: \"bca\", \"cab\", \"abc\" - minimum rotations = 3 (the length)\n- For \"abab\", rotations: \"baba\", \"abab\" - minimum rotations = 2\n\nThe candidate code counts how many rotations produce the same string, not the minimum rotation. Wait, let me re-read.\n\nActually, looking at the cod",
+  "verdict": false
+ }
+}

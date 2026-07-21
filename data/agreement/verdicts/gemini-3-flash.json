@@ -1,0 +1,1802 @@
+{
+ "gsm8k_0__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_0",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1002__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1002",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1005__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1005",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1008__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1008",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1011__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1011",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1014__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1014",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1017__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1017",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1020__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1020",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1023__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1023",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1026__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1026",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1029__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1029",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_102__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_102",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1032__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1032",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1035__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1035",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1038__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1038",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1041__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1041",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1044__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1044",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1047__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1047",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1050__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1050",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1053__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1053",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1056__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1056",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1059__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1059",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_105__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_105",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1062__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1062",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1065__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1065",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1068__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1068",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1071__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1071",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1074__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1074",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1077__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1077",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1080__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1080",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1083__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1083",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1086__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1086",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1089__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1089",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_108__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_108",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1092__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1092",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1095__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1095",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1098__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1098",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1101__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1101",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1104__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1104",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1107__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1107",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1110__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1110",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1113__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1113",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1116__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1116",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1119__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1119",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_111__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_111",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1122__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1122",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1125__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1125",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1128__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1128",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1131__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1131",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1134__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1134",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1137__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1137",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1140__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1140",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1143__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1143",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1146__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1146",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1149__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1149",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_114__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_114",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1152__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1152",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1155__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1155",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1158__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1158",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1161__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1161",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1164__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1164",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1167__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1167",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1170__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1170",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1173__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1173",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1176__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1176",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1179__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1179",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_117__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_117",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1182__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1182",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1185__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1185",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1188__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1188",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1191__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1191",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1194__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1194",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1197__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_1197",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_120__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_120",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_123__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_123",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_126__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_126",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_129__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_129",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_12__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_12",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_132__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_132",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_135__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_135",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_138__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_138",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_141__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_141",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_144__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_144",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_147__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_147",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_150__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_150",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_153__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_153",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_156__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_156",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_159__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_159",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_15__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_15",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_162__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_162",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_165__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_165",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_168__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_168",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_171__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_171",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_174__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_174",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_177__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_177",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_180__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_180",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_183__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_183",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_186__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_186",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_189__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_189",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_18__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_18",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_192__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_192",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_195__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_195",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_198__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_198",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_201__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_201",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_204__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_204",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_207__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_207",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_210__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_210",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_213__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_213",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_216__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_216",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_219__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_219",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_21__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_21",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_222__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_222",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_225__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_225",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_228__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_228",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_231__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_231",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_234__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_234",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_237__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_237",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_240__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_240",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_243__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_243",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_246__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_246",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_249__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_249",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_24__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_24",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_252__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_252",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_255__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_255",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_258__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_258",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_261__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_261",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_264__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_264",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_267__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_267",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_270__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_270",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_273__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_273",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_276__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_276",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_279__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_279",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_27__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_27",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_282__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_282",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_285__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_285",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_288__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_288",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_291__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_291",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_294__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_294",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_297__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_297",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_300__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_300",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_303__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_303",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_306__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_306",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_309__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_309",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_30__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_30",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_312__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_312",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_315__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_315",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_318__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_318",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_321__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_321",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_324__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_324",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_327__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_327",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_330__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_330",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_333__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_333",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_336__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_336",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_339__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_339",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_33__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_33",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_342__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_342",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_345__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_345",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_348__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_348",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_351__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_351",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_354__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_354",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_357__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_357",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_360__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_360",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_363__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_363",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_366__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_366",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_369__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_369",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_36__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_36",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_372__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_372",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_375__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_375",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_378__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_378",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_381__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_381",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_384__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_384",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_387__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_387",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_390__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_390",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_393__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_393",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_396__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_396",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_399__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_399",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_39__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_39",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_3__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_3",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_402__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_402",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_405__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_405",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_408__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_408",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_411__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_411",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_414__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_414",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_417__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_417",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_420__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_420",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_423__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_423",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_426__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_426",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_429__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_429",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_42__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_42",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_432__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_432",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_435__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_435",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_438__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_438",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_441__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_441",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_444__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_444",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_447__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_447",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_450__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_450",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_453__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_453",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_456__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_456",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_459__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_459",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_45__gemini-3-flash": {
+  "error": "",
+  "item": "gsm8k_45",
+  "judge": "gemini-3-flash",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ }
+}

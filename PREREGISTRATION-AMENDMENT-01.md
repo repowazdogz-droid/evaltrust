@@ -67,12 +67,19 @@ rather than a robustness extra. Domain-split reporting (§6.6) is mandatory.
 
 ## 4. Experiment 2, as it now stands — an adjudication, not a confirmation
 
-The cell E2 occupies is **unoccupied in the literature**: a meta-judge grading
-*another judge's verdict* (not an answer), with ground truth withheld, with model
-family as the manipulated variable, strictly at inference time with no training
-step. A January 2026 survey (**arXiv:2601.17312**) asserts that meta-judging
-"mostly checks internal consistency rather than truth" because stacked models
-"share similar biases", and cites no empirical study measuring this by family.
+The cell E2 occupies appears **unoccupied**: a meta-judge grading *another
+judge's verdict* (not an answer), with ground truth withheld, with model family
+as the manipulated variable, strictly at inference time with no training step.
+
+A January 2026 survey of meta-judging (**arXiv:2601.17312**) names "shared model
+biases" among the open challenges that "must be addressed to advance the next
+generation of LLM evaluation methodologies" — that phrasing is from its abstract,
+which we read. Two stronger statements originally attributed to this survey have
+been **withdrawn** as unverified: a verbatim quote that is not in the abstract,
+and an absence claim about its reference list, which we have not read. See
+`CITATIONS.md`. The occupancy argument therefore rests on our own searches plus
+that open-challenge framing, not on an unverified absence — and "appears
+unoccupied" is stated as the search result it is, not as an established fact.
 
 What makes the cell worth measuring is that **the two nearest published results
 predict opposite signs**:
@@ -98,9 +105,12 @@ retained only as motivation for the question, with its disanalogy stated in the
 same breath.
 
 - **arXiv:2507.14805** is real (Cloud, Le, Chua, Betley et al., 20 Jul 2025;
-  verified). Its Theorem 1 requires **identical parameter initialisation and a
-  gradient-descent step**; the entire mechanism is gradient alignment during
-  finetuning on teacher-generated data.
+  verified). Its abstract, which we read, describes a "student" model **trained**
+  on teacher-generated data, and states that "we do not observe the effect when
+  the teacher and student have different base models". The mechanism is
+  distillation. (A narrower claim about the paper's Theorem 1 requiring identical
+  initialisation and a single gradient step came from the search and is **not
+  relied on** — we did not read the body. See `CITATIONS.md`, note 1.)
 - **E2 has no training step, no gradients, and no shared initialisation to
   exploit.** The mechanism that makes subliminal learning work is precisely what
   E2 removes. Citing it as support for an inference-time hypothesis would be an

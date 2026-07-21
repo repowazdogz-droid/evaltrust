@@ -30,6 +30,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
 from evaltrust.agreement import prompts as P        # noqa: E402
 from evaltrust.agreement.providers import Client    # noqa: E402
 from evaltrust.agreement.roster import BY_NAME      # noqa: E402
+from evaltrust.agreement.store import load_verdicts  # noqa: E402
 from evaltrust.agreement.verdicts import parse_verdict  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -84,7 +85,7 @@ def build_samples(judged: dict, verdicts: dict) -> dict[str, list[dict]]:
 def main() -> None:
     args = set(sys.argv[1:])
     judged = json.loads((DATA / "judged_set.json").read_text())
-    verdicts = json.loads((DATA / "verdicts.json").read_text())
+    verdicts = load_verdicts(DATA)
     client = Client(CACHE)
 
     print("building enriched samples per focal judge:")

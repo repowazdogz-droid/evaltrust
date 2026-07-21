@@ -15,6 +15,7 @@ import numpy as np  # noqa: E402
 
 from evaltrust.agreement import analysis as A          # noqa: E402
 from evaltrust.agreement.roster import JUDGES, BY_NAME  # noqa: E402
+from evaltrust.agreement.store import load_verdicts  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "agreement"
@@ -40,7 +41,7 @@ def ci(pair, nd=3):
 
 def main() -> None:
     judged = json.loads((DATA / "judged_set.json").read_text())
-    verdicts = json.loads((DATA / "verdicts.json").read_text())
+    verdicts = load_verdicts(DATA)
     meta_path = DATA / "meta_verdicts.json"
     meta = json.loads(meta_path.read_text()) if meta_path.exists() else {}
 
@@ -91,6 +92,37 @@ def main() -> None:
           f"tautologically perfect judge into {len(js)-1} pairs. It is shown here for "
           f"reference only.\n")
 
+    # ---------------- Completeness gate ----------------
+    # Pair statistics are NOT computed until every expected judge is collected.
+    # A partial pair analysis invites reading a trend that the missing judges
+    # could reverse, and once a number has been seen it cannot be unseen.
+    expected = {j.name for j in JUDGES if j.name not in A.EXCLUDED_FROM_PAIRS}
+    have = {v["judge"] for v in verdicts.values() if v.get("parsed")}
+    counts = {j: sum(1 for v in verdicts.values()
+                     if v["judge"] == j and v.get("parsed")) for j in expected}
+    missing = sorted(j for j in expected if counts.get(j, 0) < 500)
+    rep["completeness"] = {"expected_judges": sorted(expected),
+                           "verdict_counts": counts, "missing_or_partial": missing,
+                           "complete": not missing}
+    if missing:
+        w("\n---\n\n## Pair analyses withheld — judge set incomplete\n")
+        w(f"{len(expected) - len(missing)} of {len(expected)} judges collected. "
+          "Pair statistics (E1-P1, E1-P2a, E1-P2b, E1-S1) are **not computed** until "
+          "the full set is in: a partial pair analysis invites reading a trend the "
+          "remaining judges could reverse, and a number once seen cannot be unseen.\n")
+        w("| judge | parsed verdicts |")
+        w("|---|---|")
+        for j in sorted(expected, key=lambda x: counts.get(x, 0)):
+            mark = " **← incomplete**" if j in missing else ""
+            w(f"| `{j}` | {counts.get(j, 0)}{mark} |")
+        OUT.mkdir(exist_ok=True)
+        (OUT / "agreement_report.json").write_text(
+            json.dumps(rep, indent=1, sort_keys=True, default=str))
+        (OUT / "agreement_report.md").write_text("\n".join(lines) + "\n")
+        print(f"WITHHELD: {len(missing)} judge(s) incomplete -> pair analyses not computed")
+        print("  missing/partial:", ", ".join(missing))
+        return
+
     # ---------------- E1: pairs ----------------
     for dom, label in ((None, "POOLED"), ("gsm8k", "GSM8K"), ("mbpp", "MBPP")):
         ps = A.all_pairs(judged, verdicts, ALL_JUDGE_NAMES, dom)
@@ -135,8 +167,10 @@ def main() -> None:
         w(f"- Median {f(p2a['median_phi'])}, range [{f(p2a['min_phi'])}, {f(p2a['max_phi'])}]; "
           f"fraction of pairs with phi > 0: {f(p2a['frac_positive'],2)}")
         pc = p2a["published_comparison"]
-        w(f"- Consistency check against {pc['source']}: they report mean pairwise "
-          f"phi ≈ {pc['reported_mean_pairwise_phi']}. {pc['note']}.")
+        w(f"- Comparison against {pc['source']} — **{pc['status']}**. "
+          f"They report mean pairwise phi ≈ {pc['reported_mean_pairwise_phi']} "
+          f"({pc['their_substrate']}); ours is over {pc['n_pairs_ours']} pair(s) on "
+          f"{pc['our_substrate']}. {pc['note']}")
 
         w("\n## E1-P2b — is error correlation lineage-structured?\n")
         for tag, blk in (("vendor (declared)", p2v), ("base model (verifiable, open-weight only)", p2b)):

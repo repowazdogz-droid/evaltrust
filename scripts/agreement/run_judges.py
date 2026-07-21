@@ -24,6 +24,7 @@ from evaltrust.agreement import items as I           # noqa: E402
 from evaltrust.agreement import prompts as P         # noqa: E402
 from evaltrust.agreement.providers import Client     # noqa: E402
 from evaltrust.agreement.roster import JUDGES        # noqa: E402
+from evaltrust.agreement.store import load_verdicts, save_judge_verdicts  # noqa: E402
 from evaltrust.agreement.verdicts import parse_verdict  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -59,6 +60,15 @@ def exec_oracle(rec: dict, item: I.Item) -> bool:
     return ok
 
 
+def _flush(out: dict) -> None:
+    """Persist each judge to its own file (see evaltrust.agreement.store)."""
+    by_judge: dict[str, dict] = {}
+    for k, v in out.items():
+        by_judge.setdefault(v["judge"], {})[k] = v
+    for judge, recs in by_judge.items():
+        save_judge_verdicts(DATA, judge, recs)
+
+
 def main() -> None:
     # Args are provider names (anthropic/openai/google/ollama/deterministic) or
     # judge names. Local models MUST be run one at a time: interleaving two
@@ -72,8 +82,8 @@ def main() -> None:
     items = {d["id"]: I.Item(**d) for d in json.loads((DATA / "items.json").read_text())}
     client = Client(CACHE)
 
-    out_path = DATA / "verdicts.json"
-    out = json.loads(out_path.read_text()) if out_path.exists() else {}
+    # Per-judge files: concurrent API and local runs must not clobber each other.
+    out: dict = {}
 
     todo = [j for j in JUDGES
             if (j.name in wanted_judges) or (not wanted_judges and (not providers or j.provider in providers))]
@@ -88,6 +98,7 @@ def main() -> None:
                 "item": iid, "judge": j.name, "verdict": bool(fn(rec, items[iid])),
                 "parsed": True, "ok": True,
             }
+        save_judge_verdicts(DATA, j.name, {k: v for k, v in out.items() if v["judge"] == j.name})
         print(f"[det] {j.name}: {len(judged)} verdicts")
 
     # LLM judges (+ adversarial controls when their provider is in scope).
@@ -105,7 +116,6 @@ def main() -> None:
                 llm_jobs.append((name, prov, api, iid, rec, True))
 
     if not llm_jobs:
-        out_path.write_text(json.dumps(out, indent=1, sort_keys=True))
         return
 
     def work(job):
@@ -132,9 +142,10 @@ def main() -> None:
             }
             if done % 400 == 0:
                 print(f"  {done}/{len(llm_jobs)}", flush=True)
-                out_path.write_text(json.dumps(out, indent=1, sort_keys=True))
+                _flush(out)
 
-    out_path.write_text(json.dumps(out, indent=1, sort_keys=True))
+    _flush(out)
+    out = load_verdicts(DATA)
 
     # Report health per judge -- the harness check the pre-registration requires.
     print("\njudge health (unparsed/errors are DROPPED, not defaulted):")
