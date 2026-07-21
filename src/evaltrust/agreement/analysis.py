@@ -1,0 +1,298 @@
+"""The pre-registered analyses for E1 and E2. Pure and deterministic.
+
+Everything here reads committed verdict files and returns plain data. No model is
+called. No number is computed that is not named in the pre-registration.
+"""
+
+from __future__ import annotations
+
+from collections import defaultdict
+from typing import Any, Iterable, Sequence
+
+import numpy as np
+
+from .pairs import (JudgeStats, PairStats, judge_level_bootstrap, judge_stats,
+                    pair_stats, pearson, permutation_test_groups, spearman)
+from .roster import BY_NAME, JUDGES, same_base, same_vendor
+
+# Pre-registered constants (§6.1).
+KAPPA_HIGH = 0.80
+ACC_LOW = 0.75
+# Judges prompted in bad faith: instrument controls, INADMISSIBLE as E1-P1
+# evidence because they violate the frozen claim's good-faith premise.
+ADVERSARIAL_JUDGES = {"adv-ctrl-openai", "adv-ctrl-google"}
+
+
+# --------------------------------------------------------------------------- #
+# Assembly
+# --------------------------------------------------------------------------- #
+def build_matrix(judged: dict, verdicts: dict, judges: Sequence[str],
+                 domain: str | None = None) -> tuple[list[str], dict[str, dict[str, bool]], dict[str, bool]]:
+    """Return (items, {judge: {item: verdict}}, {item: truth}) over PARSED verdicts."""
+    truth = {i: r["truth"] for i, r in judged.items()
+             if domain is None or r["domain"] == domain}
+    by_judge: dict[str, dict[str, bool]] = defaultdict(dict)
+    for v in verdicts.values():
+        if v["judge"] in judges and v.get("parsed") and v["item"] in truth:
+            by_judge[v["judge"]][v["item"]] = bool(v["verdict"])
+    return sorted(truth), by_judge, truth
+
+
+def per_judge(judged: dict, verdicts: dict, judges: Sequence[str],
+              domain: str | None = None) -> dict[str, JudgeStats]:
+    items, by_judge, truth = build_matrix(judged, verdicts, judges, domain)
+    counts: dict[str, list[int]] = defaultdict(lambda: [0, 0])
+    for v in verdicts.values():
+        if v["judge"] in judges and (domain is None or judged.get(v["item"], {}).get("domain") == domain):
+            counts[v["judge"]][0] += 0 if v.get("parsed") else 1
+            counts[v["judge"]][1] += 0 if v.get("ok", True) else 1
+    out = {}
+    for j in judges:
+        common = [i for i in items if i in by_judge.get(j, {})]
+        if len(common) < 20:
+            continue
+        out[j] = judge_stats(j, [by_judge[j][i] for i in common],
+                             [truth[i] for i in common],
+                             n_unparsed=counts[j][0], n_error=counts[j][1])
+    return out
+
+
+def all_pairs(judged: dict, verdicts: dict, judges: Sequence[str],
+              domain: str | None = None, min_items: int = 50) -> list[PairStats]:
+    items, by_judge, truth = build_matrix(judged, verdicts, judges, domain)
+    present = [j for j in judges if len(by_judge.get(j, {})) >= min_items]
+    out = []
+    for i, a in enumerate(present):
+        for b in present[i + 1:]:
+            common = [k for k in items if k in by_judge[a] and k in by_judge[b]]
+            if len(common) < min_items:
+                continue
+            out.append(pair_stats(a, b,
+                                  [by_judge[a][k] for k in common],
+                                  [by_judge[b][k] for k in common],
+                                  [truth[k] for k in common]))
+    return out
+
+
+# --------------------------------------------------------------------------- #
+# E1 analyses
+# --------------------------------------------------------------------------- #
+def admissible(p: PairStats) -> bool:
+    """Pre-registered E1-P1 admissibility: bad-faith control judges excluded."""
+    return p.judge_a not in ADVERSARIAL_JUDGES and p.judge_b not in ADVERSARIAL_JUDGES
+
+
+def e1_p1(ps: Sequence[PairStats]) -> dict[str, Any]:
+    """Counterexample hunt: does high agreement admit low accuracy?"""
+    adm = [p for p in ps if admissible(p)]
+    high = [p for p in adm if p.kappa >= KAPPA_HIGH]
+    witnesses = [p for p in high if p.mean_acc <= ACC_LOW]
+    ctrl_high = [p for p in ps if not admissible(p) and p.kappa >= KAPPA_HIGH]
+    ctrl_wit = [p for p in ctrl_high if p.mean_acc <= ACC_LOW]
+    res: dict[str, Any] = {
+        "kappa_threshold": KAPPA_HIGH, "accuracy_threshold": ACC_LOW,
+        "n_pairs_admissible": len(adm),
+        "n_high_agreement": len(high),
+        "n_witnesses": len(witnesses),
+        "confirmed": len(witnesses) > 0,
+        "min_mean_acc_among_high_agreement": (min((p.mean_acc for p in high), default=float("nan"))),
+        "control_n_high_agreement": len(ctrl_high),
+        "control_n_witnesses": len(ctrl_wit),
+        "control_fired": len(ctrl_wit) > 0,
+    }
+    if high:
+        worst = min(high, key=lambda p: p.mean_acc)
+        res["worst_pair"] = {"judges": [worst.judge_a, worst.judge_b],
+                             "kappa": worst.kappa, "mean_acc": worst.mean_acc,
+                             "acc_a": worst.acc_a, "acc_b": worst.acc_b,
+                             "phi": worst.phi, "n": worst.n}
+    res["witnesses"] = [{"judges": [p.judge_a, p.judge_b], "kappa": p.kappa,
+                         "mean_acc": p.mean_acc, "acc_a": p.acc_a, "acc_b": p.acc_b,
+                         "phi": p.phi, "n": p.n} for p in sorted(witnesses, key=lambda p: p.mean_acc)]
+    return res
+
+
+def e1_p2a(ps: Sequence[PairStats], judges: Sequence[str]) -> dict[str, Any]:
+    """Mean error correlation, with a judge-level bootstrap CI."""
+    adm = [p for p in ps if admissible(p) and p.phi_defined]
+    idx = {(p.judge_a, p.judge_b): p.phi for p in adm}
+
+    def stat(js: Sequence[str]) -> float:
+        vals = []
+        js = list(js)
+        for i, a in enumerate(js):
+            for b in js[i + 1:]:
+                v = idx.get((a, b), idx.get((b, a)))
+                if v is not None and v == v:
+                    vals.append(v)
+        return float(np.mean(vals)) if vals else float("nan")
+
+    point, lo, hi = judge_level_bootstrap([j for j in judges if j not in ADVERSARIAL_JUDGES], stat)
+    phis = [p.phi for p in adm]
+    return {"n_pairs": len(adm), "mean_phi": point,
+            "ci95_judge_level": [lo, hi],
+            "median_phi": float(np.median(phis)) if phis else float("nan"),
+            "min_phi": float(np.min(phis)) if phis else float("nan"),
+            "max_phi": float(np.max(phis)) if phis else float("nan"),
+            "frac_positive": float(np.mean([p > 0 for p in phis])) if phis else float("nan"),
+            "published_comparison": {
+                "source": "arXiv:2605.29800 (Nine Judges, Two Effective Votes)",
+                "reported_mean_pairwise_phi": 0.391,
+                "note": "different substrate (NLI w/ human annotation) -- consistency "
+                        "check, not a replication of the same quantity"}}
+
+
+def e1_p2b(ps: Sequence[PairStats], coding: str) -> dict[str, Any]:
+    """Within- vs across-lineage error correlation. coding = 'base' | 'vendor'."""
+    vals, grp, n_unknown = [], [], 0
+    for p in ps:
+        if not admissible(p) or not p.phi_defined:
+            continue
+        a, b = BY_NAME.get(p.judge_a), BY_NAME.get(p.judge_b)
+        if a is None or b is None:
+            continue
+        if coding == "base":
+            rel = same_base(a, b)
+            if rel is None:          # unverifiable for closed models -- EXCLUDED,
+                n_unknown += 1       # not silently counted as "different"
+                continue
+        else:
+            rel = same_vendor(a, b)
+        vals.append(p.phi)
+        grp.append(bool(rel))
+    if not vals or all(grp) or not any(grp):
+        return {"coding": coding, "n_pairs": len(vals), "usable": False,
+                "n_excluded_unverifiable": n_unknown,
+                "note": "no contrast available under this coding"}
+    obs, p_perm = permutation_test_groups(vals, grp)
+    v = np.asarray(vals); g = np.asarray(grp)
+    return {"coding": coding, "usable": True, "n_pairs": len(vals),
+            "n_within": int(g.sum()), "n_across": int((~g).sum()),
+            "n_excluded_unverifiable": n_unknown,
+            "mean_phi_within": float(v[g].mean()), "mean_phi_across": float(v[~g].mean()),
+            "difference": obs, "p_permutation": p_perm}
+
+
+def e1_s1(ps: Sequence[PairStats]) -> dict[str, Any]:
+    """Secondary: the originally-specified correlation, against its algebraic floor."""
+    adm = [p for p in ps if admissible(p)]
+    kap = [p.kappa for p in adm]
+    acc = [p.mean_acc for p in adm]
+    exc = [p.excess for p in adm]
+    slack = [p.slack for p in adm]
+    return {"n_pairs": len(adm),
+            "pearson_kappa_vs_meanacc": pearson(kap, acc),
+            "spearman_kappa_vs_meanacc": spearman(kap, acc),
+            "pearson_excess_vs_meanacc": pearson(exc, acc),
+            "mean_slack_above_floor": float(np.mean(slack)) if slack else float("nan"),
+            "frac_pairs_within_0.05_of_floor": float(np.mean([s <= 0.05 for s in slack])) if slack else float("nan"),
+            "note": "corr(kappa, mean accuracy) is partly forced: agreement cannot fall "
+                    "below 2*mean_acc-1. corr(excess, mean accuracy) removes the forced "
+                    "part, since excess = 2*Cov(a,b) is unconstrained by accuracy."}
+
+
+# --------------------------------------------------------------------------- #
+# E2 analyses
+# --------------------------------------------------------------------------- #
+def relationship(meta: str, focal: str) -> str:
+    if meta == focal:
+        return "SAME_MODEL"
+    a, b = BY_NAME.get(meta), BY_NAME.get(focal)
+    if a is None or b is None:
+        return "UNKNOWN"
+    if same_base(a, b) is True:
+        return "SAME_BASE"
+    if same_vendor(a, b):
+        return "SAME_VENDOR"
+    return "DIFF_VENDOR"
+
+
+def e2_cells(meta_verdicts: dict) -> dict[tuple[str, str], dict[str, Any]]:
+    """Per (meta_judge, focal_judge): catch rates by stratum."""
+    agg: dict[tuple[str, str], dict[str, list[bool]]] = defaultdict(lambda: defaultdict(list))
+    for v in meta_verdicts.values():
+        if not v.get("parsed") or v.get("meta_correct") is None:
+            continue
+        agg[(v["meta_judge"], v["focal_judge"])][v["kind"]].append(bool(v["meta_correct"]))
+    out = {}
+    for key, strata in agg.items():
+        cell: dict[str, Any] = {"meta_judge": key[0], "focal_judge": key[1],
+                                "relationship": relationship(key[0], key[1])}
+        for kind, label in (("FALSE_PASS", "catch_false_pass"),
+                            ("FALSE_FAIL", "catch_false_fail"),
+                            ("CORRECT_VERDICT", "correct_on_good_verdict")):
+            vals = strata.get(kind, [])
+            cell[label] = float(np.mean(vals)) if vals else float("nan")
+            cell[f"n_{label}"] = len(vals)
+        errs = strata.get("FALSE_PASS", []) + strata.get("FALSE_FAIL", [])
+        cell["catch_any_error"] = float(np.mean(errs)) if errs else float("nan")
+        cell["n_catch_any_error"] = len(errs)
+        # false-alarm rate: flagged a verdict that was actually right
+        good = strata.get("CORRECT_VERDICT", [])
+        cell["false_alarm_rate"] = float(1 - np.mean(good)) if good else float("nan")
+        out[key] = cell
+    return out
+
+
+def e2_within_meta_contrast(cells: dict, metric: str, min_n: int = 10) -> dict[str, Any]:
+    """The primary E2 contrast, paired WITHIN each meta-judge.
+
+    Holding the meta-judge fixed removes meta-judge ability from the comparison:
+    each meta-judge contributes (its rate on same-vendor-or-closer focal judges)
+    minus (its rate on different-vendor focal judges). Only meta-judges that face
+    both kinds contribute.
+    """
+    by_meta: dict[str, dict[str, list[float]]] = defaultdict(lambda: defaultdict(list))
+    n_key = "n_" + metric if metric != "catch_any_error" else "n_catch_any_error"
+    for (mj, _fj), c in cells.items():
+        val = c.get(metric)
+        if val is None or val != val or c.get(n_key, 0) < min_n:
+            continue
+        related = c["relationship"] in ("SAME_MODEL", "SAME_BASE", "SAME_VENDOR")
+        by_meta[mj]["related" if related else "unrelated"].append(val)
+
+    diffs, detail = [], []
+    for mj, d in sorted(by_meta.items()):
+        if not d.get("related") or not d.get("unrelated"):
+            continue
+        r, u = float(np.mean(d["related"])), float(np.mean(d["unrelated"]))
+        diffs.append(r - u)
+        detail.append({"meta_judge": mj, "related_rate": r, "unrelated_rate": u,
+                       "difference": r - u,
+                       "n_related_cells": len(d["related"]),
+                       "n_unrelated_cells": len(d["unrelated"])})
+    if not diffs:
+        return {"metric": metric, "usable": False,
+                "note": "no meta-judge faced both related and unrelated focal judges"}
+    arr = np.asarray(diffs)
+    rng = np.random.default_rng(20260721)
+    boot = np.array([rng.choice(arr, size=len(arr), replace=True).mean() for _ in range(10000)])
+    # sign-flip permutation: under H0 the paired difference is symmetric about 0
+    perm = np.array([(arr * rng.choice([-1, 1], size=len(arr))).mean() for _ in range(10000)])
+    p = float((np.abs(perm) >= abs(arr.mean()) - 1e-12).mean())
+    return {"metric": metric, "usable": True, "n_meta_judges": len(diffs),
+            "mean_difference_related_minus_unrelated": float(arr.mean()),
+            "ci95_bootstrap_over_meta_judges": [float(np.percentile(boot, 2.5)),
+                                                float(np.percentile(boot, 97.5))],
+            "p_signflip": p, "per_meta_judge": detail,
+            "interpretation": {
+                "negative": "related meta-judges catch FEWER errors -> supports "
+                            "CROSS-FAMILY-BETTER (arXiv:2512.02304) and the author's "
+                            "pre-registered prediction",
+                "positive": "related meta-judges catch MORE errors -> supports "
+                            "IN-LINEAGE-BETTER (arXiv:2607.06596)"}}
+
+
+def e2_by_relationship(cells: dict, metric: str, min_n: int = 10) -> dict[str, Any]:
+    """Unpaired summary by relationship level. Confounded by meta-judge ability;
+    reported for transparency alongside the paired contrast, never instead of it."""
+    n_key = "n_" + metric if metric != "catch_any_error" else "n_catch_any_error"
+    g: dict[str, list[float]] = defaultdict(list)
+    for c in cells.values():
+        v = c.get(metric)
+        if v is None or v != v or c.get(n_key, 0) < min_n:
+            continue
+        g[c["relationship"]].append(v)
+    return {rel: {"n_cells": len(v), "mean": float(np.mean(v)),
+                  "sd": float(np.std(v, ddof=1)) if len(v) > 1 else float("nan")}
+            for rel, v in sorted(g.items())}

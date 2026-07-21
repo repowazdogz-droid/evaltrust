@@ -49,8 +49,13 @@ def label(item: I.Item, text: str) -> tuple[bool | None, str]:
 def main() -> None:
     all_items = [I.Item(**d) for d in json.loads((DATA / "items.json").read_text())]
     client = Client(CACHE)
-    only = sys.argv[1] if len(sys.argv) > 1 else None
-    gens = [g for g in GENERATORS if not only or g.provider == only]
+    # Accept a provider OR a generator name. Local models must be run one at a
+    # time: cold model load is ~50s while warm inference is ~0.4s, so
+    # interleaving two local models costs more than all the inference combined.
+    args = set(sys.argv[1:])
+    names = {g.name for g in GENERATORS}
+    gens = [g for g in GENERATORS
+            if (g.name in args) or (not (args & names) and (not args or g.provider in args))]
     print(f"{len(all_items)} items x {len(gens)} generators = {len(all_items)*len(gens)} calls")
 
     out_path = DATA / "answers.json"
@@ -63,7 +68,7 @@ def main() -> None:
         return gen, item, c
 
     jobs = [(g, it) for g in gens for it in all_items]
-    workers = 3 if only == "ollama" else 12
+    workers = 2 if all(g.provider == "ollama" for g in gens) else 12
     done = 0
     with ThreadPoolExecutor(max_workers=workers) as ex:
         for gen, item, c in ex.map(work, jobs):

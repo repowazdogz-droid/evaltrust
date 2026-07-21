@@ -77,7 +77,10 @@ GENERATORS: tuple[Model, ...] = (
     Model("gen-gpt-3.5-turbo", "openai",    "gpt-3.5-turbo",                "openai",    None, "small_api"),
     Model("gen-gpt-4o-mini",   "openai",    "gpt-4o-mini",                  "openai",    None, "small_api"),
     Model("gen-haiku-4-5",     "anthropic", "claude-haiku-4-5-20251001",    "anthropic", None, "small_api"),
-    Model("gen-gemini-2.0-fl", "google",    "gemini-2.0-flash-lite",        "google",    None, "small_api"),
+    # gemini-2.0-flash-lite was retired mid-study (404: "no longer available");
+    # swapped for the current small Gemini. Model-level disjointness from the
+    # judge roster is preserved (judges use 2.5-flash / 2.5-pro / 3-flash).
+    Model("gen-gemini-2.5-fl", "google",    "gemini-2.5-flash-lite",        "google",    None, "small_api"),
     Model("gen-mistral-small", "ollama",    "mistral-small3.1:latest",      "mistral",  "mistral-small3.1", "open_weight"),
     Model("gen-llama3",        "ollama",    "llama3:latest",                "meta",     "llama3",   "open_weight"),
 )

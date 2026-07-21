@@ -108,10 +108,14 @@ same breath.
 - A 2026 result (**arXiv:2606.22019**) further contests even the training-time
   "only between models sharing a base" claim by identifying an
   initialisation-independent channel.
-- The search also reports that the canonical version is now in *Nature* with a
-  changed title and an added author. **This has not been independently verified
-  by the author of this amendment** and must be checked before it appears in any
-  reference list.
+- The canonical version is now in *Nature*, and this **has since been verified
+  independently** against the Crossref record for DOI `10.1038/s41586-026-10319-8`:
+  Cloud, Le, Chua, Betley, Sztyber-Betley, **Mindermann**, Hilton, Marks & Evans,
+  "Language models transmit behavioural traits through hidden signals in data",
+  *Nature* **652**(8110):615–621, 16 April 2026. Note the changed title
+  ("behavioural traits through" rather than "behavioral traits via"), and the
+  added sixth author relative to the 2025 preprint. The reference list cites the
+  Nature version; citing the preprint would signal we had not checked.
 
 ## 6. What does not change
 
