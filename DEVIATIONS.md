@@ -30,10 +30,17 @@ amendment.
 
 ## D2 — the cited premise
 
-arXiv:2507.14805's mechanism requires identical initialisation plus a gradient
-step; E2 has no training step. Retained as motivation for the question, withdrawn
-as support for the hypothesis. The canonical version is *Nature*
-652(8110):615–621 (2026), verified via Crossref.
+arXiv:2507.14805's abstract — which we read — describes a student model
+**trained** on teacher-generated data, and reports no effect when teacher and
+student have different base models. The mechanism is distillation; E2 has no
+training step at all. Retained as motivation for the question, withdrawn as
+support for the hypothesis. The canonical version is *Nature* 652(8110):615–621
+(2026), verified via Crossref.
+
+The sharper claim about the paper's Theorem 1 (identical initialisation plus a
+single gradient step) came from the prior-art search and refers to the body,
+which we have **not** read. It is **not relied on** — see `CITATIONS.md`, note 1.
+The abstract alone carries the load-bearing point.
 
 ## D3 — retired model
 
