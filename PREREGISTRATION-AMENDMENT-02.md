@@ -194,3 +194,97 @@ Every commitment in the original pre-registration and Amendment 01 stands. No
 hypothesis has been added, removed, reworded, or re-signed. This amendment fixes
 *interpretation rules* and *specification choices* only, and it is committed
 before the first pair statistic exists.
+
+---
+
+*The two sections below were appended later the same day, still **before any pair
+statistic existed** — the completeness gate was withholding all pair analyses and
+three judges were still collecting.*
+
+## 8. The MBPP underpower rule — both halves, pre-committed
+
+§6 committed one half: a domain *difference* will not be claimed unless the MBPP
+interval excludes the pooled point estimate. The other half is committed here.
+
+**An MBPP null licenses nothing.** At n ≈ 181, MBPP alone reaches 80% power only
+for a mean phi of roughly **0.035**. Failure to detect at that sensitivity is
+failure to detect — it is not evidence of absence, and it is not evidence that
+MBPP differs from GSM8K. This is the same asymmetry already committed for E1-P2a
+in §2, applied to the domain split.
+
+If MBPP comes back null, the report will say:
+
+> The MBPP-only analysis did not detect positive mean error correlation. At
+> n ≈ 181 this analysis had 80% power only for mean phi ≥ ~0.035, so it is
+> substantially less sensitive than the pooled analysis. This is a failure to
+> detect at low sensitivity and does not distinguish a genuine domain difference
+> from insufficient power.
+
+**Sentences that may NOT appear if MBPP is null:**
+
+- "Error correlation is absent on code tasks."
+- "The effect is specific to mathematical reasoning."
+- "Judges fail independently on MBPP."
+- "The finding does not generalise across domains." / "does not survive the
+  domain shift."
+- "MBPP contradicts the pooled result."
+- Any framing in which an MBPP null *qualifies*, *limits*, or *undercuts* a
+  positive pooled result, since a null at lower power cannot do that.
+
+**No post-hoc reasoning about MBPP power may be introduced after seeing an MBPP
+result.** The power figures above are fixed now. If the realised common-set n
+differs from 181, the *pre-committed rule* is reapplied mechanically with the
+realised n and the simulated power curve in §6 — the rule does not get renegotiated
+in light of which way the result went.
+
+The symmetric case is also fixed: if MBPP is **positive**, that is a positive
+result at lower power and is reported as such, and it does not on its own
+establish a domain difference either.
+
+## 9. Design finding: power geometry (recorded for replicators)
+
+This is independent of how this study turns out, and is cheap to state now.
+
+Simulated power for E1-P2a — judge-level bootstrap CI on mean phi excluding zero,
+k = 19 judges, 60 simulations per cell:
+
+| n items | mean phi | power |
+|---|---|---|
+| 600 | 0.014 | 0.57 |
+| 600 | 0.021 | 0.95 |
+| 600 | 0.027 | 1.00 |
+| 450 | 0.021 | ~0.95 |
+| 350 | 0.020 | 0.67 |
+| 350 | 0.026 | 0.90 |
+| 200 | 0.041 | 0.98 |
+
+**Power is nearly flat in item count across 200–600 and is governed by
+judge-level degrees of freedom.** The 80% threshold moves only from mean phi
+≈ 0.018 at n = 600 to ≈ 0.024 at n = 350 — a third of the items for a ~30% loss
+of sensitivity.
+
+The practical consequence for anyone replicating this design:
+
+> **Additional items buy almost nothing. Additional judges buy the power.**
+
+The reason is structural rather than incidental. Every pair statistic is a
+function of only *k* underlying judges, so the effective sample size for
+judge-level inference is *k*, not the C(k,2) pairs and not the items. Items
+sharpen each individual pair estimate, but those estimates are already precise
+enough at n ≈ 200 that item noise is not the binding term; the variance that
+matters is between judges. This is the same fact the original pre-registration
+§7 recorded when it raised the roster from 6 judges to 20 — at k = 6 the power to
+detect r = 0.3 was 0.19 — but the flatness in *n* is the complementary half, and
+it is the half that determines where a replication should spend its budget.
+
+Concretely, for a fixed compute budget of judge-calls, a design with 20 judges ×
+300 items will outperform one with 8 judges × 750 items for any judge-level
+hypothesis, despite the second having more calls per judge and more total items.
+
+**Caveat on scope.** This geometry applies to statistics whose unit of analysis
+is the judge or the judge pair — mean error correlation, lineage contrasts,
+agreement-vs-accuracy correlation. It does **not** apply to per-judge quantities
+such as a single judge's accuracy or false-positive rate, where the item count is
+exactly what sets the interval, and where n = 181 is meaningfully worse than
+n = 600. Both kinds of statistic appear in this report and they have different
+sample-size logic.

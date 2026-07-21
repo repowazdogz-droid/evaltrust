@@ -14,14 +14,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
 import numpy as np  # noqa: E402
 
 from evaltrust.agreement import analysis as A          # noqa: E402
-from evaltrust.agreement.roster import JUDGES, BY_NAME  # noqa: E402
+from evaltrust.agreement.roster import (ALL_SCORERS, CONTROLS, JUDGES,  # noqa: E402
+                                        BY_NAME, is_control)
 from evaltrust.agreement.store import load_verdicts  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data" / "agreement"
 OUT = ROOT / "writeup"
 
-ALL_JUDGE_NAMES = [j.name for j in JUDGES] + ["adv-ctrl-openai", "adv-ctrl-google"]
+ALL_JUDGE_NAMES = [m.name for m in ALL_SCORERS]
 
 
 def f(x, nd=3):
@@ -126,10 +127,7 @@ def main() -> None:
               "on items it declined to rule on.\n")
 
         # --- drop rate + non-random-missingness + inference configuration ---
-        from evaltrust.agreement.roster import Model as _M
-        _adv = [_M("adv-ctrl-openai", "openai", "gpt-4.1-mini", "openai", None, "small_api"),
-                _M("adv-ctrl-google", "google", "gemini-2.5-flash", "google", None, "small_api")]
-        cfg = A.judge_configs(DATA / "cache" / "judge", list(JUDGES) + _adv)
+        cfg = A.judge_configs(DATA / "cache" / "judge", list(ALL_SCORERS))
         rep["e1"]["missingness"] = miss
         rep["e1"]["judge_configs"] = cfg
         w("\n### Dropped non-commits, and the inference configuration actually used\n")

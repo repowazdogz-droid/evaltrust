@@ -300,3 +300,66 @@ def test_dropping_hard_items_biases_error_correlation_downward() -> None:
     assert sub.acc_a > full.acc_a             # accuracy inflated
     assert sub.phi < full.phi                 # error correlation deflated
     assert sub.excess < full.excess
+
+
+# --------------------------------------------------------------------------- #
+# Controls must never leak into a bona-fide-only computation (DEVIATIONS D8).
+# "All judges" silently meant "everything in the roster"; these fail if it does
+# again.
+# --------------------------------------------------------------------------- #
+def test_controls_are_typed_not_name_matched() -> None:
+    from evaltrust.agreement.roster import (ALL_SCORERS, CONTROL_NAMES, JUDGES,
+                                            bona_fide, is_control)
+    assert CONTROL_NAMES, "controls must be declared in the roster"
+    assert all(is_control(n) for n in CONTROL_NAMES)
+    assert not any(is_control(j.name) for j in JUDGES)
+    # Unknown scorers fail CLOSED: excluded rather than silently admitted.
+    assert is_control("some-scorer-added-later") is True
+    assert bona_fide(["gpt-4.1", *CONTROL_NAMES]) == ["gpt-4.1"]
+    assert len(ALL_SCORERS) == len(JUDGES) + len(CONTROL_NAMES)
+
+
+def test_item_difficulty_excludes_controls() -> None:
+    """A mis-prompted control is wrong by construction; if it entered the
+    difficulty denominator it would inflate difficulty exactly where its bad
+    rule misfires."""
+    from evaltrust.agreement.analysis import missingness
+    from evaltrust.agreement.roster import CONTROL_NAMES
+    ctrl = sorted(CONTROL_NAMES)[0]
+    items = [f"i{k}" for k in range(100)]
+    judged = {i: {"truth": True, "domain": "gsm8k", "stratum": "CORRECT"} for i in items}
+    v = {}
+    # two honest judges, always right; the control is always wrong.
+    for name, verdict in (("gpt-4.1", True), ("gpt-4.1-mini", True), (ctrl, False)):
+        v.update({f"{i}__{name}": {"item": i, "judge": name, "verdict": verdict,
+                                   "ok": True, "parsed": True} for i in items})
+    # gpt-4.1 drops one item so it has a dropped set to score.
+    v["i0__gpt-4.1"] = {"item": "i0", "judge": "gpt-4.1", "verdict": None,
+                        "ok": True, "parsed": False}
+    m = missingness(judged, v, ["gpt-4.1", "gpt-4.1-mini", ctrl])
+    # Difficulty must be 0.0 (the only other bona fide judge is always right).
+    # If the control leaked in it would be 0.5.
+    assert m["gpt-4.1"]["mean_difficulty_dropped"] == pytest.approx(0.0)
+    assert m["gpt-4.1"]["mean_difficulty_retained"] == pytest.approx(0.0)
+
+
+def test_listwise_intersection_excludes_controls() -> None:
+    """Controls are GSM8K-only by design; if they entered the intersection they
+    would delete the MBPP domain and the pooled analysis would still look
+    complete."""
+    from evaltrust.agreement.analysis import listwise_item_set
+    from evaltrust.agreement.roster import CONTROL_NAMES
+    ctrl = sorted(CONTROL_NAMES)[0]
+    gsm = [f"g{k}" for k in range(80)]
+    mbpp = [f"m{k}" for k in range(80)]
+    judged = {**{i: {"truth": True, "domain": "gsm8k", "stratum": "CORRECT"} for i in gsm},
+              **{i: {"truth": True, "domain": "mbpp", "stratum": "CORRECT"} for i in mbpp}}
+    v = {}
+    for name in ("gpt-4.1", "gpt-4.1-mini"):
+        v.update({f"{i}__{name}": {"item": i, "judge": name, "verdict": True,
+                                   "ok": True, "parsed": True} for i in gsm + mbpp})
+    v.update({f"{i}__{ctrl}": {"item": i, "judge": ctrl, "verdict": True,
+                               "ok": True, "parsed": True} for i in gsm})   # GSM8K only
+    info = listwise_item_set(judged, v, ["gpt-4.1", "gpt-4.1-mini", ctrl])
+    assert info["n_common"] == 160, "MBPP domain was deleted by a control judge"
+    assert ctrl not in info["judges"]

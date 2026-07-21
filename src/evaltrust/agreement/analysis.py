@@ -13,14 +13,17 @@ import numpy as np
 
 from .pairs import (JudgeStats, PairStats, judge_level_bootstrap, judge_stats,
                     pair_stats, pearson, permutation_test_groups, spearman)
-from .roster import BY_NAME, JUDGES, same_base, same_vendor
+from .roster import (BY_NAME, CONTROL_NAMES, JUDGES, bona_fide, is_control,
+                     same_base, same_vendor)
 
 # Pre-registered constants (§6.1).
 KAPPA_HIGH = 0.80
 ACC_LOW = 0.75
 # Judges prompted in bad faith: instrument controls, INADMISSIBLE as E1-P1
-# evidence because they violate the frozen claim's good-faith premise.
-ADVERSARIAL_JUDGES = {"adv-ctrl-openai", "adv-ctrl-google"}
+# evidence because they violate the frozen claim's good-faith premise. Sourced
+# from the roster's `kind` field rather than hardcoded here, so a new control
+# cannot be added without every call site seeing it.
+ADVERSARIAL_JUDGES = set(CONTROL_NAMES)
 
 # TAUTOLOGICAL: the execution oracle applies the SAME function that produced the
 # ground-truth labels, so its agreement with truth is guaranteed by construction
@@ -207,7 +210,11 @@ def missingness(judged: dict, verdicts: dict, judges: Iterable[str]) -> dict[str
         if it not in truth:
             continue
         rows[j].add(it)
-        if v.get("ok", True) and v.get("parsed"):
+        # Item difficulty is derived from `usable`, so CONTROLS MUST NOT ENTER
+        # it: a deliberately mis-prompted judge is wrong on most items by
+        # construction and would inflate measured difficulty exactly where its
+        # bad rule misfires -- a systematic distortion, not noise.
+        if v.get("ok", True) and v.get("parsed") and not is_control(j):
             usable[j][it] = bool(v["verdict"])
 
     out: dict[str, Any] = {}
@@ -368,7 +375,7 @@ def e1_p2a(ps: Sequence[PairStats], judges: Sequence[str]) -> dict[str, Any]:
                     vals.append(v)
         return float(np.mean(vals)) if vals else float("nan")
 
-    point, lo, hi = judge_level_bootstrap([j for j in judges if j not in ADVERSARIAL_JUDGES], stat)
+    point, lo, hi = judge_level_bootstrap(bona_fide(judges), stat)
     phis = [p.phi for p in adm]
     return {"n_pairs": len(adm), "mean_phi": point,
             "ci95_judge_level": [lo, hi],

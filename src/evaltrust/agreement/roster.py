@@ -27,10 +27,21 @@ class Model:
     vendor: str        # verifiable: who ships it
     base: str | None   # publicly documented base model, or None if unverifiable
     tier: str          # frontier_api | small_api | open_weight | deterministic
+    # bona_fide = a scoring method someone would actually deploy, prompted in
+    # good faith. control = an INSTRUMENT, deliberately mis-prompted or
+    # otherwise not a real judge. This distinction has to be a field the code
+    # reads, not a name convention a call site is trusted to remember: "all
+    # judges" silently meant "everything in the roster" and leaked controls into
+    # computations that must never see them.
+    kind: str = "bona_fide"
 
     @property
     def lineage_verifiable(self) -> bool:
         return self.base is not None
+
+    @property
+    def is_control(self) -> bool:
+        return self.kind == "control"
 
 
 # --------------------------------------------------------------------------- #
@@ -85,8 +96,42 @@ GENERATORS: tuple[Model, ...] = (
     Model("gen-llama3",        "ollama",    "llama3:latest",                "meta",     "llama3",   "open_weight"),
 )
 
+# --------------------------------------------------------------------------- #
+# Instrument controls. NOT judges. Deliberately mis-prompted (pre-registration
+# §8.4), inadmissible as E1-P1 evidence, and GSM8K-only because the mis-prompt
+# rule is arithmetic-specific. They are first-class Models rather than ad-hoc
+# tuples in a script so that every call site can ask what they are.
+# --------------------------------------------------------------------------- #
+CONTROLS: tuple[Model, ...] = (
+    Model("adv-ctrl-openai", "openai", "gpt-4.1-mini", "openai", None, "small_api",
+          kind="control"),
+    Model("adv-ctrl-google", "google", "gemini-2.5-flash", "google", None, "small_api",
+          kind="control"),
+)
+
+ALL_SCORERS: tuple[Model, ...] = JUDGES + CONTROLS
 LLM_JUDGES = tuple(j for j in JUDGES if j.provider != "deterministic")
-BY_NAME = {m.name: m for m in JUDGES + GENERATORS}
+BY_NAME = {m.name: m for m in ALL_SCORERS + GENERATORS}
+
+#: Names, by kind. Analyses must select from these rather than from "everything".
+BONA_FIDE_NAMES: frozenset[str] = frozenset(m.name for m in ALL_SCORERS if not m.is_control)
+CONTROL_NAMES: frozenset[str] = frozenset(m.name for m in ALL_SCORERS if m.is_control)
+
+
+def is_control(name: str) -> bool:
+    """True if ``name`` is an instrument control rather than a bona fide judge.
+
+    Unknown names are treated as controls (fail closed): an unrecognised scorer
+    is more safely excluded from a bona-fide-only computation than silently
+    admitted to one.
+    """
+    m = BY_NAME.get(name)
+    return True if m is None else m.is_control
+
+
+def bona_fide(names):
+    """Filter any iterable of judge names down to bona fide judges."""
+    return [n for n in names if not is_control(n)]
 
 
 def assert_disjoint() -> None:

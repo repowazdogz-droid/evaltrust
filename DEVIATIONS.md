@@ -223,6 +223,69 @@ assertion on *usable* output — not on exit status, not on row count, not on th
 absence of raised errors. That check now exists, is tested against the real
 pre-repair snapshot, and is described below.
 
+### Instance (c) — controls leaking into "all judges", and why it is the worst
+
+Same root cause, third surface. A **category label carrying an unstated
+assumption**: `ALL_JUDGE_NAMES` meant "everything in the roster", and nothing in
+the pipeline distinguished a *bona fide judge* from an *instrument control*. The
+two adversarial controls are deliberately mis-prompted and deliberately
+GSM8K-only (their rule is arithmetic-specific), so "all judges" quietly meant
+"all judges scoring both domains" wherever an intersection was taken.
+
+Found in the listwise common-set intersection: including the controls collapsed
+the common set from **558 to 377** and removed every MBPP item.
+
+**Why this instance is worse than the other two.** The first two announced
+themselves the moment anyone looked — a judge with zero usable verdicts, a
+process that printed `DONE` over 600 errors. This one produces **no error, no
+empty result, and no missing column**. A pooled analysis over a silently
+GSM8K-only common set returns a full set of numbers with correct-looking
+intervals. The MBPP arm would simply not have existed, and nothing downstream
+would have said so.
+
+The consequence is worse than a wrong number: **the domain-shift check that
+Amendment 01 made load-bearing would have been reported as run when it had not
+been.** Amendment 01 demoted E1 to a replication precisely because GSM8K
+saturation compresses judge accuracy into the band where the algebraic floor
+binds hardest, and MBPP was the answer to that. Reporting a domain-shift
+robustness result computed on one domain is not a measurement error; it is a
+false claim about what was measured.
+
+**Audit of every other site that partitions over judges.** Two more
+contaminations were found, both real:
+
+| computation | contaminated? | effect |
+|---|---|---|
+| listwise common-set intersection | **yes** | domain deleted (above) |
+| `missingness` item-difficulty denominator | **yes** | a control is wrong by construction, so it inflated measured difficulty exactly where its bad rule misfires — a systematic distortion, not noise |
+| `e1_p2a` judge-level bootstrap | **yes** | resampled a judge list including controls, which contribute no admissible pairs, silently shrinking the effective resample |
+| `e1_p2b`, `e1_s1`, `e1_p1` | no | already filtered through `admissible()` |
+| completeness gate | no | expects the bona fide roster only |
+| per-judge accuracy / FP / FN / bias | no | per-judge, no cross-judge pooling; controls are shown but labelled |
+| `judge_configs` | no | per-judge, labelled |
+
+**Was any already-reported figure computed on a contaminated set? Yes — the
+missingness difficulty figures. Recomputed, conclusions unchanged:**
+
+| judge | dropped difficulty | retained difficulty | p | assessment |
+|---|---|---|---|---|
+| `claude-sonnet-5` | 0.3833 → **0.3782** | 0.1769 → **0.1547** | 0.0030 → **0.0018** | still MATERIAL AND SELECTIVE |
+| `gpt-4.1` | 0.1605 → **0.1418** | 0.1796 → **0.1574** | 0.743 → **0.758** | still no skew |
+| `claude-opus-4-8` | 0.4667 → **0.4667** | 0.1824 → **0.1605** | 0.138 → **0.139** | still negligible |
+
+Magnitudes moved by ~0.02 on retained difficulty; **no conclusion changed**, and
+the selective-dropping finding is marginally strengthened rather than weakened.
+No pair statistic was affected, because none has been computed.
+
+**Structural fix, not per-call-site.** `Model` now carries a `kind` field
+(`bona_fide` | `control`), the controls are first-class roster entries rather
+than ad-hoc tuples in a script, and `is_control()` **fails closed** — an
+unrecognised scorer is treated as a control and excluded, so adding a scorer
+without classifying it cannot silently admit it to a bona-fide-only computation.
+Three regression tests fail if a control reappears in one: typed-not-name-matched
+classification, item difficulty excluding controls, and the listwise
+intersection preserving both domains.
+
 ### Why this is coverage illusion, not just a bug
 
 In both cases the pipeline **looked complete**. Every process exited 0. The
