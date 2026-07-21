@@ -8,3 +8,8 @@ dist/
 .venv/
 scratch_*.log
 scratch_*
+
+# Per-call resume cache (17MB of tiny files). The published raw data is the
+# consolidated answers.json / verdicts.json / meta_verdicts.json, which carry
+# the verbatim model outputs.
+data/agreement/cache/

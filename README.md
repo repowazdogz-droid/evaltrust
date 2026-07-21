@@ -2,6 +2,21 @@
 
 **A reliability benchmark for agent *evaluation* — not agent capability.**
 
+> **Study in progress: stacked oversight.** A pre-registered two-experiment study
+> on whether a meta-judge inherits the bias of the judge it checks lives in
+> [`PREREGISTRATION.md`](PREREGISTRATION.md) (+ [amendment 01](PREREGISTRATION-AMENDMENT-01.md)),
+> with method and boundaries in [`writeup/STACKED-OVERSIGHT.md`](writeup/STACKED-OVERSIGHT.md).
+> The pre-registration was committed before any data was generated; the amendment
+> — demoting experiment 1 to a replication after a prior-art search found it
+> occupied — was committed before any judge verdict existed. Both are in history.
+>
+> One result there is analytic and worth stating on its own: for binary verdicts
+> against binary truth, two judges that are both wrong on an item **must** agree
+> on it, so `P_agree ≥ accA + accB − 1`. Agreement is therefore not free to vary
+> independently of accuracy, and a reported correlation between them is partly
+> algebra. What *is* free is `excess = P_agree − P_independent = 2·Cov(a,b)` —
+> the judges' error correlation.
+
 Most agent benchmarks report a success score while the scoring itself is
 unvalidated, failure attribution is guessed, and run-to-run non-determinism is
 hidden. EvalTrust measures *where agent evaluation is fragile or misleading*, and

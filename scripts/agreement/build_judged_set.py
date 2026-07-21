@@ -63,7 +63,7 @@ def main() -> None:
             pool[rec["item"]].append(rec)
 
     rng = random.Random(SEED)
-    selected, want_wrong = {}, True
+    selected = {}
     n_missing = 0
     for iid in sorted(items):
         cands = sorted(pool.get(iid, []), key=lambda r: r["generator"])
@@ -72,11 +72,13 @@ def main() -> None:
             continue
         wrong = [c for c in cands if not c["label"]]
         right = [c for c in cands if c["label"]]
-        # Alternate preference so the set trends toward balance; fall back when
-        # the preferred label is unavailable for this item.
-        prefer = wrong if want_wrong else right
+        # Take a WRONG answer wherever one exists, otherwise a correct one. The
+        # ceiling on wrong-label share is set by how many items any generator got
+        # wrong, so this rule attains the maximum balance the pool allows. It
+        # skews the generator mix on wrong items toward the weaker generators,
+        # which is why the selected generator is recorded per item.
+        prefer = wrong if wrong else right
         chosen = rng.choice(prefer) if prefer else rng.choice(cands)
-        want_wrong = not want_wrong
         it = items[iid]
         selected[iid] = {
             "item": iid, "domain": it.domain, "prompt": it.prompt,
