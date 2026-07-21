@@ -17,6 +17,7 @@ and are marked.
 | D5 | Answer-selection rule changed to always-prefer-wrong | before any judge verdict | No |
 | D6 | Semantic error taxonomy replaced by machine-derived proxies | before any generation | No |
 | D7 | `exec-oracle` excluded from all pair analyses | **after seeing its accuracy** | **No — argued below** |
+| D8 | Per-judge verdict storage + blocking completeness gate, after a lost-update race and three silently-dead judges | after seeing partial data | No — nothing computed pre-fix survives; integrity verified, 0/7400 disagreements |
 
 ---
 
@@ -168,27 +169,124 @@ by pointing at D7.
 
 ---
 
-## D8 — per-judge verdict storage after a lost-update race *(data-handling fix)*
+## D8 — coverage illusion in our own data collection *(worked instance)*
 
-Not a change to the design, but recorded because it briefly destroyed data.
+Not a design change. Recorded because this study is *about* oversight that fails
+to notice what it does not check, and the data collection reproduced that failure
+first-person. It is worth writing down precisely because nothing was hunting it.
 
-API judges and local judges are deliberately run **concurrently** (different
-hardware). Both processes loaded a single shared `data/agreement/verdicts.json`
-at start and wrote it at the end, so the later writer silently clobbered the
-earlier one's judges. This deleted 600 completed `hermes3-8b` verdicts.
+### What the defect was
 
-**How it was caught:** the completeness gate added for exactly this purpose. The
-local run's own log reported `hermes3-8b n=600 errors=0 unparsed=0` while the
-report's gate listed `hermes3-8b` as missing. Two sources disagreeing about
-whether a judge exists is what surfaced it; without the gate the run would have
-proceeded with a silently absent judge.
+Two defects, found together, with the same shape.
 
-**No model calls were lost.** The per-call disk cache is keyed by content hash
-and was untouched, so re-running replayed every completed call from cache.
+**(a) A lost-update race.** API judges and local judges are deliberately run
+concurrently on different hardware. Both processes loaded a single shared
+`data/agreement/verdicts.json` at start and rewrote it whole at the end, so the
+later writer silently clobbered the earlier one's judges. This destroyed 600
+completed `hermes3-8b` verdicts.
 
-**Fix:** `evaltrust.agreement.store` writes one file per judge, making concurrent
-writes safe by construction rather than by locking, and merges them at read time.
+**(b) Three judges failing completely, under a "done" banner.** The API judge run
+printed `API_JUDGES_DONE` while `claude-opus-4-8`, `claude-sonnet-5` and
+`gemini-2.5-pro` had each returned **600 errors and 600 unparsed verdicts** —
+every single call. Causes: Anthropic now rejects `temperature` for the newer
+models (`"temperature is deprecated for this model"`), and `gemini-2.5-pro`
+refuses `thinkingBudget: 0` (`"This model only works in thinking mode"`).
+A fourth, `gpt-4.1`, lost 29 calls to a 30k-TPM rate limit that exhausted the
+retry budget.
 
-**Effect on results: none.** The verdicts are identical — they were re-loaded from
-the same cached model responses. Recorded because "we lost data and recovered it"
-belongs in the audit trail whether or not it changed a number.
+### Why this is coverage illusion, not just a bug
+
+In both cases the pipeline **looked complete**. Every process exited 0. The
+generation logs scrolled to `600/600`. A banner said `DONE`. Nothing anywhere
+reported a problem, because *no check asked the question*: the run was verified
+against "did anything raise an error I chose to surface", not against "is every
+judge I intend to analyse actually present with usable verdicts".
+
+Absence of errors was standing in for presence of data. Those are different
+propositions, and only one of them was being tested.
+
+The three dead judges are the sharper instance. There *was* a signal — the
+per-judge health table printed `<-- CHECK` next to each — but a printed warning
+in a log is a monitor, not a control. Nothing was in series with the analysis;
+nothing made the warning blocking. It would have scrolled past.
+
+### What would have happened without the gate
+
+The completeness gate was added for an unrelated reason (to stop partial pair
+statistics being computed while judges were still running). It found both defects
+incidentally, on its first run.
+
+Had it not existed, the study would have proceeded to analysis on a judge set
+silently missing **four of nineteen judges** — `hermes3-8b` erased by the race,
+and `claude-opus-4-8`, `claude-sonnet-5`, `gemini-2.5-pro` never collected. The
+consequences would have been systematic rather than random:
+
+- **Every pair statistic affected.** 19 judges give 171 pairs; 15 give 105. Some
+  66 pairs — 39% of the intended design — would simply have been absent, and
+  nothing in the output would have indicated it.
+- **The loss is not a random subset.** The three dead API judges are the
+  *frontier* tier. Their absence would have truncated the roster's accuracy range
+  from the top, which is precisely the range that determines how hard the
+  algebraic floor binds (§1). The measured `corr(kappa, accuracy)` would have
+  been computed over a narrower band without that being visible.
+- **E1-P2b would have lost contrast.** Two of the three missing API judges are
+  Anthropic, which would have gutted the within-vendor cell of the lineage
+  comparison that was already pre-registered as underpowered.
+- **E2's roster would have been quietly wrong.** `hermes3-8b` is a *focal judge*
+  in Experiment 2. Its absence would have removed one of only six focal judges,
+  and one of only three with verifiable open-weight lineage.
+- **Nothing would have flagged any of it.** The report would have rendered
+  cleanly, with confident numbers and correct-looking intervals, over a design
+  that had lost 39% of its pairs.
+
+That is the failure mode this study measures, occurring inside the instrument
+that measures it. The numbers would not have looked wrong. They would have looked
+fine.
+
+### What actually detects it
+
+Not "no errors were raised". Two things, and both are structural:
+
+1. **Per-judge files** (`evaltrust.agreement.store`) — concurrent writes become
+   safe by construction rather than by locking or by luck.
+2. **An explicit completeness assertion** that is *blocking*, not advisory:
+   `build_report.py` now refuses to compute any pair statistic until every
+   expected judge is present with ≥500 parsed verdicts, and prints the per-judge
+   counts with the shortfall marked. A judge cannot be silently absent, because
+   the analysis will not run without it.
+
+The general lesson, in the terms this repository already uses: a monitor that
+prints a warning is not a control. To bind, the check has to sit **in series**
+with the thing it protects.
+
+### Was any earlier result computed on affected data?
+
+**Answer: yes, results were computed on an incomplete judge set — but no reported
+number was computed on data corrupted by the race, and none survives.**
+
+Precisely:
+
+- **Data integrity, verified rather than assumed.** The legacy pre-fix file and
+  the recovered per-judge files were compared key by key: **7,400 keys present in
+  both, 0 disagreements** on either verdict or parse status. The per-call cache
+  is content-hash keyed and was never touched, so every recovered verdict is the
+  same stored model response. The race caused **omission, not corruption**.
+- **What was computed early.** Three partial report builds ran before the gate
+  existed, over 3 of 19 judges (`exec-oracle`, `claude-sonnet-4-6`, `substring`).
+  They produced: a per-judge table, `phi = 0.380` from a **single** pair,
+  `corr(kappa, mean accuracy) = 0.841` over 3 pairs, and an E1-P1 verdict of NOT
+  CONFIRMED over 3 pairs. The `phi = 0.380` figure was reported in conversation
+  and characterised too favourably as the consistency check "behaving"; that
+  characterisation was wrong and has been retracted, and the report now
+  mechanically labels any such comparison `NOT YET INFORMATIVE` below 50 pairs.
+- **Were those three judges affected?** No. `hermes3-8b` — the judge the race
+  erased — was not among them, so it entered none of those computations.
+  `claude-sonnet-4-6` returned 0 errors and 0 unparsed. `substring` and
+  `exec-oracle` are deterministic functions over committed data. So the early
+  numbers were **premature, not corrupted**.
+- **Recompute status.** Nothing needs recomputing, because nothing computed
+  before the fix survives into the analysis: every one of those figures is
+  superseded, the gate now makes recomputing them impossible until the roster is
+  complete, and the final report is built from scratch from the merged per-judge
+  files. No number in the published report will have been computed before the
+  fix.

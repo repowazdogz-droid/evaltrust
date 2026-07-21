@@ -87,13 +87,27 @@ def _post(url: str, payload: dict[str, Any], headers: dict[str, str], timeout: f
 # Per-provider adapters. Each returns (text, params_actually_sent).
 # --------------------------------------------------------------------------- #
 def _anthropic(model: str, prompt: str, max_tokens: int, timeout: float) -> tuple[str, dict[str, Any]]:
+    # Newer Anthropic models reject `temperature` outright ("`temperature` is
+    # deprecated for this model"). We try temperature=0 first for comparability
+    # with the rest of the roster, and fall back to omitting it. The params
+    # ACTUALLY sent are returned either way, so the report states the deviation
+    # rather than the intent.
     params: dict[str, Any] = {"model": model, "max_tokens": max_tokens, "temperature": 0}
-    body = _post(
-        "https://api.anthropic.com/v1/messages",
-        {**params, "messages": [{"role": "user", "content": prompt}]},
-        {"x-api-key": secret("ANTHROPIC_API_KEY"), "anthropic-version": "2023-06-01"},
-        timeout,
-    )
+    hdrs = {"x-api-key": secret("ANTHROPIC_API_KEY"), "anthropic-version": "2023-06-01"}
+    url = "https://api.anthropic.com/v1/messages"
+    msg = [{"role": "user", "content": prompt}]
+    try:
+        body = _post(url, {**params, "messages": msg}, hdrs, timeout)
+    except urllib.error.HTTPError as exc:
+        if exc.code != 400:
+            raise
+        detail = exc.read().decode("utf-8", "replace")
+        if "temperature" not in detail:
+            raise
+        params = {"model": model, "max_tokens": max_tokens,
+                  "temperature": "OMITTED (provider: deprecated for this model)"}
+        body = _post(url, {"model": model, "max_tokens": max_tokens, "messages": msg},
+                     hdrs, timeout)
     parts = [b.get("text", "") for b in body.get("content", []) if b.get("type") == "text"]
     return "".join(parts), params
 
@@ -128,7 +142,20 @@ def _google(model: str, prompt: str, max_tokens: int, timeout: float) -> tuple[s
         gen["thinkingConfig"] = {"thinkingBudget": 0}
     url = (f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
            f"?key={secret('GEMINI_API_KEY')}")
-    body = _post(url, {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": gen}, {}, timeout)
+    payload = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": gen}
+    try:
+        body = _post(url, payload, {}, timeout)
+    except urllib.error.HTTPError as exc:
+        # gemini-2.5-pro cannot disable thinking ("This model only works in
+        # thinking mode"). Retry with thinking left on and record that it was on,
+        # so the roster's parameter table shows the real difference.
+        if exc.code != 400 or "thinking" not in exc.read().decode("utf-8", "replace").lower():
+            raise
+        gen.pop("thinkingConfig", None)
+        gen["thinking"] = "ON (provider: model only works in thinking mode)"
+        body = _post(url, {"contents": [{"parts": [{"text": prompt}]}],
+                           "generationConfig": {k: v for k, v in gen.items()
+                                                if k != "thinking"}}, {}, timeout)
     cands = body.get("candidates", [])
     if not cands:
         raise RuntimeError(f"no candidates: {json.dumps(body)[:200]}")
@@ -169,12 +196,18 @@ class Client:
         return h[:40]
 
     def call(self, provider: str, model: str, prompt: str, *, tag: str = "",
-             max_tokens: int = 300, timeout: float = 180.0, retries: int = 4) -> Call:
+             max_tokens: int = 300, timeout: float = 180.0, retries: int = 8) -> Call:
         key = self._key(provider, model, prompt, tag)
         path = self.cache_dir / f"{key}.json"
         if path.exists():
             try:
-                return Call(**json.loads(path.read_text()))
+                cached = Call(**json.loads(path.read_text()))
+                # Only successes are reusable. A cached FAILURE must be retried:
+                # otherwise a transient 429 or a since-fixed parameter bug is
+                # frozen into the dataset permanently, and the judge silently
+                # stays broken across every later run.
+                if cached.ok:
+                    return cached
             except (json.JSONDecodeError, TypeError):
                 pass  # corrupt cache entry: re-fetch
 
@@ -196,7 +229,9 @@ class Client:
                     except Exception:  # noqa: BLE001
                         pass
                 if attempt < retries and any(s in last.lower() for s in _RETRYABLE):
-                    time.sleep(min(2 ** attempt, 30))
+                    # 429s here are token-per-minute limits, so back off in
+                    # minutes not seconds; 4 retries was not enough for gpt-4.1.
+                    time.sleep(min(2 ** attempt, 90))
                     continue
                 call = Call(model=model, provider=provider, prompt=prompt, ok=False,
                             error=last[:500], latency_s=round(time.time() - started, 3),
