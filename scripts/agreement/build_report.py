@@ -78,14 +78,65 @@ def main() -> None:
         rep["e1"].setdefault("per_judge", {})[label] = {k: v.to_json() for k, v in js.items()}
         if dom is not None:
             continue
+        # Missingness first: a judge whose drops are selective needs its accuracy
+        # flagged where the accuracy is printed, not only in a separate table.
+        miss = A.missingness(judged, verdicts, list(js))
+        selective = {k for k, m in miss.items()
+                     if str(m.get("assessment", "")).startswith("MATERIAL AND SELECTIVE")}
+
         w("\n## Per-judge profile (pooled)\n")
         w("| judge | n | accuracy | FP rate | FN rate | bias | unparsed | errors |")
         w("|---|---|---|---|---|---|---|---|")
         for name, s in sorted(js.items(), key=lambda kv: -kv[1].accuracy):
             direction = "lenient" if s.bias > 0.15 else ("strict" if s.bias < -0.15 else "balanced")
-            w(f"| `{name}` | {s.n} | {f(s.accuracy)} | {f(s.fp_rate)} | {f(s.fn_rate)} "
+            dag = " †" if name in selective else ""
+            w(f"| `{name}` | {s.n} | {f(s.accuracy)}{dag} | {f(s.fp_rate)} | {f(s.fn_rate)} "
               f"| {f(s.bias,2)} ({direction}) | {s.n_unparsed} | {s.n_error} |")
         w("\nBias index = (FP−FN)/(FP+FN): +1 always lenient, −1 always strict.\n")
+        if selective:
+            w(f"\n**† Accuracy is biased upward for `{'`, `'.join(sorted(selective))}`.** "
+              "Its dropped non-commits are *significantly harder* than the items it "
+              "answered (see the next table), so its accuracy is conditional on the "
+              "judge having been willing to answer, and the true figure over the full "
+              "item set is lower. Every downstream statistic involving this judge — its "
+              "pair accuracies, its error correlations, and its role in E2 — inherits "
+              "that conditioning. The size of the correction is not estimated here, "
+              "because doing so would require assuming how it would have ruled on items "
+              "it declined.\n")
+
+        # --- drop rate + non-random-missingness + inference configuration ---
+        from evaltrust.agreement.roster import Model as _M
+        _adv = [_M("adv-ctrl-openai", "openai", "gpt-4.1-mini", "openai", None, "small_api"),
+                _M("adv-ctrl-google", "google", "gemini-2.5-flash", "google", None, "small_api")]
+        cfg = A.judge_configs(DATA / "cache" / "judge", list(JUDGES) + _adv)
+        rep["e1"]["missingness"] = miss
+        rep["e1"]["judge_configs"] = cfg
+        w("\n### Dropped non-commits, and the inference configuration actually used\n")
+        w("Unparseable and errored responses are dropped, never defaulted to a verdict. "
+          "That is correct but **not neutral**: a judge is likelier to decline on a hard "
+          "item, so dropping its non-commits inflates its measured accuracy relative to "
+          "the full item set. Item difficulty below is computed *excluding the judge in "
+          "question* — the fraction of the other judges that got the item wrong.\n")
+        w("| judge | drop rate | dropped | difficulty dropped | difficulty retained | p | assessment | inference config |")
+        w("|---|---|---|---|---|---|---|---|")
+        for name in sorted(js, key=lambda k: -miss.get(k, {}).get("drop_rate", 0)):
+            m = miss.get(name, {})
+            cf = cfg.get(name, {})
+            w(f"| `{name}` | {f(m.get('drop_rate'),4)} | {m.get('n_dropped','?')}/{m.get('n_rows','?')} "
+              f"| {f(m.get('mean_difficulty_dropped'))} | {f(m.get('mean_difficulty_retained'))} "
+              f"| {f(m.get('p_permutation'),3)} | {m.get('assessment','?')} | {cf.get('summary','?')} |")
+
+        cfgs = {c["summary"] for k, c in cfg.items() if k in js and c.get("params")}
+        if len(cfgs) > 1:
+            w("\n> **Named confound — inference configuration is not held constant.** "
+              "The judges above do not all run under the same sampling settings, because "
+              "several providers overrode what was requested: newer Anthropic models "
+              "reject `temperature` outright, and `gemini-2.5-pro` cannot disable "
+              "thinking. Any cross-judge comparison of accuracy or agreement therefore "
+              "varies model **and** inference configuration together, and the two cannot "
+              "be separated in this design. Comparisons within a single configuration are "
+              "like-for-like; comparisons across configurations are not. This is a "
+              "limitation of the study, not a nuisance detail.\n")
         w(f"\n> `exec-oracle` is excluded from every pair analysis below. It applies the "
           f"same function that produced the ground-truth labels, so its accuracy of 1.000 "
           f"is an identity rather than a measurement, and including it would put a "

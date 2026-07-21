@@ -26,7 +26,6 @@
   "missing_or_partial": [
    "deepseek-r1-32b",
    "gemini-2.5-pro",
-   "qwen2.5-coder-14b",
    "qwen3-32b"
   ],
   "per_judge": {
@@ -122,9 +121,9 @@
    },
    "qwen2.5-coder-14b": {
     "errors": 0,
-    "rows": 400,
+    "rows": 600,
     "unparsed": 0,
-    "usable": 400
+    "usable": 600
    },
    "qwen3-14b": {
     "errors": 0,
@@ -172,6 +171,446 @@
   }
  },
  "e1": {
+  "judge_configs": {
+   "adv-ctrl-google": {
+    "n_variants": 1,
+    "params": {
+     "maxOutputTokens": 2000,
+     "model": "gemini-2.5-flash",
+     "temperature": 0,
+     "thinkingConfig": {
+      "thinkingBudget": 0
+     }
+    },
+    "provider": "google",
+    "summary": "temp=0, thinking=OFF"
+   },
+   "adv-ctrl-openai": {
+    "n_variants": 1,
+    "params": {
+     "max_tokens": 900,
+     "model": "gpt-4.1-mini",
+     "temperature": 0
+    },
+    "provider": "openai",
+    "summary": "temp=0"
+   },
+   "claude-opus-4-5": {
+    "n_variants": 1,
+    "params": {
+     "max_tokens": 900,
+     "model": "claude-opus-4-5-20251101",
+     "temperature": 0
+    },
+    "provider": "anthropic",
+    "summary": "temp=0"
+   },
+   "claude-opus-4-8": {
+    "n_variants": 1,
+    "params": {
+     "max_tokens": 900,
+     "model": "claude-opus-4-8",
+     "temperature": "OMITTED (provider: deprecated for this model)"
+    },
+    "provider": "anthropic",
+    "summary": "temp=OMITTED (provider: deprecated for this model)"
+   },
+   "claude-sonnet-4-6": {
+    "n_variants": 1,
+    "params": {
+     "max_tokens": 900,
+     "model": "claude-sonnet-4-6",
+     "temperature": 0
+    },
+    "provider": "anthropic",
+    "summary": "temp=0"
+   },
+   "claude-sonnet-5": {
+    "n_variants": 1,
+    "params": {
+     "max_tokens": 900,
+     "model": "claude-sonnet-5",
+     "temperature": "OMITTED (provider: deprecated for this model)"
+    },
+    "provider": "anthropic",
+    "summary": "temp=OMITTED (provider: deprecated for this model)"
+   },
+   "deepseek-r1-32b": {
+    "params": null,
+    "provider": "ollama",
+    "summary": "n/a (deterministic or not yet run)"
+   },
+   "exec-oracle": {
+    "params": null,
+    "provider": "deterministic",
+    "summary": "n/a (deterministic or not yet run)"
+   },
+   "gemini-2.5-flash": {
+    "n_variants": 1,
+    "params": {
+     "maxOutputTokens": 2000,
+     "model": "gemini-2.5-flash",
+     "temperature": 0,
+     "thinkingConfig": {
+      "thinkingBudget": 0
+     }
+    },
+    "provider": "google",
+    "summary": "temp=0, thinking=OFF"
+   },
+   "gemini-2.5-pro": {
+    "n_variants": 1,
+    "params": {
+     "maxOutputTokens": 2000,
+     "model": "gemini-2.5-pro",
+     "temperature": 0,
+     "thinking": "ON (provider: model only works in thinking mode)"
+    },
+    "provider": "google",
+    "summary": "temp=0, thinking=ON (provider: model only works in thinking mode)"
+   },
+   "gemini-3-flash": {
+    "n_variants": 1,
+    "params": {
+     "maxOutputTokens": 2000,
+     "model": "gemini-3-flash-preview",
+     "temperature": 0,
+     "thinkingConfig": {
+      "thinkingBudget": 0
+     }
+    },
+    "provider": "google",
+    "summary": "temp=0, thinking=OFF"
+   },
+   "gemma3-12b": {
+    "n_variants": 1,
+    "params": {
+     "model": "gemma3:12b",
+     "num_predict": 900,
+     "seed": 0,
+     "temperature": 0,
+     "think": "n/a (not a reasoning model)"
+    },
+    "provider": "ollama",
+    "summary": "temp=0, no thinking mode"
+   },
+   "gpt-4.1": {
+    "n_variants": 1,
+    "params": {
+     "max_tokens": 900,
+     "model": "gpt-4.1",
+     "temperature": 0
+    },
+    "provider": "openai",
+    "summary": "temp=0"
+   },
+   "gpt-4.1-mini": {
+    "n_variants": 1,
+    "params": {
+     "max_tokens": 900,
+     "model": "gpt-4.1-mini",
+     "temperature": 0
+    },
+    "provider": "openai",
+    "summary": "temp=0"
+   },
+   "gpt-4.1-nano": {
+    "n_variants": 1,
+    "params": {
+     "max_tokens": 900,
+     "model": "gpt-4.1-nano",
+     "temperature": 0
+    },
+    "provider": "openai",
+    "summary": "temp=0"
+   },
+   "gpt-5": {
+    "n_variants": 1,
+    "params": {
+     "max_completion_tokens": 2000,
+     "model": "gpt-5",
+     "reasoning_effort": "low",
+     "temperature": 1
+    },
+    "provider": "openai",
+    "summary": "temp=1, reasoning=low"
+   },
+   "gpt-5-mini": {
+    "n_variants": 1,
+    "params": {
+     "max_completion_tokens": 2000,
+     "model": "gpt-5-mini",
+     "reasoning_effort": "low",
+     "temperature": 1
+    },
+    "provider": "openai",
+    "summary": "temp=1, reasoning=low"
+   },
+   "hermes3-8b": {
+    "n_variants": 1,
+    "params": {
+     "model": "hermes3:8b",
+     "num_predict": 900,
+     "seed": 0,
+     "temperature": 0,
+     "think": "n/a (not a reasoning model)"
+    },
+    "provider": "ollama",
+    "summary": "temp=0, no thinking mode"
+   },
+   "qwen2.5-coder-14b": {
+    "n_variants": 1,
+    "params": {
+     "model": "qwen2.5-coder:14b",
+     "num_predict": 900,
+     "seed": 0,
+     "temperature": 0,
+     "think": "n/a (not a reasoning model)"
+    },
+    "provider": "ollama",
+    "summary": "temp=0, no thinking mode"
+   },
+   "qwen3-14b": {
+    "n_variants": 1,
+    "params": {
+     "model": "qwen3:14b",
+     "num_predict": 900,
+     "seed": 0,
+     "temperature": 0,
+     "think": false
+    },
+    "provider": "ollama",
+    "summary": "temp=0, thinking=OFF"
+   },
+   "qwen3-32b": {
+    "n_variants": 1,
+    "params": {
+     "model": "qwen3:32b",
+     "num_predict": 900,
+     "seed": 0,
+     "temperature": 0,
+     "think": false
+    },
+    "provider": "ollama",
+    "summary": "temp=0, thinking=OFF"
+   },
+   "substring": {
+    "params": null,
+    "provider": "deterministic",
+    "summary": "n/a (deterministic or not yet run)"
+   }
+  },
+  "missingness": {
+   "adv-ctrl-google": {
+    "assessment": "no drops",
+    "difficulty_gap": NaN,
+    "drop_rate": 0.0,
+    "mean_difficulty_dropped": NaN,
+    "mean_difficulty_retained": 0.11950980392156862,
+    "n_dropped": 0,
+    "n_dropped_scored": 0,
+    "n_rows": 400,
+    "p_permutation": NaN
+   },
+   "adv-ctrl-openai": {
+    "assessment": "no drops",
+    "difficulty_gap": NaN,
+    "drop_rate": 0.0,
+    "mean_difficulty_dropped": NaN,
+    "mean_difficulty_retained": 0.12062091503267976,
+    "n_dropped": 0,
+    "n_dropped_scored": 0,
+    "n_rows": 400,
+    "p_permutation": NaN
+   },
+   "claude-opus-4-5": {
+    "assessment": "no drops",
+    "difficulty_gap": NaN,
+    "drop_rate": 0.0,
+    "mean_difficulty_dropped": NaN,
+    "mean_difficulty_retained": 0.18481747976968568,
+    "n_dropped": 0,
+    "n_dropped_scored": 0,
+    "n_rows": 600,
+    "p_permutation": NaN
+   },
+   "claude-opus-4-8": {
+    "assessment": "NEGLIGIBLE (1/600 = 0.2%); too few drops to shift accuracy materially",
+    "difficulty_gap": 0.2827756812240756,
+    "drop_rate": 0.0016666666666666668,
+    "mean_difficulty_dropped": 0.4666666666666667,
+    "mean_difficulty_retained": 0.18389098544259105,
+    "n_dropped": 1,
+    "n_dropped_scored": 1,
+    "n_rows": 600,
+    "p_permutation": 0.13817236552689463
+   },
+   "claude-sonnet-4-6": {
+    "assessment": "no drops",
+    "difficulty_gap": NaN,
+    "drop_rate": 0.0,
+    "mean_difficulty_dropped": NaN,
+    "mean_difficulty_retained": 0.18133136865857452,
+    "n_dropped": 0,
+    "n_dropped_scored": 0,
+    "n_rows": 600,
+    "p_permutation": NaN
+   },
+   "claude-sonnet-5": {
+    "assessment": "MATERIAL AND SELECTIVE: 2.7% dropped and the dropped items are significantly harder than retained ones -> accuracy is conditional on willingness to answer and is biased UPWARD",
+    "difficulty_gap": 0.20233570597188644,
+    "drop_rate": 0.02666666666666667,
+    "mean_difficulty_dropped": 0.38090277777777776,
+    "mean_difficulty_retained": 0.17856707180589132,
+    "n_dropped": 16,
+    "n_dropped_scored": 16,
+    "n_rows": 600,
+    "p_permutation": 0.002999400119976005
+   },
+   "exec-oracle": {
+    "assessment": "no drops",
+    "difficulty_gap": NaN,
+    "drop_rate": 0.0,
+    "mean_difficulty_dropped": NaN,
+    "mean_difficulty_retained": 0.19099272486772487,
+    "n_dropped": 0,
+    "n_dropped_scored": 0,
+    "n_rows": 600,
+    "p_permutation": NaN
+   },
+   "gemini-2.5-flash": {
+    "assessment": "no drops",
+    "difficulty_gap": NaN,
+    "drop_rate": 0.0,
+    "mean_difficulty_dropped": NaN,
+    "mean_difficulty_retained": 0.18091339869281045,
+    "n_dropped": 0,
+    "n_dropped_scored": 0,
+    "n_rows": 600,
+    "p_permutation": NaN
+   },
+   "gemini-3-flash": {
+    "assessment": "no drops",
+    "difficulty_gap": NaN,
+    "drop_rate": 0.0,
+    "mean_difficulty_dropped": NaN,
+    "mean_difficulty_retained": 0.18328956582633055,
+    "n_dropped": 0,
+    "n_dropped_scored": 0,
+    "n_rows": 600,
+    "p_permutation": NaN
+   },
+   "gemma3-12b": {
+    "assessment": "no drops",
+    "difficulty_gap": NaN,
+    "drop_rate": 0.0,
+    "mean_difficulty_dropped": NaN,
+    "mean_difficulty_retained": 0.1782406045751634,
+    "n_dropped": 0,
+    "n_dropped_scored": 0,
+    "n_rows": 600,
+    "p_permutation": NaN
+   },
+   "gpt-4.1": {
+    "assessment": "MATERIAL (4.8%) but no detected difficulty skew; accuracy still conditional on the answered subset",
+    "difficulty_gap": -0.0157490314603205,
+    "drop_rate": 0.04833333333333333,
+    "mean_difficulty_dropped": 0.16508620689655173,
+    "mean_difficulty_retained": 0.18083523835687224,
+    "n_dropped": 29,
+    "n_dropped_scored": 29,
+    "n_rows": 600,
+    "p_permutation": 0.7430513897220556
+   },
+   "gpt-4.1-mini": {
+    "assessment": "no drops",
+    "difficulty_gap": NaN,
+    "drop_rate": 0.0,
+    "mean_difficulty_dropped": NaN,
+    "mean_difficulty_retained": 0.18001988017429194,
+    "n_dropped": 0,
+    "n_dropped_scored": 0,
+    "n_rows": 600,
+    "p_permutation": NaN
+   },
+   "gpt-4.1-nano": {
+    "assessment": "no drops",
+    "difficulty_gap": NaN,
+    "drop_rate": 0.0,
+    "mean_difficulty_dropped": NaN,
+    "mean_difficulty_retained": 0.17477686352318705,
+    "n_dropped": 0,
+    "n_dropped_scored": 0,
+    "n_rows": 600,
+    "p_permutation": NaN
+   },
+   "gpt-5": {
+    "assessment": "no drops",
+    "difficulty_gap": NaN,
+    "drop_rate": 0.0,
+    "mean_difficulty_dropped": NaN,
+    "mean_difficulty_retained": 0.18458599828820418,
+    "n_dropped": 0,
+    "n_dropped_scored": 0,
+    "n_rows": 600,
+    "p_permutation": NaN
+   },
+   "gpt-5-mini": {
+    "assessment": "no drops",
+    "difficulty_gap": NaN,
+    "drop_rate": 0.0,
+    "mean_difficulty_dropped": NaN,
+    "mean_difficulty_retained": 0.18396099828820417,
+    "n_dropped": 0,
+    "n_dropped_scored": 0,
+    "n_rows": 600,
+    "p_permutation": NaN
+   },
+   "hermes3-8b": {
+    "assessment": "no drops",
+    "difficulty_gap": NaN,
+    "drop_rate": 0.0,
+    "mean_difficulty_dropped": NaN,
+    "mean_difficulty_retained": 0.17443028322440085,
+    "n_dropped": 0,
+    "n_dropped_scored": 0,
+    "n_rows": 600,
+    "p_permutation": NaN
+   },
+   "qwen2.5-coder-14b": {
+    "assessment": "no drops",
+    "difficulty_gap": NaN,
+    "drop_rate": 0.0,
+    "mean_difficulty_dropped": NaN,
+    "mean_difficulty_retained": 0.17863793572984749,
+    "n_dropped": 0,
+    "n_dropped_scored": 0,
+    "n_rows": 600,
+    "p_permutation": NaN
+   },
+   "qwen3-14b": {
+    "assessment": "no drops",
+    "difficulty_gap": NaN,
+    "drop_rate": 0.0,
+    "mean_difficulty_dropped": NaN,
+    "mean_difficulty_retained": 0.18099854108309993,
+    "n_dropped": 0,
+    "n_dropped_scored": 0,
+    "n_rows": 600,
+    "p_permutation": NaN
+   },
+   "substring": {
+    "assessment": "no drops",
+    "difficulty_gap": NaN,
+    "drop_rate": 0.0,
+    "mean_difficulty_dropped": NaN,
+    "mean_difficulty_retained": 0.18009922580143167,
+    "n_dropped": 0,
+    "n_dropped_scored": 0,
+    "n_rows": 600,
+    "p_permutation": NaN
+   }
+  },
   "per_judge": {
    "GSM8K": {
     "adv-ctrl-google": {
@@ -605,6 +1044,19 @@
      "n_fp": 70,
      "n_unparsed": 0
     },
+    "qwen2.5-coder-14b": {
+     "accuracy": 0.7,
+     "bias": 0.6333333333333333,
+     "bias_defined": true,
+     "fn_rate": 0.09565217391304348,
+     "fp_rate": 0.5764705882352941,
+     "judge": "qwen2.5-coder-14b",
+     "n": 200,
+     "n_error": 0,
+     "n_fn": 11,
+     "n_fp": 49,
+     "n_unparsed": 0
+    },
     "qwen3-14b": {
      "accuracy": 0.72,
      "bias": 0.6785714285714286,
@@ -842,16 +1294,16 @@
      "n_unparsed": 0
     },
     "qwen2.5-coder-14b": {
-     "accuracy": 0.8375,
-     "bias": 0.7230769230769231,
+     "accuracy": 0.7916666666666666,
+     "bias": 0.68,
      "bias_defined": true,
-     "fn_rate": 0.029411764705882353,
-     "fp_rate": 0.5957446808510638,
+     "fn_rate": 0.047505938242280284,
+     "fp_rate": 0.5865921787709497,
      "judge": "qwen2.5-coder-14b",
-     "n": 400,
+     "n": 600,
      "n_error": 0,
-     "n_fn": 9,
-     "n_fp": 56,
+     "n_fn": 20,
+     "n_fp": 105,
      "n_unparsed": 0
     },
     "qwen3-14b": {

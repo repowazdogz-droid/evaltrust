@@ -172,8 +172,15 @@ def _ollama(model: str, prompt: str, max_tokens: int, timeout: float) -> tuple[s
         payload["think"] = False
     body = _post(os.environ.get("OLLAMA_URL", "http://localhost:11434/api/generate"),
                  payload, {}, timeout)
-    return str(body.get("response", "")), {"model": model, **opts,
-                                           "think": payload.get("think", True)}
+    params: dict[str, Any] = {"model": model, **opts}
+    # Only report a thinking setting for models that actually have one. Saying
+    # "thinking=ON(default)" for gemma3 or hermes3 would invent a configuration
+    # difference that does not exist and make the confound look worse than it is.
+    if "think" in payload:
+        params["think"] = payload["think"]
+    else:
+        params["think"] = "n/a (not a reasoning model)"
+    return str(body.get("response", "")), params
 
 
 _ADAPTERS = {"anthropic": _anthropic, "openai": _openai,

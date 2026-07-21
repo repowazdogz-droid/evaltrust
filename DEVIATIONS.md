@@ -305,7 +305,20 @@ Not "no errors were raised". Two things, and both are structural:
    ```
 
    So two of the three dead judges were invisible to a row-count check and are
-   caught only because usability is what is counted. Three regression tests lock
+   caught only because usability is what is counted.
+
+   **This is why "we added a completeness gate" is not, by itself, an adequate
+   remedy — and it is the transferable part of this entry.** The obvious gate to
+   write is a count: *did every judge produce the expected number of rows?* That
+   gate would have reported a complete, healthy run for `claude-opus-4-8` and
+   `claude-sonnet-5`, both of which produced exactly the expected 600 rows and
+   zero usable verdicts. A completeness check inherits the same blindness as the
+   completion banner it replaces unless it asserts on the **content** of what was
+   produced rather than the **fact** that something was produced. Anyone adopting
+   this pattern should assume their first version of the check is count-based and
+   therefore blind to precisely the failure that motivated writing it.
+
+   Three regression tests lock
    this in (`tests/test_agreement.py`): a synthetic all-errors judge, a synthetic
    all-unparsed judge, and the real historical snapshot.
 

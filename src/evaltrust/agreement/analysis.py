@@ -122,6 +122,139 @@ def completeness_check(verdicts: dict, expected: Iterable[str],
             "complete": not missing}
 
 
+def missingness(judged: dict, verdicts: dict, judges: Iterable[str]) -> dict[str, Any]:
+    """Is a judge's dropped set NON-RANDOM — i.e. disproportionately hard items?
+
+    Dropping unparseable / errored responses is correct (never default them to a
+    verdict), but it is not neutral. A judge is more likely to decline on a hard
+    item, so dropping its non-commits inflates its measured accuracy relative to
+    the full item set. Accuracy is then conditional on the judge having been
+    willing to answer.
+
+    Item difficulty is defined WITHOUT the judge in question: the fraction of the
+    OTHER judges (that produced a usable verdict on that item) who got it wrong.
+    Comparing the mean difficulty of a judge's dropped items against its retained
+    items says whether the drops are benign or selective.
+    """
+    truth = {i: r["truth"] for i, r in judged.items()}
+    usable: dict[str, dict[str, bool]] = defaultdict(dict)
+    rows: dict[str, set[str]] = defaultdict(set)
+    for v in verdicts.values():
+        j, it = v.get("judge"), v.get("item")
+        if it not in truth:
+            continue
+        rows[j].add(it)
+        if v.get("ok", True) and v.get("parsed"):
+            usable[j][it] = bool(v["verdict"])
+
+    out: dict[str, Any] = {}
+    for j in sorted(set(judges) & set(rows)):
+        dropped = sorted(rows[j] - set(usable.get(j, {})))
+        retained = sorted(usable.get(j, {}))
+        n_rows = len(rows[j])
+
+        def difficulty(item: str) -> float | None:
+            others = [(k, m[item]) for k, m in usable.items() if k != j and item in m]
+            if not others:
+                return None
+            return sum(1 for _k, verdict in others if verdict != truth[item]) / len(others)
+
+        d_drop = [x for x in (difficulty(i) for i in dropped) if x is not None]
+        d_keep = [x for x in (difficulty(i) for i in retained) if x is not None]
+        entry: dict[str, Any] = {
+            "n_rows": n_rows, "n_dropped": len(dropped),
+            "drop_rate": len(dropped) / n_rows if n_rows else float("nan"),
+            "mean_difficulty_dropped": float(np.mean(d_drop)) if d_drop else float("nan"),
+            "mean_difficulty_retained": float(np.mean(d_keep)) if d_keep else float("nan"),
+            "n_dropped_scored": len(d_drop),
+        }
+        if d_drop and d_keep:
+            entry["difficulty_gap"] = entry["mean_difficulty_dropped"] - entry["mean_difficulty_retained"]
+            # Permutation test: is the dropped set harder than chance would give?
+            obs, p = permutation_test_groups(
+                d_drop + d_keep, [True] * len(d_drop) + [False] * len(d_keep), reps=5000)
+            entry["p_permutation"] = p
+        else:
+            entry["difficulty_gap"] = float("nan")
+            entry["p_permutation"] = float("nan")
+
+        # Verdict on materiality, stated with the number rather than assumed.
+        if entry["n_dropped"] == 0:
+            entry["assessment"] = "no drops"
+        elif entry["drop_rate"] < 0.02:
+            entry["assessment"] = (
+                f"NEGLIGIBLE ({entry['n_dropped']}/{n_rows} = {entry['drop_rate']:.1%}); "
+                "too few drops to shift accuracy materially")
+        elif entry.get("difficulty_gap", 0) > 0.05 and entry.get("p_permutation", 1) < 0.05:
+            entry["assessment"] = (
+                f"MATERIAL AND SELECTIVE: {entry['drop_rate']:.1%} dropped and the dropped "
+                "items are significantly harder than retained ones -> accuracy is "
+                "conditional on willingness to answer and is biased UPWARD")
+        else:
+            entry["assessment"] = (
+                f"MATERIAL ({entry['drop_rate']:.1%}) but no detected difficulty skew; "
+                "accuracy still conditional on the answered subset")
+        out[j] = entry
+    return out
+
+
+def judge_configs(cache_dir, judges: Iterable[Any]) -> dict[str, Any]:
+    """Recover the inference configuration ACTUALLY used, per judge.
+
+    Read back from the call cache rather than restated from intent, because
+    several providers overrode what we asked for: `temperature` is rejected
+    outright by newer Anthropic models, and gemini-2.5-pro refuses to disable
+    thinking. Those are uncontrolled variables in any cross-judge comparison and
+    have to be visible in the results table, not buried in a client module.
+    """
+    from pathlib import Path
+    import json as _json
+
+    by_model: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
+    for path in Path(cache_dir).glob("*.json"):
+        try:
+            rec = _json.loads(path.read_text())
+        except (OSError, _json.JSONDecodeError):
+            continue
+        if not rec.get("ok"):
+            continue
+        model = rec.get("model", "")
+        by_model[model][_json.dumps(rec.get("params_sent", {}), sort_keys=True)] += 1
+
+    out: dict[str, Any] = {}
+    for m in judges:
+        name = getattr(m, "name", str(m))
+        api = getattr(m, "api_model", None)
+        variants = by_model.get(api, {})
+        if not variants:
+            out[name] = {"provider": getattr(m, "provider", "?"), "params": None,
+                         "summary": "n/a (deterministic or not yet run)"}
+            continue
+        best = max(variants.items(), key=lambda kv: kv[1])[0]
+        params = _json.loads(best)
+        bits = []
+        t = params.get("temperature", params.get("temperature", None))
+        if t is not None:
+            bits.append(f"temp={t}")
+        if "reasoning_effort" in params:
+            bits.append(f"reasoning={params['reasoning_effort']}")
+        if "thinking" in params:
+            bits.append(f"thinking={params['thinking']}")
+        elif "thinkingConfig" in params:
+            tb = params["thinkingConfig"].get("thinkingBudget")
+            bits.append("thinking=OFF" if tb == 0 else f"thinkingBudget={tb}")
+        elif params.get("think") is False:
+            bits.append("thinking=OFF")
+        elif params.get("think") is True:
+            bits.append("thinking=ON")
+        elif isinstance(params.get("think"), str):
+            bits.append("no thinking mode")
+        out[name] = {"provider": getattr(m, "provider", "?"), "params": params,
+                     "summary": ", ".join(bits) or "defaults",
+                     "n_variants": len(variants)}
+    return out
+
+
 def admissible(p: PairStats) -> bool:
     """Pre-registered E1-P1 admissibility: bad-faith control judges excluded."""
     return p.judge_a not in ADVERSARIAL_JUDGES and p.judge_b not in ADVERSARIAL_JUDGES
