@@ -237,3 +237,66 @@ def test_gate_fires_on_the_real_pre_repair_state() -> None:
     for j in ("claude-opus-4-8", "claude-sonnet-5"):
         assert r["per_judge"][j]["rows"] >= 500
         assert r["per_judge"][j]["usable"] == 0
+
+
+# --------------------------------------------------------------------------- #
+# Item-set specification: listwise vs pairwise-complete.
+# --------------------------------------------------------------------------- #
+def _mk(judged_ids, judge, verdicts_map):
+    return {f"{i}__{judge}": {"item": i, "judge": judge, "verdict": v,
+                              "ok": True, "parsed": True}
+            for i, v in verdicts_map.items()}
+
+
+def test_listwise_restricts_all_pairs_to_the_common_item_set() -> None:
+    from evaltrust.agreement.analysis import all_pairs, listwise_item_set
+    items = [f"i{k}" for k in range(120)]
+    judged = {i: {"truth": (k % 2 == 0), "domain": "gsm8k", "stratum": "CORRECT"}
+              for k, i in enumerate(items)}
+    v = {}
+    # a and b score everything; c declines on the last 20 items.
+    for name, drop in (("a", 0), ("b", 0), ("c", 20)):
+        scored = items[:len(items) - drop]
+        v.update(_mk(items, name, {i: judged[i]["truth"] for i in scored}))
+
+    pw = {(p.judge_a, p.judge_b): p.n for p in all_pairs(judged, v, ["a", "b", "c"])}
+    lw = {(p.judge_a, p.judge_b): p.n for p in all_pairs(judged, v, ["a", "b", "c"],
+                                                         listwise=True)}
+    # pairwise-complete: a-b gets all 120, pairs with c get 100 -> pairs differ in n
+    assert pw[("a", "b")] == 120 and pw[("a", "c")] == 100
+    assert len(set(pw.values())) > 1
+    # listwise: every pair on the same 100 items -> commensurable
+    assert set(lw.values()) == {100}
+
+    info = listwise_item_set(judged, v, ["a", "b", "c"])
+    assert info["n_all_items"] == 120
+    assert info["n_common"] == 100
+    assert info["n_excluded"] == 20
+
+
+def test_dropping_hard_items_biases_error_correlation_downward() -> None:
+    """The propagation sign: selective dropping deflates phi, it does not inflate it.
+
+    This is what makes the bias conservative for E1-P2a/P2b — a positive finding
+    survives it, a null one is suspect.
+    """
+    from evaltrust.agreement.pairs import pair_stats
+    rng = np.random.default_rng(7)
+    n = 6000
+    difficulty = rng.beta(2, 5, n)
+    truth = rng.random(n) < 0.5
+
+    def judge(skill):
+        ok = rng.random(n) < np.clip(1 - difficulty * skill, 0.01, 0.99)
+        return np.where(ok, truth, ~truth)
+
+    va, vb = judge(1.2), judge(1.0)
+    full = pair_stats("A", "B", va, vb, truth)
+    hardest = np.argsort(-difficulty)
+    keep = np.ones(n, bool)
+    keep[hardest[: n // 10]] = False          # drop the hardest 10%
+    sub = pair_stats("A", "B", va[keep], vb[keep], truth[keep])
+
+    assert sub.acc_a > full.acc_a             # accuracy inflated
+    assert sub.phi < full.phi                 # error correlation deflated
+    assert sub.excess < full.excess

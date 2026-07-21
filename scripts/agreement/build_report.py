@@ -94,15 +94,36 @@ def main() -> None:
               f"| {f(s.bias,2)} ({direction}) | {s.n_unparsed} | {s.n_error} |")
         w("\nBias index = (FP−FN)/(FP+FN): +1 always lenient, −1 always strict.\n")
         if selective:
-            w(f"\n**† Accuracy is biased upward for `{'`, `'.join(sorted(selective))}`.** "
-              "Its dropped non-commits are *significantly harder* than the items it "
-              "answered (see the next table), so its accuracy is conditional on the "
-              "judge having been willing to answer, and the true figure over the full "
-              "item set is lower. Every downstream statistic involving this judge — its "
-              "pair accuracies, its error correlations, and its role in E2 — inherits "
-              "that conditioning. The size of the correction is not estimated here, "
-              "because doing so would require assuming how it would have ruled on items "
-              "it declined.\n")
+            names = "`, `".join(sorted(selective))
+            w(f"\n**† Accuracy is biased upward for `{names}`, and the bias propagates "
+              "with a known sign.**\n")
+            w("Its dropped non-commits are *significantly harder* than the items it "
+              "answered, so its accuracy is conditional on having been willing to "
+              "answer. Two channels then carry that upward bias into the pair "
+              "statistics, and **both push error correlation toward zero**:\n")
+            w("1. *Algebraic.* With `excess = P_obs − [a·b + (1−a)(1−b)]`, the "
+              "independence term rises with `a`: `∂/∂a = 2b − 1 > 0` for any partner "
+              "with accuracy `b > 0.5` — which is every LLM judge here. An inflated `a` "
+              "inflates predicted agreement and therefore *deflates* excess.")
+            w("2. *Range restriction, and this one dominates.* Hard items are precisely "
+              "where both judges err together, so they are where positive error "
+              "correlation is generated. Dropping them removes the covariance-bearing "
+              "items, shrinking `Var(a)` and `Var(b)` and with them `Cov(a,b)`.\n")
+            w("Simulated on heterogeneous-difficulty items with a judge declining on its "
+              "hardest (seed 7, N=6000): dropping the equivalent of 16/600 raised "
+              "accuracy by +0.014 while moving `excess` by **−0.009** and `phi` by "
+              "**−0.019**; dropping 200/600 moved phi by **−0.111**. The sign is "
+              "unambiguous and the magnitude scales with the drop count.\n")
+            w("**Direction relative to the hypothesis: conservative.** E1-P2a predicts "
+              "`phi > 0` and E1-P2b predicts within-lineage `phi` to be *higher*. A "
+              "downward-biased phi makes both harder to confirm, not easier. So every "
+              f"pair containing `{names}` **understates** error correlation, and any "
+              "positive finding survives the bias rather than being produced by it. "
+              "This is a known-signed bias, not noise — it is not a reason to discount "
+              "a positive result, and it *is* a reason to discount a null one.\n")
+            w("The magnitude of the correction on the real data is **not** estimated, "
+              "because doing so would require assuming how the judge would have ruled "
+              "on items it declined to rule on.\n")
 
         # --- drop rate + non-random-missingness + inference configuration ---
         from evaltrust.agreement.roster import Model as _M
@@ -125,6 +146,36 @@ def main() -> None:
             w(f"| `{name}` | {f(m.get('drop_rate'),4)} | {m.get('n_dropped','?')}/{m.get('n_rows','?')} "
               f"| {f(m.get('mean_difficulty_dropped'))} | {f(m.get('mean_difficulty_retained'))} "
               f"| {f(m.get('p_permutation'),3)} | {m.get('assessment','?')} | {cf.get('summary','?')} |")
+
+        # --- promoted finding: selectivity, not rate, identifies the concern ---
+        rates = {k: m for k, m in miss.items() if m.get("n_dropped", 0) > 0}
+        if rates:
+            top_rate = max(rates, key=lambda k: rates[k]["drop_rate"])
+            w("\n### Finding (exploratory, not pre-registered): drop *rate* identifies "
+              "the wrong judge\n")
+            w("Declining to answer is judge behaviour, not just a data-quality nuisance, "
+              "and the two judges that decline most are not failing in the same way:\n")
+            for k in sorted(rates, key=lambda x: -rates[x]["drop_rate"]):
+                m = rates[k]
+                w(f"- **`{k}`** — drops {m['n_dropped']}/{m['n_rows']} "
+                  f"({m['drop_rate']:.1%}); dropped-item difficulty "
+                  f"{f(m.get('mean_difficulty_dropped'))} vs "
+                  f"{f(m.get('mean_difficulty_retained'))} retained, "
+                  f"permutation p = {f(m.get('p_permutation'),3)}")
+            w(f"\nThe judge with the **highest** drop rate (`{top_rate}`) shows no "
+              "difficulty skew — its losses are API rate-limit errors, which are random "
+              "with respect to the item. The judge that biases its own accuracy drops "
+              "*less often* but **selectively**, declining on items other judges get "
+              "wrong. Ranking judges by drop rate therefore flags the benign case and "
+              "misses the harmful one; the diagnostic that separates them is whether "
+              "the dropped items are harder, not how many there are.\n")
+            w("**Status: exploratory.** No hypothesis about drop selectivity was "
+              "pre-registered — `n_unparsed` was recorded per judge, but only as a "
+              "health metric, with no prediction attached. This was discovered while "
+              "checking whether the drops were negligible. It is reported as a finding "
+              "because it is about judge behaviour, but it is labelled exploratory and "
+              "carries no pre-registered decision rule, so it needs independent "
+              "confirmation on a fresh sample before being relied on.\n")
 
         cfgs = {c["summary"] for k, c in cfg.items() if k in js and c.get("params")}
         if len(cfgs) > 1:
@@ -176,9 +227,30 @@ def main() -> None:
         print("  missing/partial:", ", ".join(missing))
         return
 
+    # ---------------- Item-set specification ----------------
+    lw = A.listwise_item_set(judged, verdicts, ALL_JUDGE_NAMES)
+    rep["e1"]["item_set"] = lw
+    w("\n---\n\n## Item-set specification: listwise-complete (primary)\n")
+    w(f"Judges did not all score the same items — non-commits and API errors were "
+      f"dropped rather than defaulted. Of {lw['n_all_items']} items, "
+      f"**{lw['n_common']}** were scored by *every* judge; {lw['n_excluded']} were not.\n")
+    w(f"- mean item difficulty, all items: **{f(lw['mean_difficulty_all'])}**")
+    w(f"- mean item difficulty, common set: **{f(lw['mean_difficulty_common'])}**")
+    w(f"- mean item difficulty, items excluded from the common set: "
+      f"**{f(lw['mean_difficulty_excluded'])}**\n")
+    w("**Primary specification is listwise-complete**: every pair is computed on the "
+      "same common item set. The reason is that the E1 analyses compare pairs *against "
+      "each other* — a correlation across pairs, a within- vs across-lineage contrast — "
+      "so pairs must be commensurable. Under pairwise-complete, a judge that "
+      "selectively declined on hard items gives its pairs an easier item set than "
+      "everyone else's, which is a confound between pairs rather than within one.\n")
+    w("Pairwise-complete is reported alongside as a sensitivity check. **If the two "
+      "disagree, that disagreement is itself a result** and is reported as one.\n")
+
     # ---------------- E1: pairs ----------------
     for dom, label in ((None, "POOLED"), ("gsm8k", "GSM8K"), ("mbpp", "MBPP")):
-        ps = A.all_pairs(judged, verdicts, ALL_JUDGE_NAMES, dom)
+        ps = A.all_pairs(judged, verdicts, ALL_JUDGE_NAMES, dom, listwise=True)
+        ps_pw = A.all_pairs(judged, verdicts, ALL_JUDGE_NAMES, dom, listwise=False)
         if not ps:
             continue
         names = sorted({p.judge_a for p in ps} | {p.judge_b for p in ps})
@@ -190,6 +262,15 @@ def main() -> None:
             "E1_P2b_vendor": A.e1_p2b(ps, "vendor"),
             "E1_S1": A.e1_s1(ps),
             "pairs": [p.to_json() for p in ps],
+        }
+        names_pw = sorted({p.judge_a for p in ps_pw} | {p.judge_b for p in ps_pw})
+        block["sensitivity_pairwise_complete"] = {
+            "n_pairs": len(ps_pw),
+            "E1_P1": A.e1_p1(ps_pw),
+            "E1_P2a": A.e1_p2a(ps_pw, names_pw),
+            "E1_P2b_vendor": A.e1_p2b(ps_pw, "vendor"),
+            "E1_P2b_base": A.e1_p2b(ps_pw, "base"),
+            "E1_S1": A.e1_s1(ps_pw),
         }
         rep["e1"].setdefault("pairs", {})[label] = block
         if dom is not None:

@@ -69,14 +69,38 @@ def per_judge(judged: dict, verdicts: dict, judges: Sequence[str],
 
 
 def all_pairs(judged: dict, verdicts: dict, judges: Sequence[str],
-              domain: str | None = None, min_items: int = 50) -> list[PairStats]:
+              domain: str | None = None, min_items: int = 50,
+              listwise: bool = False) -> list[PairStats]:
+    """Per-pair statistics.
+
+    ``listwise=False`` (pairwise-complete): each pair uses the items BOTH of its
+    judges scored. Maximises data per pair, but pairs then differ in both n and
+    item difficulty — a judge that selectively declined on hard items makes its
+    pairs easier than everyone else's, which is a confound *between* pairs.
+
+    ``listwise=True``: every pair is restricted to the items EVERY judge scored.
+    Smaller n, but a common item set and therefore a common difficulty, so pairs
+    are comparable to one another. Since the E1 analyses compare pairs *against
+    each other* (a correlation across pairs, a within- vs across-lineage
+    contrast), comparability is the property that matters, and listwise is the
+    primary specification.
+    """
     judges = [j for j in judges if j not in EXCLUDED_FROM_PAIRS]
     items, by_judge, truth = build_matrix(judged, verdicts, judges, domain)
     present = [j for j in judges if len(by_judge.get(j, {})) >= min_items]
+
+    common_all: list[str] | None = None
+    if listwise:
+        sets = [set(by_judge[j]) for j in present]
+        common_all = sorted(set(items).intersection(*sets)) if sets else []
+        if len(common_all) < min_items:
+            return []
+
     out = []
     for i, a in enumerate(present):
         for b in present[i + 1:]:
-            common = [k for k in items if k in by_judge[a] and k in by_judge[b]]
+            common = (common_all if common_all is not None
+                      else [k for k in items if k in by_judge[a] and k in by_judge[b]])
             if len(common) < min_items:
                 continue
             out.append(pair_stats(a, b,
@@ -84,6 +108,32 @@ def all_pairs(judged: dict, verdicts: dict, judges: Sequence[str],
                                   [by_judge[b][k] for k in common],
                                   [truth[k] for k in common]))
     return out
+
+
+def listwise_item_set(judged: dict, verdicts: dict, judges: Sequence[str],
+                      domain: str | None = None) -> dict[str, Any]:
+    """Size and difficulty of the common item set, versus the full set."""
+    judges = [j for j in judges if j not in EXCLUDED_FROM_PAIRS]
+    items, by_judge, truth = build_matrix(judged, verdicts, judges, domain)
+    present = [j for j in judges if len(by_judge.get(j, {})) >= 50]
+    sets = [set(by_judge[j]) for j in present]
+    common = sorted(set(items).intersection(*sets)) if sets else []
+
+    def mean_difficulty(subset: Sequence[str]) -> float:
+        vals = []
+        for it in subset:
+            others = [m[it] for m in by_judge.values() if it in m]
+            if others:
+                vals.append(sum(1 for v in others if v != truth[it]) / len(others))
+        return float(np.mean(vals)) if vals else float("nan")
+
+    return {"n_all_items": len(items), "n_common": len(common),
+            "n_excluded": len(items) - len(common),
+            "mean_difficulty_all": mean_difficulty(items),
+            "mean_difficulty_common": mean_difficulty(common),
+            "mean_difficulty_excluded": mean_difficulty(
+                [i for i in items if i not in set(common)]),
+            "judges": present}
 
 
 # --------------------------------------------------------------------------- #
