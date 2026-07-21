@@ -339,7 +339,7 @@ def test_item_difficulty_excludes_controls() -> None:
     m = missingness(judged, v, ["gpt-4.1", "gpt-4.1-mini", ctrl])
     # Difficulty must be 0.0 (the only other bona fide judge is always right).
     # If the control leaked in it would be 0.5.
-    assert m["gpt-4.1"]["mean_difficulty_dropped"] == pytest.approx(0.0)
+    assert m["gpt-4.1"]["mean_difficulty_noncommit"] == pytest.approx(0.0)
     assert m["gpt-4.1"]["mean_difficulty_retained"] == pytest.approx(0.0)
 
 
@@ -363,3 +363,30 @@ def test_listwise_intersection_excludes_controls() -> None:
     info = listwise_item_set(judged, v, ["gpt-4.1", "gpt-4.1-mini", ctrl])
     assert info["n_common"] == 160, "MBPP domain was deleted by a control judge"
     assert ctrl not in info["judges"]
+
+
+def test_api_errors_and_noncommits_are_not_pooled() -> None:
+    """A quota failure and a judge refusing to answer are different phenomena.
+
+    Pooling them lets an infrastructure outage masquerade as the judge
+    selectively declining on hard items.
+    """
+    from evaltrust.agreement.analysis import missingness
+    items = [f"i{k}" for k in range(100)]
+    judged = {i: {"truth": True, "domain": "gsm8k", "stratum": "CORRECT"} for i in items}
+    v = {f"{i}__other": {"item": i, "judge": "other", "verdict": True,
+                         "ok": True, "parsed": True} for i in items}
+    for k, i in enumerate(items):
+        if k < 30:      # API errors
+            rec = {"ok": False, "parsed": False, "verdict": None}
+        elif k < 35:    # non-commits
+            rec = {"ok": True, "parsed": False, "verdict": None}
+        else:
+            rec = {"ok": True, "parsed": True, "verdict": True}
+        v[f"{i}__gpt-4.1"] = {"item": i, "judge": "gpt-4.1", **rec}
+    m = missingness(judged, v, ["gpt-4.1", "other"])["gpt-4.1"]
+    assert m["n_api_error"] == 30
+    assert m["n_noncommit"] == 5
+    assert m["n_dropped"] == 35
+    # >10% API failure must be called infrastructure loss, never selectivity.
+    assert m["assessment"].startswith("INFRASTRUCTURE LOSS")

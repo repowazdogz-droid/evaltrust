@@ -1134,22 +1134,22 @@
   "verdict": true
  },
  "gsm8k_264__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_264",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "gsm8k_267__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_267",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
  },
  "gsm8k_270__gpt-4.1": {
   "error": "",
@@ -1161,13 +1161,13 @@
   "verdict": true
  },
  "gsm8k_273__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_273",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "gsm8k_276__gpt-4.1": {
   "error": "",
@@ -1350,13 +1350,13 @@
   "verdict": false
  },
  "gsm8k_330__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_330",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "gsm8k_333__gpt-4.1": {
   "error": "",
@@ -1377,13 +1377,13 @@
   "verdict": true
  },
  "gsm8k_339__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_339",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "gsm8k_33__gpt-4.1": {
   "error": "",
@@ -1395,22 +1395,22 @@
   "verdict": true
  },
  "gsm8k_342__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_342",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "gsm8k_345__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_345",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "gsm8k_348__gpt-4.1": {
   "error": "",
@@ -1674,13 +1674,13 @@
   "verdict": false
  },
  "gsm8k_426__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_426",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "gsm8k_429__gpt-4.1": {
   "error": "",
@@ -2016,13 +2016,13 @@
   "verdict": true
  },
  "gsm8k_528__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_528",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "gsm8k_531__gpt-4.1": {
   "error": "",
@@ -2493,13 +2493,13 @@
   "verdict": false
  },
  "gsm8k_672__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_672",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
  },
  "gsm8k_675__gpt-4.1": {
   "error": "",
@@ -2601,13 +2601,13 @@
   "verdict": true
  },
  "gsm8k_702__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_702",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
  },
  "gsm8k_705__gpt-4.1": {
   "error": "",
@@ -2646,22 +2646,22 @@
   "verdict": true
  },
  "gsm8k_717__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_717",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "gsm8k_720__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_720",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "gsm8k_723__gpt-4.1": {
   "error": "",
@@ -2907,13 +2907,13 @@
   "verdict": true
  },
  "gsm8k_795__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_795",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "gsm8k_798__gpt-4.1": {
   "error": "",
@@ -3132,13 +3132,13 @@
   "verdict": true
  },
  "gsm8k_864__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_864",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "gsm8k_867__gpt-4.1": {
   "error": "",
@@ -3168,13 +3168,13 @@
   "verdict": true
  },
  "gsm8k_876__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_876",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "gsm8k_879__gpt-4.1": {
   "error": "",
@@ -3231,22 +3231,22 @@
   "verdict": true
  },
  "gsm8k_894__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_894",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
  },
  "gsm8k_897__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_897",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "gsm8k_900__gpt-4.1": {
   "error": "",
@@ -3465,13 +3465,13 @@
   "verdict": true
  },
  "gsm8k_966__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_966",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "gsm8k_969__gpt-4.1": {
   "error": "",
@@ -3501,22 +3501,22 @@
   "verdict": false
  },
  "gsm8k_975__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_975",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
  },
  "gsm8k_978__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "gsm8k_978",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "gsm8k_981__gpt-4.1": {
   "error": "",
@@ -3699,13 +3699,13 @@
   "verdict": true
  },
  "mbpp_121__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "mbpp_121",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "mbpp_123__gpt-4.1": {
   "error": "",
@@ -3834,13 +3834,13 @@
   "verdict": true
  },
  "mbpp_149__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "mbpp_149",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
  },
  "mbpp_151__gpt-4.1": {
   "error": "",
@@ -4023,13 +4023,13 @@
   "verdict": false
  },
  "mbpp_187__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "mbpp_187",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
  },
  "mbpp_189__gpt-4.1": {
   "error": "",
@@ -4131,13 +4131,13 @@
   "verdict": false
  },
  "mbpp_207__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "mbpp_207",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "mbpp_209__gpt-4.1": {
   "error": "",
@@ -4149,13 +4149,13 @@
   "verdict": true
  },
  "mbpp_211__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "mbpp_211",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
  },
  "mbpp_213__gpt-4.1": {
   "error": "",
@@ -4689,13 +4689,13 @@
   "verdict": true
  },
  "mbpp_31__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "mbpp_31",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
  },
  "mbpp_321__gpt-4.1": {
   "error": "",
@@ -4743,13 +4743,13 @@
   "verdict": true
  },
  "mbpp_331__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "mbpp_331",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
  },
  "mbpp_333__gpt-4.1": {
   "error": "",
@@ -5031,13 +5031,13 @@
   "verdict": true
  },
  "mbpp_391__gpt-4.1": {
-  "error": "HTTPError: HTTP Error 429: Too Many Requests :: {\n    \"error\": {\n        \"message\": \"Rate limit reached for gpt-4.1 in organization org-REDACTED on tokens per min (TPM): Limit 30000, U",
+  "error": "",
   "item": "mbpp_391",
   "judge": "gpt-4.1",
-  "ok": false,
-  "parsed": false,
-  "raw": "",
-  "verdict": null
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
  },
  "mbpp_393__gpt-4.1": {
   "error": "",

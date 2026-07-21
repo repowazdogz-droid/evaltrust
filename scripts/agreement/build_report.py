@@ -85,15 +85,31 @@ def main() -> None:
         selective = {k for k, m in miss.items()
                      if str(m.get("assessment", "")).startswith("MATERIAL AND SELECTIVE")}
 
+        cfg0 = A.judge_configs(DATA / "cache" / "judge", list(ALL_SCORERS))
         w("\n## Per-judge profile (pooled)\n")
-        w("| judge | n | accuracy | FP rate | FN rate | bias | unparsed | errors |")
-        w("|---|---|---|---|---|---|---|---|")
+        w("| judge | type | n | accuracy | FP rate | FN rate | bias | API errors | non-commits | selectivity p | inference config |")
+        w("|---|---|---|---|---|---|---|---|---|---|---|")
         for name, s in sorted(js.items(), key=lambda kv: -kv[1].accuracy):
             direction = "lenient" if s.bias > 0.15 else ("strict" if s.bias < -0.15 else "balanced")
             dag = " †" if name in selective else ""
-            w(f"| `{name}` | {s.n} | {f(s.accuracy)}{dag} | {f(s.fp_rate)} | {f(s.fn_rate)} "
-              f"| {f(s.bias,2)} ({direction}) | {s.n_unparsed} | {s.n_error} |")
+            m = miss.get(name, {})
+            kind = ("control" if is_control(name)
+                    else ("tautological" if name in A.EXCLUDED_FROM_PAIRS else "bona fide"))
+            w(f"| `{name}` | {kind} | {s.n} | {f(s.accuracy)}{dag} | {f(s.fp_rate)} "
+              f"| {f(s.fn_rate)} | {f(s.bias,2)} ({direction}) "
+              f"| {m.get('n_api_error','?')} | {m.get('n_noncommit','?')} "
+              f"| {f(m.get('p_permutation'),3)} | {cfg0.get(name,{}).get('summary','?')} |")
         w("\nBias index = (FP−FN)/(FP+FN): +1 always lenient, −1 always strict.\n")
+        w("**API errors and non-commits are counted separately and never pooled.** An "
+          "API error is infrastructure loss and says nothing about the judge; a "
+          "non-commit is the judge returning text without committing to a verdict, "
+          "which is behaviour. Selectivity p tests only the non-commits, since "
+          "'declines on hard items' is a claim about behaviour. Item difficulty excludes "
+          "the judge being assessed and excludes the controls.\n")
+        w("`control` rows are deliberately mis-prompted instruments, inadmissible as "
+          "evidence and excluded from every pair analysis and from item-difficulty. "
+          "`tautological` is the execution oracle, which applies the labelling function "
+          "itself.\n")
         if selective:
             names = "`, `".join(sorted(selective))
             w(f"\n**† Accuracy is biased upward for `{names}`, and the bias propagates "

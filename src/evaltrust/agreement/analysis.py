@@ -191,79 +191,109 @@ def completeness_check(verdicts: dict, expected: Iterable[str],
 def missingness(judged: dict, verdicts: dict, judges: Iterable[str]) -> dict[str, Any]:
     """Is a judge's dropped set NON-RANDOM — i.e. disproportionately hard items?
 
-    Dropping unparseable / errored responses is correct (never default them to a
-    verdict), but it is not neutral. A judge is more likely to decline on a hard
-    item, so dropping its non-commits inflates its measured accuracy relative to
-    the full item set. Accuracy is then conditional on the judge having been
-    willing to answer.
+    Two drop mechanisms are tracked SEPARATELY because they are different things
+    and pooling them is misleading:
 
-    Item difficulty is defined WITHOUT the judge in question: the fraction of the
-    OTHER judges (that produced a usable verdict on that item) who got it wrong.
-    Comparing the mean difficulty of a judge's dropped items against its retained
-    items says whether the drops are benign or selective.
+    * **API errors** (quota, rate limit, transport). Infrastructure loss. Says
+      nothing about the judge's behaviour. It can still be severely non-random —
+      a daily quota dying partway through an ordered item list removes a
+      contiguous block, which here cost one judge every single MBPP item — but
+      that is an *ordering* artifact, not the judge declining.
+    * **Non-commits** — the call returned and the judge would not commit to a
+      parseable verdict. This IS judge behaviour, and it is the one where
+      "declines on hard items" is a meaningful claim.
+
+    Selectivity is assessed on **non-commits only**. Item difficulty is computed
+    without the judge in question and without the controls: the fraction of the
+    other bona fide judges (that produced a usable verdict on that item) who got
+    it wrong.
     """
     truth = {i: r["truth"] for i, r in judged.items()}
     usable: dict[str, dict[str, bool]] = defaultdict(dict)
     rows: dict[str, set[str]] = defaultdict(set)
+    err_items: dict[str, set[str]] = defaultdict(set)
+    nc_items: dict[str, set[str]] = defaultdict(set)
     for v in verdicts.values():
         j, it = v.get("judge"), v.get("item")
         if it not in truth:
             continue
         rows[j].add(it)
-        # Item difficulty is derived from `usable`, so CONTROLS MUST NOT ENTER
-        # it: a deliberately mis-prompted judge is wrong on most items by
-        # construction and would inflate measured difficulty exactly where its
-        # bad rule misfires -- a systematic distortion, not noise.
-        if v.get("ok", True) and v.get("parsed") and not is_control(j):
-            usable[j][it] = bool(v["verdict"])
+        ok, parsed = v.get("ok", True), v.get("parsed")
+        if ok and parsed:
+            # Controls must not enter the difficulty denominator: a mis-prompted
+            # judge is wrong by construction and would inflate difficulty exactly
+            # where its bad rule misfires.
+            if not is_control(j):
+                usable[j][it] = bool(v["verdict"])
+        elif not ok:
+            err_items[j].add(it)
+        else:
+            nc_items[j].add(it)
 
-    out: dict[str, Any] = {}
-    for j in sorted(set(judges) & set(rows)):
-        dropped = sorted(rows[j] - set(usable.get(j, {})))
-        retained = sorted(usable.get(j, {}))
-        n_rows = len(rows[j])
-
+    def difficulty_fn(exclude: str):
         def difficulty(item: str) -> float | None:
-            others = [(k, m[item]) for k, m in usable.items() if k != j and item in m]
+            others = [(k, m[item]) for k, m in usable.items()
+                      if k != exclude and item in m]
             if not others:
                 return None
             return sum(1 for _k, verdict in others if verdict != truth[item]) / len(others)
+        return difficulty
 
-        d_drop = [x for x in (difficulty(i) for i in dropped) if x is not None]
-        d_keep = [x for x in (difficulty(i) for i in retained) if x is not None]
+    out: dict[str, Any] = {}
+    for j in sorted(set(judges) & set(rows)):
+        n_rows = len(rows[j])
+        errs, ncs = sorted(err_items[j]), sorted(nc_items[j])
+        answered = sorted(rows[j] - set(errs) - set(ncs))
+        difficulty = difficulty_fn(j)
+        d_nc = [x for x in (difficulty(i) for i in ncs) if x is not None]
+        d_keep = [x for x in (difficulty(i) for i in answered) if x is not None]
+        d_err = [x for x in (difficulty(i) for i in errs) if x is not None]
+
         entry: dict[str, Any] = {
-            "n_rows": n_rows, "n_dropped": len(dropped),
-            "drop_rate": len(dropped) / n_rows if n_rows else float("nan"),
-            "mean_difficulty_dropped": float(np.mean(d_drop)) if d_drop else float("nan"),
+            "n_rows": n_rows,
+            "n_dropped": len(errs) + len(ncs),
+            "drop_rate": (len(errs) + len(ncs)) / n_rows if n_rows else float("nan"),
+            "n_api_error": len(errs),
+            "api_error_rate": len(errs) / n_rows if n_rows else float("nan"),
+            "n_noncommit": len(ncs),
+            "noncommit_rate": len(ncs) / n_rows if n_rows else float("nan"),
+            "mean_difficulty_noncommit": float(np.mean(d_nc)) if d_nc else float("nan"),
+            "mean_difficulty_api_error": float(np.mean(d_err)) if d_err else float("nan"),
             "mean_difficulty_retained": float(np.mean(d_keep)) if d_keep else float("nan"),
-            "n_dropped_scored": len(d_drop),
         }
-        if d_drop and d_keep:
-            entry["difficulty_gap"] = entry["mean_difficulty_dropped"] - entry["mean_difficulty_retained"]
-            # Permutation test: is the dropped set harder than chance would give?
+        # Selectivity is a claim about BEHAVIOUR, so it is tested on non-commits.
+        if d_nc and d_keep:
             obs, p = permutation_test_groups(
-                d_drop + d_keep, [True] * len(d_drop) + [False] * len(d_keep), reps=5000)
+                d_nc + d_keep, [True] * len(d_nc) + [False] * len(d_keep), reps=5000)
+            entry["difficulty_gap"] = entry["mean_difficulty_noncommit"] - entry["mean_difficulty_retained"]
             entry["p_permutation"] = p
         else:
             entry["difficulty_gap"] = float("nan")
             entry["p_permutation"] = float("nan")
 
-        # Verdict on materiality, stated with the number rather than assumed.
-        if entry["n_dropped"] == 0:
-            entry["assessment"] = "no drops"
-        elif entry["drop_rate"] < 0.02:
+        if is_control(j):
+            entry["assessment"] = "control (instrument; not assessed)"
+        elif entry["n_api_error"] > 0.10 * n_rows:
             entry["assessment"] = (
-                f"NEGLIGIBLE ({entry['n_dropped']}/{n_rows} = {entry['drop_rate']:.1%}); "
-                "too few drops to shift accuracy materially")
+                f"INFRASTRUCTURE LOSS: {entry['api_error_rate']:.1%} of calls failed "
+                "(API errors, not judge behaviour). Coverage is incomplete; any "
+                "selectivity here is an artifact of WHICH calls failed, not of the "
+                "judge declining")
+        elif entry["n_noncommit"] == 0:
+            entry["assessment"] = "no non-commits"
+        elif entry["noncommit_rate"] < 0.02:
+            entry["assessment"] = (
+                f"NEGLIGIBLE ({entry['n_noncommit']}/{n_rows} = "
+                f"{entry['noncommit_rate']:.1%} non-commits)")
         elif entry.get("difficulty_gap", 0) > 0.05 and entry.get("p_permutation", 1) < 0.05:
             entry["assessment"] = (
-                f"MATERIAL AND SELECTIVE: {entry['drop_rate']:.1%} dropped and the dropped "
-                "items are significantly harder than retained ones -> accuracy is "
+                f"MATERIAL AND SELECTIVE: {entry['noncommit_rate']:.1%} non-commits and "
+                "they are significantly harder than answered items -> accuracy is "
                 "conditional on willingness to answer and is biased UPWARD")
         else:
             entry["assessment"] = (
-                f"MATERIAL ({entry['drop_rate']:.1%}) but no detected difficulty skew; "
-                "accuracy still conditional on the answered subset")
+                f"MATERIAL ({entry['noncommit_rate']:.1%} non-commits) but no detected "
+                "difficulty skew")
         out[j] = entry
     return out
 
