@@ -22,6 +22,17 @@ ACC_LOW = 0.75
 # evidence because they violate the frozen claim's good-faith premise.
 ADVERSARIAL_JUDGES = {"adv-ctrl-openai", "adv-ctrl-google"}
 
+# TAUTOLOGICAL: the execution oracle applies the SAME function that produced the
+# ground-truth labels, so its agreement with truth is guaranteed by construction
+# and carries zero information about judge reliability. Its observed accuracy of
+# 1.000 is an identity, not a measurement. Including it in the pair analyses
+# would inject a fake perfect judge into every pair it appears in, so it is
+# excluded from them and reported separately with this explanation.
+TAUTOLOGICAL_JUDGES = {"exec-oracle"}
+
+# Judges excluded from the pair-level analyses (still reported per-judge).
+EXCLUDED_FROM_PAIRS = TAUTOLOGICAL_JUDGES
+
 
 # --------------------------------------------------------------------------- #
 # Assembly
@@ -59,6 +70,7 @@ def per_judge(judged: dict, verdicts: dict, judges: Sequence[str],
 
 def all_pairs(judged: dict, verdicts: dict, judges: Sequence[str],
               domain: str | None = None, min_items: int = 50) -> list[PairStats]:
+    judges = [j for j in judges if j not in EXCLUDED_FROM_PAIRS]
     items, by_judge, truth = build_matrix(judged, verdicts, judges, domain)
     present = [j for j in judges if len(by_judge.get(j, {})) >= min_items]
     out = []

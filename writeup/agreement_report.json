@@ -1,0 +1,293 @@
+{
+ "corpus": {
+  "by_domain": {
+   "gsm8k": {
+    "n": 400,
+    "n_correct": 306
+   },
+   "mbpp": {
+    "n": 200,
+    "n_correct": 115
+   }
+  },
+  "n_items": 600,
+  "n_truth_correct": 421,
+  "n_truth_wrong": 179,
+  "strata": {
+   "CORRECT": 421,
+   "WRONG_ASSERTION": 81,
+   "WRONG_EXCEPTION": 4,
+   "WRONG_FAR_OFF": 85,
+   "WRONG_NEAR_MISS": 9
+  }
+ },
+ "e1": {
+  "pairs": {
+   "GSM8K": {
+    "E1_P1": {
+     "accuracy_threshold": 0.75,
+     "confirmed": false,
+     "control_fired": false,
+     "control_n_high_agreement": 0,
+     "control_n_witnesses": 0,
+     "kappa_threshold": 0.8,
+     "min_mean_acc_among_high_agreement": NaN,
+     "n_high_agreement": 0,
+     "n_pairs_admissible": 1,
+     "n_witnesses": 0,
+     "witnesses": []
+    },
+    "E1_P2a": {
+     "ci95_judge_level": [
+      0.37957861440237467,
+      0.37957861440237467
+     ],
+     "frac_positive": 1.0,
+     "max_phi": 0.37957861440237467,
+     "mean_phi": 0.37957861440237467,
+     "median_phi": 0.37957861440237467,
+     "min_phi": 0.37957861440237467,
+     "n_pairs": 1,
+     "published_comparison": {
+      "note": "different substrate (NLI w/ human annotation) -- consistency check, not a replication of the same quantity",
+      "reported_mean_pairwise_phi": 0.391,
+      "source": "arXiv:2605.29800 (Nine Judges, Two Effective Votes)"
+     }
+    },
+    "E1_P2b_base": {
+     "coding": "base",
+     "n_excluded_unverifiable": 1,
+     "n_pairs": 0,
+     "note": "no contrast available under this coding",
+     "usable": false
+    },
+    "E1_P2b_vendor": {
+     "coding": "vendor",
+     "n_excluded_unverifiable": 0,
+     "n_pairs": 1,
+     "note": "no contrast available under this coding",
+     "usable": false
+    },
+    "E1_S1": {
+     "frac_pairs_within_0.05_of_floor": 0.0,
+     "mean_slack_above_floor": 0.06000000000000005,
+     "n_pairs": 1,
+     "note": "corr(kappa, mean accuracy) is partly forced: agreement cannot fall below 2*mean_acc-1. corr(excess, mean accuracy) removes the forced part, since excess = 2*Cov(a,b) is unconstrained by accuracy.",
+     "pearson_excess_vs_meanacc": NaN,
+     "pearson_kappa_vs_meanacc": NaN,
+     "spearman_kappa_vs_meanacc": NaN
+    },
+    "n_pairs": 1,
+    "pairs": [
+     {
+      "acc_a": 0.9125,
+      "acc_b": 0.9425,
+      "ceiling": 0.97,
+      "excess": 0.04993749999999997,
+      "floor": 0.855,
+      "judge_a": "claude-sonnet-4-6",
+      "judge_b": "substring",
+      "kappa": 0.6954360191696153,
+      "kappa_defined": true,
+      "mean_acc": 0.9275,
+      "n": 400,
+      "p_indep": 0.8650625000000001,
+      "phi": 0.37957861440237467,
+      "phi_defined": true,
+      "raw_agreement": 0.915,
+      "slack": 0.06000000000000005
+     }
+    ]
+   },
+   "POOLED": {
+    "E1_P1": {
+     "accuracy_threshold": 0.75,
+     "confirmed": false,
+     "control_fired": false,
+     "control_n_high_agreement": 0,
+     "control_n_witnesses": 0,
+     "kappa_threshold": 0.8,
+     "min_mean_acc_among_high_agreement": NaN,
+     "n_high_agreement": 0,
+     "n_pairs_admissible": 1,
+     "n_witnesses": 0,
+     "witnesses": []
+    },
+    "E1_P2a": {
+     "ci95_judge_level": [
+      0.37957861440237467,
+      0.37957861440237467
+     ],
+     "frac_positive": 1.0,
+     "max_phi": 0.37957861440237467,
+     "mean_phi": 0.37957861440237467,
+     "median_phi": 0.37957861440237467,
+     "min_phi": 0.37957861440237467,
+     "n_pairs": 1,
+     "published_comparison": {
+      "note": "different substrate (NLI w/ human annotation) -- consistency check, not a replication of the same quantity",
+      "reported_mean_pairwise_phi": 0.391,
+      "source": "arXiv:2605.29800 (Nine Judges, Two Effective Votes)"
+     }
+    },
+    "E1_P2b_base": {
+     "coding": "base",
+     "n_excluded_unverifiable": 1,
+     "n_pairs": 0,
+     "note": "no contrast available under this coding",
+     "usable": false
+    },
+    "E1_P2b_vendor": {
+     "coding": "vendor",
+     "n_excluded_unverifiable": 0,
+     "n_pairs": 1,
+     "note": "no contrast available under this coding",
+     "usable": false
+    },
+    "E1_S1": {
+     "frac_pairs_within_0.05_of_floor": 0.0,
+     "mean_slack_above_floor": 0.06000000000000005,
+     "n_pairs": 1,
+     "note": "corr(kappa, mean accuracy) is partly forced: agreement cannot fall below 2*mean_acc-1. corr(excess, mean accuracy) removes the forced part, since excess = 2*Cov(a,b) is unconstrained by accuracy.",
+     "pearson_excess_vs_meanacc": NaN,
+     "pearson_kappa_vs_meanacc": NaN,
+     "spearman_kappa_vs_meanacc": NaN
+    },
+    "n_pairs": 1,
+    "pairs": [
+     {
+      "acc_a": 0.9125,
+      "acc_b": 0.9425,
+      "ceiling": 0.97,
+      "excess": 0.04993749999999997,
+      "floor": 0.855,
+      "judge_a": "claude-sonnet-4-6",
+      "judge_b": "substring",
+      "kappa": 0.6954360191696153,
+      "kappa_defined": true,
+      "mean_acc": 0.9275,
+      "n": 400,
+      "p_indep": 0.8650625000000001,
+      "phi": 0.37957861440237467,
+      "phi_defined": true,
+      "raw_agreement": 0.915,
+      "slack": 0.06000000000000005
+     }
+    ]
+   }
+  },
+  "per_judge": {
+   "GSM8K": {
+    "claude-sonnet-4-6": {
+     "accuracy": 0.9125,
+     "bias": 0.8857142857142857,
+     "bias_defined": true,
+     "fn_rate": 0.006535947712418301,
+     "fp_rate": 0.35106382978723405,
+     "judge": "claude-sonnet-4-6",
+     "n": 400,
+     "n_error": 0,
+     "n_fn": 2,
+     "n_fp": 33,
+     "n_unparsed": 0
+    },
+    "exec-oracle": {
+     "accuracy": 1.0,
+     "bias": 0.0,
+     "bias_defined": false,
+     "fn_rate": 0.0,
+     "fp_rate": 0.0,
+     "judge": "exec-oracle",
+     "n": 400,
+     "n_error": 0,
+     "n_fn": 0,
+     "n_fp": 0,
+     "n_unparsed": 0
+    },
+    "substring": {
+     "accuracy": 0.9425,
+     "bias": 1.0,
+     "bias_defined": true,
+     "fn_rate": 0.0,
+     "fp_rate": 0.24468085106382978,
+     "judge": "substring",
+     "n": 400,
+     "n_error": 0,
+     "n_fn": 0,
+     "n_fp": 23,
+     "n_unparsed": 0
+    }
+   },
+   "MBPP": {
+    "exec-oracle": {
+     "accuracy": 1.0,
+     "bias": 0.0,
+     "bias_defined": false,
+     "fn_rate": 0.0,
+     "fp_rate": 0.0,
+     "judge": "exec-oracle",
+     "n": 200,
+     "n_error": 0,
+     "n_fn": 0,
+     "n_fp": 0,
+     "n_unparsed": 0
+    },
+    "substring": {
+     "accuracy": 0.585,
+     "bias": 1.0,
+     "bias_defined": true,
+     "fn_rate": 0.0,
+     "fp_rate": 0.9764705882352941,
+     "judge": "substring",
+     "n": 200,
+     "n_error": 0,
+     "n_fn": 0,
+     "n_fp": 83,
+     "n_unparsed": 0
+    }
+   },
+   "POOLED": {
+    "claude-sonnet-4-6": {
+     "accuracy": 0.9125,
+     "bias": 0.8857142857142857,
+     "bias_defined": true,
+     "fn_rate": 0.006535947712418301,
+     "fp_rate": 0.35106382978723405,
+     "judge": "claude-sonnet-4-6",
+     "n": 400,
+     "n_error": 0,
+     "n_fn": 2,
+     "n_fp": 33,
+     "n_unparsed": 0
+    },
+    "exec-oracle": {
+     "accuracy": 1.0,
+     "bias": 0.0,
+     "bias_defined": false,
+     "fn_rate": 0.0,
+     "fp_rate": 0.0,
+     "judge": "exec-oracle",
+     "n": 600,
+     "n_error": 0,
+     "n_fn": 0,
+     "n_fp": 0,
+     "n_unparsed": 0
+    },
+    "substring": {
+     "accuracy": 0.8233333333333334,
+     "bias": 1.0,
+     "bias_defined": true,
+     "fn_rate": 0.0,
+     "fp_rate": 0.5921787709497207,
+     "judge": "substring",
+     "n": 600,
+     "n_error": 0,
+     "n_fn": 0,
+     "n_fp": 106,
+     "n_unparsed": 0
+    }
+   }
+  }
+ },
+ "e2": {}
+}

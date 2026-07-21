@@ -85,6 +85,11 @@ def main() -> None:
             w(f"| `{name}` | {s.n} | {f(s.accuracy)} | {f(s.fp_rate)} | {f(s.fn_rate)} "
               f"| {f(s.bias,2)} ({direction}) | {s.n_unparsed} | {s.n_error} |")
         w("\nBias index = (FP−FN)/(FP+FN): +1 always lenient, −1 always strict.\n")
+        w(f"\n> `exec-oracle` is excluded from every pair analysis below. It applies the "
+          f"same function that produced the ground-truth labels, so its accuracy of 1.000 "
+          f"is an identity rather than a measurement, and including it would put a "
+          f"tautologically perfect judge into {len(js)-1} pairs. It is shown here for "
+          f"reference only.\n")
 
     # ---------------- E1: pairs ----------------
     for dom, label in ((None, "POOLED"), ("gsm8k", "GSM8K"), ("mbpp", "MBPP")):
