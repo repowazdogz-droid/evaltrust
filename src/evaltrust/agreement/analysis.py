@@ -89,6 +89,39 @@ def all_pairs(judged: dict, verdicts: dict, judges: Sequence[str],
 # --------------------------------------------------------------------------- #
 # E1 analyses
 # --------------------------------------------------------------------------- #
+def completeness_check(verdicts: dict, expected: Iterable[str],
+                       min_usable: int = 500) -> dict[str, Any]:
+    """Is every expected judge present with enough USABLE verdicts?
+
+    The load-bearing word is *usable*. A count-based check — "did this judge
+    produce 600 rows?" — passes a judge that produced 600 rows of API errors,
+    which is exactly how three judges in this study reported complete while
+    having failed on every single call. So the count here is over rows that are
+    BOTH ``ok`` (the call returned) AND ``parsed`` (it yielded a verdict of the
+    expected form). Rows that merely exist do not count toward completeness.
+
+    Returns a structure the caller must act on; it is not advisory.
+    """
+    exp = sorted(set(expected))
+    stats: dict[str, dict[str, int]] = {}
+    for j in exp:
+        rows = [v for v in verdicts.values() if v.get("judge") == j]
+        stats[j] = {
+            "rows": len(rows),
+            "usable": sum(1 for v in rows if v.get("ok", True) and v.get("parsed")),
+            "errors": sum(1 for v in rows if not v.get("ok", True)),
+            "unparsed": sum(1 for v in rows if not v.get("parsed")),
+        }
+    missing = [j for j in exp if stats[j]["usable"] < min_usable]
+    # A judge that produced rows but no usable verdicts is the dangerous case:
+    # it is invisible to a row-count check and looks like a completed run.
+    present_but_unusable = [j for j in missing if stats[j]["rows"] >= min_usable]
+    return {"expected": exp, "per_judge": stats, "min_usable": min_usable,
+            "missing_or_partial": missing,
+            "present_but_unusable": present_but_unusable,
+            "complete": not missing}
+
+
 def admissible(p: PairStats) -> bool:
     """Pre-registered E1-P1 admissibility: bad-faith control judges excluded."""
     return p.judge_a not in ADVERSARIAL_JUDGES and p.judge_b not in ADVERSARIAL_JUDGES

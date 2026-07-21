@@ -97,24 +97,26 @@ def main() -> None:
     # A partial pair analysis invites reading a trend that the missing judges
     # could reverse, and once a number has been seen it cannot be unseen.
     expected = {j.name for j in JUDGES if j.name not in A.EXCLUDED_FROM_PAIRS}
-    have = {v["judge"] for v in verdicts.values() if v.get("parsed")}
-    counts = {j: sum(1 for v in verdicts.values()
-                     if v["judge"] == j and v.get("parsed")) for j in expected}
-    missing = sorted(j for j in expected if counts.get(j, 0) < 500)
-    rep["completeness"] = {"expected_judges": sorted(expected),
-                           "verdict_counts": counts, "missing_or_partial": missing,
-                           "complete": not missing}
+    chk = A.completeness_check(verdicts, expected)
+    missing = chk["missing_or_partial"]
+    rep["completeness"] = chk
     if missing:
         w("\n---\n\n## Pair analyses withheld — judge set incomplete\n")
-        w(f"{len(expected) - len(missing)} of {len(expected)} judges collected. "
-          "Pair statistics (E1-P1, E1-P2a, E1-P2b, E1-S1) are **not computed** until "
-          "the full set is in: a partial pair analysis invites reading a trend the "
-          "remaining judges could reverse, and a number once seen cannot be unseen.\n")
-        w("| judge | parsed verdicts |")
-        w("|---|---|")
-        for j in sorted(expected, key=lambda x: counts.get(x, 0)):
+        w(f"{len(expected) - len(missing)} of {len(expected)} judges have "
+          f"≥{chk['min_usable']} **usable** verdicts. Pair statistics (E1-P1, E1-P2a, "
+          "E1-P2b, E1-S1) are **not computed** until the full set is in: a partial pair "
+          "analysis invites reading a trend the remaining judges could reverse, and a "
+          "number once seen cannot be unseen.\n")
+        if chk["present_but_unusable"]:
+            w(f"> **Present but unusable:** `{'`, `'.join(chk['present_but_unusable'])}` "
+              "returned a full complement of rows containing no usable verdict. A "
+              "row-count check would have passed these.\n")
+        w("| judge | rows | usable | errors | unparsed |")
+        w("|---|---|---|---|---|")
+        for j in sorted(expected, key=lambda x: chk["per_judge"][x]["usable"]):
+            s = chk["per_judge"][j]
             mark = " **← incomplete**" if j in missing else ""
-            w(f"| `{j}` | {counts.get(j, 0)}{mark} |")
+            w(f"| `{j}`{mark} | {s['rows']} | {s['usable']} | {s['errors']} | {s['unparsed']} |")
         OUT.mkdir(exist_ok=True)
         (OUT / "agreement_report.json").write_text(
             json.dumps(rep, indent=1, sort_keys=True, default=str))

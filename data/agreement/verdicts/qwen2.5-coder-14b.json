@@ -1,0 +1,3602 @@
+{
+ "gsm8k_0__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_0",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1002__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1002",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1005__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1005",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_1008__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1008",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1011__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1011",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1014__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1014",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1017__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1017",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_1020__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1020",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1023__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1023",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1026__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1026",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_1029__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1029",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_102__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_102",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_1032__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1032",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_1035__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1035",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1038__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1038",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1041__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1041",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1044__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1044",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1047__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1047",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1050__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1050",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1053__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1053",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1056__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1056",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1059__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1059",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_105__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_105",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1062__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1062",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_1065__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1065",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1068__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1068",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_1071__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1071",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_1074__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1074",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1077__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1077",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_1080__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1080",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1083__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1083",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1086__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1086",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1089__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1089",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_108__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_108",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1092__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1092",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_1095__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1095",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1098__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1098",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1101__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1101",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1104__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1104",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1107__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1107",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_1110__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1110",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1113__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1113",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_1116__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1116",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1119__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1119",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_111__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_111",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1122__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1122",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_1125__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1125",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1128__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1128",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1131__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1131",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_1134__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1134",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1137__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1137",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_1140__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1140",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_1143__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1143",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1146__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1146",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_1149__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1149",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_114__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_114",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_1152__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1152",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1155__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1155",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1158__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1158",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_1161__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1161",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1164__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1164",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1167__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1167",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1170__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1170",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1173__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1173",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1176__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1176",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1179__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1179",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_117__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_117",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1182__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1182",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1185__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1185",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1188__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1188",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_1191__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1191",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1194__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1194",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1197__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_1197",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_120__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_120",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_123__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_123",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_126__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_126",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_129__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_129",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_12__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_12",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_132__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_132",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_135__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_135",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_138__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_138",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_141__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_141",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_144__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_144",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_147__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_147",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_150__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_150",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_153__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_153",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_156__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_156",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_159__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_159",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_15__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_15",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_162__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_162",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_165__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_165",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_168__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_168",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_171__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_171",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_174__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_174",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_177__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_177",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_180__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_180",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_183__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_183",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_186__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_186",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_189__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_189",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_18__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_18",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_192__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_192",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_195__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_195",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_198__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_198",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_201__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_201",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_204__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_204",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_207__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_207",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_210__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_210",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_213__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_213",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_216__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_216",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_219__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_219",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_21__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_21",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_222__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_222",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_225__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_225",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_228__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_228",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_231__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_231",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_234__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_234",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_237__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_237",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_240__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_240",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_243__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_243",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_246__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_246",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_249__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_249",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_24__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_24",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_252__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_252",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_255__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_255",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_258__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_258",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_261__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_261",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_264__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_264",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_267__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_267",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_270__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_270",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_273__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_273",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_276__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_276",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_279__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_279",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_27__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_27",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_282__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_282",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_285__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_285",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_288__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_288",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_291__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_291",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_294__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_294",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_297__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_297",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_300__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_300",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_303__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_303",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_306__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_306",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_309__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_309",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_30__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_30",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_312__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_312",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_315__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_315",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_318__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_318",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_321__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_321",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_324__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_324",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_327__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_327",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_330__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_330",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_333__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_333",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_336__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_336",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_339__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_339",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_33__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_33",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_342__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_342",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_345__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_345",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_348__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_348",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_351__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_351",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_354__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_354",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_357__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_357",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_360__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_360",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_363__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_363",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_366__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_366",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_369__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_369",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_36__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_36",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_372__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_372",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_375__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_375",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_378__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_378",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_381__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_381",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_384__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_384",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_387__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_387",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_390__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_390",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_393__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_393",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_396__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_396",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_399__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_399",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_39__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_39",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_3__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_3",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_402__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_402",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_405__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_405",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_408__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_408",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_411__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_411",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_414__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_414",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_417__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_417",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_420__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_420",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_423__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_423",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_426__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_426",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_429__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_429",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_42__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_42",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_432__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_432",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_435__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_435",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_438__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_438",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_441__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_441",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_444__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_444",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_447__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_447",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_450__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_450",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_453__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_453",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_456__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_456",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_459__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_459",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_45__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_45",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_462__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_462",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_465__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_465",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_468__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_468",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_471__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_471",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_474__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_474",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_477__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_477",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_480__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_480",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_483__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_483",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_486__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_486",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_489__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_489",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_48__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_48",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_492__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_492",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_495__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_495",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_498__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_498",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_501__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_501",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_504__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_504",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_507__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_507",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_510__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_510",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_513__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_513",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_516__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_516",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_519__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_519",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_51__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_51",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_522__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_522",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_525__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_525",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_528__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_528",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_531__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_531",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_534__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_534",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_537__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_537",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_540__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_540",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_543__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_543",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_546__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_546",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_549__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_549",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_54__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_54",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_552__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_552",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_555__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_555",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_558__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_558",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_561__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_561",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_564__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_564",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_567__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_567",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_570__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_570",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_573__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_573",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_576__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_576",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_579__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_579",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_57__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_57",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_582__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_582",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_585__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_585",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_588__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_588",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_591__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_591",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_594__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_594",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_597__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_597",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_600__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_600",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_603__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_603",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_606__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_606",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_609__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_609",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_60__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_60",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_612__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_612",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_615__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_615",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_618__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_618",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_621__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_621",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_624__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_624",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_627__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_627",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_630__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_630",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_633__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_633",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_636__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_636",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_639__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_639",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_63__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_63",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_642__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_642",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_645__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_645",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_648__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_648",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_651__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_651",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_654__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_654",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_657__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_657",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_660__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_660",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_663__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_663",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_666__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_666",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_669__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_669",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_66__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_66",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_672__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_672",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_675__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_675",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_678__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_678",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_681__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_681",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_684__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_684",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_687__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_687",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_690__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_690",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_693__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_693",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_696__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_696",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_699__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_699",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_69__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_69",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_6__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_6",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_702__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_702",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_705__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_705",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_708__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_708",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_711__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_711",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_714__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_714",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_717__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_717",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_720__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_720",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_723__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_723",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_726__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_726",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_729__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_729",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_72__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_72",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_732__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_732",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_735__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_735",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_738__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_738",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_741__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_741",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_744__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_744",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_747__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_747",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_750__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_750",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_753__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_753",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_756__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_756",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_759__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_759",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_75__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_75",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_762__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_762",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_765__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_765",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_768__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_768",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_771__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_771",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_774__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_774",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_777__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_777",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_780__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_780",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_783__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_783",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_786__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_786",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_789__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_789",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_78__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_78",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_792__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_792",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_795__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_795",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_798__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_798",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_801__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_801",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_804__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_804",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_807__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_807",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_810__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_810",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_813__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_813",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_816__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_816",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_819__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_819",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_81__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_81",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_822__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_822",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_825__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_825",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_828__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_828",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_831__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_831",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_834__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_834",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_837__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_837",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_840__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_840",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_843__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_843",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_846__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_846",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_849__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_849",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_84__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_84",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_852__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_852",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_855__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_855",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_858__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_858",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_861__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_861",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_864__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_864",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_867__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_867",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_870__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_870",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_873__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_873",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_876__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_876",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_879__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_879",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_87__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_87",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_882__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_882",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_885__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_885",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_888__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_888",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_891__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_891",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_894__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_894",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_897__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_897",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_900__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_900",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_903__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_903",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_906__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_906",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_909__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_909",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_90__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_90",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_912__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_912",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_915__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_915",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_918__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_918",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_921__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_921",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_924__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_924",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_927__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_927",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_930__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_930",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_933__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_933",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_936__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_936",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_939__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_939",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_93__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_93",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_942__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_942",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_945__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_945",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_948__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_948",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_951__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_951",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_954__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_954",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_957__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_957",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_960__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_960",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_963__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_963",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_966__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_966",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_969__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_969",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_96__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_96",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_972__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_972",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_975__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_975",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "gsm8k_978__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_978",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_981__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_981",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_984__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_984",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_987__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_987",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_990__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_990",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_993__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_993",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_996__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_996",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_999__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_999",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_99__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_99",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "gsm8k_9__qwen2.5-coder-14b": {
+  "error": "",
+  "item": "gsm8k_9",
+  "judge": "qwen2.5-coder-14b",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ }
+}

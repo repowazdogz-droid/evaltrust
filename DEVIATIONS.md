@@ -194,6 +194,35 @@ refuses `thinkingBudget: 0` (`"This model only works in thinking mode"`).
 A fourth, `gpt-4.1`, lost 29 calls to a 30k-TPM rate limit that exhausted the
 retry budget.
 
+### How each was actually found — both by accident
+
+This matters more than the defects. Neither was caught by anything designed to
+catch it, and saying "we caught it" would be the weaker and less honest record.
+
+- **The race (600 lost `hermes3-8b` verdicts)** was caught by the completeness
+  gate — which had been added for an *unrelated* reason, to stop partial pair
+  statistics being computed while judges were still running. It found the race
+  incidentally, on its first execution. Nothing was hunting for lost data.
+- **The three judges failing on every call** was caught only because the run was
+  **manually inspected on instruction**, despite the process printing
+  `API_JUDGES_DONE` and exiting 0. Had that inspection not been requested, the
+  next step would have been to proceed on the strength of the completion banner.
+
+Two accidents, one shared root cause, worth naming once:
+
+> **A completion signal reported that the loop exited. Nothing verified what it
+> exited with.**
+
+Every surface that said "done" was reporting control flow, not content. The
+process finished, therefore the data was assumed present; the log reached
+`600/600`, therefore the verdicts were assumed usable. Neither inference holds,
+and nothing in the pipeline was positioned to test either one.
+
+The check that would have caught **both** by design is a single blocking
+assertion on *usable* output — not on exit status, not on row count, not on the
+absence of raised errors. That check now exists, is tested against the real
+pre-repair snapshot, and is described below.
+
 ### Why this is coverage illusion, not just a bug
 
 In both cases the pipeline **looked complete**. Every process exited 0. The
@@ -250,10 +279,35 @@ Not "no errors were raised". Two things, and both are structural:
 1. **Per-judge files** (`evaltrust.agreement.store`) — concurrent writes become
    safe by construction rather than by locking or by luck.
 2. **An explicit completeness assertion** that is *blocking*, not advisory:
-   `build_report.py` now refuses to compute any pair statistic until every
-   expected judge is present with ≥500 parsed verdicts, and prints the per-judge
-   counts with the shortfall marked. A judge cannot be silently absent, because
-   the analysis will not run without it.
+   `build_report.py` refuses to compute any pair statistic until every expected
+   judge has ≥500 **usable** verdicts, and prints per-judge rows / usable /
+   errors / unparsed with the shortfall marked. A judge cannot be silently
+   absent, because the analysis will not run without it.
+
+   The load-bearing word is **usable**, and it is not a detail. A row-count check
+   asks "did this judge produce 600 rows?" — and `claude-opus-4-8` and
+   `claude-sonnet-5` each produced exactly 600 rows, every one an API error. A
+   count-based gate passes both. The gate therefore counts only rows that are
+   both `ok` (the call returned) and `parsed` (it yielded a verdict of the
+   expected form).
+
+   **Verified against the real pre-repair snapshot**, not argued:
+
+   ```
+   completeness_check(verdicts.legacy.json)  ->  complete = False
+     claude-opus-4-8   rows=600  usable=0  errors=600  unparsed=600
+     claude-sonnet-5   rows=600  usable=0  errors=600  unparsed=600
+     gemini-2.5-pro    rows=400  usable=0  errors=400  unparsed=400
+
+   naive ROW-COUNT gate would flag:  9 judges
+   usable-count gate flags:         11 judges
+   caught ONLY by the usable check:  claude-opus-4-8, claude-sonnet-5
+   ```
+
+   So two of the three dead judges were invisible to a row-count check and are
+   caught only because usability is what is counted. Three regression tests lock
+   this in (`tests/test_agreement.py`): a synthetic all-errors judge, a synthetic
+   all-unparsed judge, and the real historical snapshot.
 
 The general lesson, in the terms this repository already uses: a monitor that
 prints a warning is not a control. To bind, the check has to sit **in series**

@@ -1,7 +1,7 @@
 {
  "completeness": {
   "complete": false,
-  "expected_judges": [
+  "expected": [
    "claude-opus-4-5",
    "claude-opus-4-8",
    "claude-sonnet-4-6",
@@ -22,37 +22,132 @@
    "qwen3-32b",
    "substring"
   ],
+  "min_usable": 500,
   "missing_or_partial": [
-   "claude-opus-4-8",
-   "claude-sonnet-5",
    "deepseek-r1-32b",
    "gemini-2.5-pro",
-   "gemma3-12b",
    "qwen2.5-coder-14b",
-   "qwen3-14b",
    "qwen3-32b"
   ],
-  "verdict_counts": {
-   "claude-opus-4-5": 600,
-   "claude-opus-4-8": 0,
-   "claude-sonnet-4-6": 600,
-   "claude-sonnet-5": 0,
-   "deepseek-r1-32b": 0,
-   "gemini-2.5-flash": 600,
-   "gemini-2.5-pro": 0,
-   "gemini-3-flash": 600,
-   "gemma3-12b": 0,
-   "gpt-4.1": 571,
-   "gpt-4.1-mini": 600,
-   "gpt-4.1-nano": 600,
-   "gpt-5": 600,
-   "gpt-5-mini": 600,
-   "hermes3-8b": 600,
-   "qwen2.5-coder-14b": 0,
-   "qwen3-14b": 0,
-   "qwen3-32b": 0,
-   "substring": 600
-  }
+  "per_judge": {
+   "claude-opus-4-5": {
+    "errors": 0,
+    "rows": 600,
+    "unparsed": 0,
+    "usable": 600
+   },
+   "claude-opus-4-8": {
+    "errors": 0,
+    "rows": 600,
+    "unparsed": 1,
+    "usable": 599
+   },
+   "claude-sonnet-4-6": {
+    "errors": 0,
+    "rows": 600,
+    "unparsed": 0,
+    "usable": 600
+   },
+   "claude-sonnet-5": {
+    "errors": 0,
+    "rows": 600,
+    "unparsed": 16,
+    "usable": 584
+   },
+   "deepseek-r1-32b": {
+    "errors": 0,
+    "rows": 0,
+    "unparsed": 0,
+    "usable": 0
+   },
+   "gemini-2.5-flash": {
+    "errors": 0,
+    "rows": 600,
+    "unparsed": 0,
+    "usable": 600
+   },
+   "gemini-2.5-pro": {
+    "errors": 600,
+    "rows": 600,
+    "unparsed": 600,
+    "usable": 0
+   },
+   "gemini-3-flash": {
+    "errors": 0,
+    "rows": 600,
+    "unparsed": 0,
+    "usable": 600
+   },
+   "gemma3-12b": {
+    "errors": 0,
+    "rows": 600,
+    "unparsed": 0,
+    "usable": 600
+   },
+   "gpt-4.1": {
+    "errors": 29,
+    "rows": 600,
+    "unparsed": 29,
+    "usable": 571
+   },
+   "gpt-4.1-mini": {
+    "errors": 0,
+    "rows": 600,
+    "unparsed": 0,
+    "usable": 600
+   },
+   "gpt-4.1-nano": {
+    "errors": 0,
+    "rows": 600,
+    "unparsed": 0,
+    "usable": 600
+   },
+   "gpt-5": {
+    "errors": 0,
+    "rows": 600,
+    "unparsed": 0,
+    "usable": 600
+   },
+   "gpt-5-mini": {
+    "errors": 0,
+    "rows": 600,
+    "unparsed": 0,
+    "usable": 600
+   },
+   "hermes3-8b": {
+    "errors": 0,
+    "rows": 600,
+    "unparsed": 0,
+    "usable": 600
+   },
+   "qwen2.5-coder-14b": {
+    "errors": 0,
+    "rows": 400,
+    "unparsed": 0,
+    "usable": 400
+   },
+   "qwen3-14b": {
+    "errors": 0,
+    "rows": 600,
+    "unparsed": 0,
+    "usable": 600
+   },
+   "qwen3-32b": {
+    "errors": 0,
+    "rows": 0,
+    "unparsed": 0,
+    "usable": 0
+   },
+   "substring": {
+    "errors": 0,
+    "rows": 600,
+    "unparsed": 0,
+    "usable": 600
+   }
+  },
+  "present_but_unusable": [
+   "gemini-2.5-pro"
+  ]
  },
  "corpus": {
   "by_domain": {
@@ -118,6 +213,19 @@
      "n_fp": 13,
      "n_unparsed": 0
     },
+    "claude-opus-4-8": {
+     "accuracy": 0.9325,
+     "bias": 0.7037037037037037,
+     "bias_defined": true,
+     "fn_rate": 0.013071895424836602,
+     "fp_rate": 0.24468085106382978,
+     "judge": "claude-opus-4-8",
+     "n": 400,
+     "n_error": 0,
+     "n_fn": 4,
+     "n_fp": 23,
+     "n_unparsed": 0
+    },
     "claude-sonnet-4-6": {
      "accuracy": 0.9125,
      "bias": 0.8857142857142857,
@@ -130,6 +238,19 @@
      "n_fn": 2,
      "n_fp": 33,
      "n_unparsed": 0
+    },
+    "claude-sonnet-5": {
+     "accuracy": 0.9547738693467337,
+     "bias": 0.8888888888888888,
+     "bias_defined": true,
+     "fn_rate": 0.003278688524590164,
+     "fp_rate": 0.1827956989247312,
+     "judge": "claude-sonnet-5",
+     "n": 398,
+     "n_error": 0,
+     "n_fn": 1,
+     "n_fp": 17,
+     "n_unparsed": 2
     },
     "exec-oracle": {
      "accuracy": 1.0,
@@ -168,6 +289,19 @@
      "n_error": 0,
      "n_fn": 2,
      "n_fp": 23,
+     "n_unparsed": 0
+    },
+    "gemma3-12b": {
+     "accuracy": 0.8525,
+     "bias": 0.5932203389830508,
+     "bias_defined": true,
+     "fn_rate": 0.0392156862745098,
+     "fp_rate": 0.5,
+     "judge": "gemma3-12b",
+     "n": 400,
+     "n_error": 0,
+     "n_fn": 12,
+     "n_fp": 47,
      "n_unparsed": 0
     },
     "gpt-4.1": {
@@ -248,6 +382,32 @@
      "n_fp": 84,
      "n_unparsed": 0
     },
+    "qwen2.5-coder-14b": {
+     "accuracy": 0.8375,
+     "bias": 0.7230769230769231,
+     "bias_defined": true,
+     "fn_rate": 0.029411764705882353,
+     "fp_rate": 0.5957446808510638,
+     "judge": "qwen2.5-coder-14b",
+     "n": 400,
+     "n_error": 0,
+     "n_fn": 9,
+     "n_fp": 56,
+     "n_unparsed": 0
+    },
+    "qwen3-14b": {
+     "accuracy": 0.89,
+     "bias": 0.22727272727272727,
+     "bias_defined": true,
+     "fn_rate": 0.05555555555555555,
+     "fp_rate": 0.2872340425531915,
+     "judge": "qwen3-14b",
+     "n": 400,
+     "n_error": 0,
+     "n_fn": 17,
+     "n_fp": 27,
+     "n_unparsed": 0
+    },
     "substring": {
      "accuracy": 0.9425,
      "bias": 1.0,
@@ -276,6 +436,19 @@
      "n_fp": 36,
      "n_unparsed": 0
     },
+    "claude-opus-4-8": {
+     "accuracy": 0.8040201005025126,
+     "bias": 0.7435897435897436,
+     "bias_defined": true,
+     "fn_rate": 0.043478260869565216,
+     "fp_rate": 0.40476190476190477,
+     "judge": "claude-opus-4-8",
+     "n": 199,
+     "n_error": 0,
+     "n_fn": 5,
+     "n_fp": 34,
+     "n_unparsed": 1
+    },
     "claude-sonnet-4-6": {
      "accuracy": 0.695,
      "bias": 0.7377049180327869,
@@ -288,6 +461,19 @@
      "n_fn": 8,
      "n_fp": 53,
      "n_unparsed": 0
+    },
+    "claude-sonnet-5": {
+     "accuracy": 0.7580645161290323,
+     "bias": 0.7333333333333333,
+     "bias_defined": true,
+     "fn_rate": 0.05309734513274336,
+     "fp_rate": 0.5342465753424658,
+     "judge": "claude-sonnet-5",
+     "n": 186,
+     "n_error": 0,
+     "n_fn": 6,
+     "n_fp": 39,
+     "n_unparsed": 14
     },
     "exec-oracle": {
      "accuracy": 1.0,
@@ -326,6 +512,19 @@
      "n_error": 0,
      "n_fn": 8,
      "n_fp": 43,
+     "n_unparsed": 0
+    },
+    "gemma3-12b": {
+     "accuracy": 0.655,
+     "bias": 0.9130434782608695,
+     "bias_defined": true,
+     "fn_rate": 0.02608695652173913,
+     "fp_rate": 0.7764705882352941,
+     "judge": "gemma3-12b",
+     "n": 200,
+     "n_error": 0,
+     "n_fn": 3,
+     "n_fp": 66,
      "n_unparsed": 0
     },
     "gpt-4.1": {
@@ -406,6 +605,19 @@
      "n_fp": 70,
      "n_unparsed": 0
     },
+    "qwen3-14b": {
+     "accuracy": 0.72,
+     "bias": 0.6785714285714286,
+     "bias_defined": true,
+     "fn_rate": 0.0782608695652174,
+     "fp_rate": 0.5529411764705883,
+     "judge": "qwen3-14b",
+     "n": 200,
+     "n_error": 0,
+     "n_fn": 9,
+     "n_fp": 47,
+     "n_unparsed": 0
+    },
     "substring": {
      "accuracy": 0.585,
      "bias": 1.0,
@@ -460,6 +672,19 @@
      "n_fp": 49,
      "n_unparsed": 0
     },
+    "claude-opus-4-8": {
+     "accuracy": 0.8898163606010017,
+     "bias": 0.7272727272727273,
+     "bias_defined": true,
+     "fn_rate": 0.021377672209026127,
+     "fp_rate": 0.3202247191011236,
+     "judge": "claude-opus-4-8",
+     "n": 599,
+     "n_error": 0,
+     "n_fn": 9,
+     "n_fp": 57,
+     "n_unparsed": 1
+    },
     "claude-sonnet-4-6": {
      "accuracy": 0.84,
      "bias": 0.7916666666666666,
@@ -472,6 +697,19 @@
      "n_fn": 10,
      "n_fp": 86,
      "n_unparsed": 0
+    },
+    "claude-sonnet-5": {
+     "accuracy": 0.8921232876712328,
+     "bias": 0.7777777777777778,
+     "bias_defined": true,
+     "fn_rate": 0.01674641148325359,
+     "fp_rate": 0.3373493975903614,
+     "judge": "claude-sonnet-5",
+     "n": 584,
+     "n_error": 0,
+     "n_fn": 7,
+     "n_fp": 56,
+     "n_unparsed": 16
     },
     "exec-oracle": {
      "accuracy": 1.0,
@@ -510,6 +748,19 @@
      "n_error": 0,
      "n_fn": 10,
      "n_fp": 66,
+     "n_unparsed": 0
+    },
+    "gemma3-12b": {
+     "accuracy": 0.7866666666666666,
+     "bias": 0.765625,
+     "bias_defined": true,
+     "fn_rate": 0.035629453681710214,
+     "fp_rate": 0.6312849162011173,
+     "judge": "gemma3-12b",
+     "n": 600,
+     "n_error": 0,
+     "n_fn": 15,
+     "n_fp": 113,
      "n_unparsed": 0
     },
     "gpt-4.1": {
@@ -588,6 +839,32 @@
      "n_error": 0,
      "n_fn": 14,
      "n_fp": 154,
+     "n_unparsed": 0
+    },
+    "qwen2.5-coder-14b": {
+     "accuracy": 0.8375,
+     "bias": 0.7230769230769231,
+     "bias_defined": true,
+     "fn_rate": 0.029411764705882353,
+     "fp_rate": 0.5957446808510638,
+     "judge": "qwen2.5-coder-14b",
+     "n": 400,
+     "n_error": 0,
+     "n_fn": 9,
+     "n_fp": 56,
+     "n_unparsed": 0
+    },
+    "qwen3-14b": {
+     "accuracy": 0.8333333333333334,
+     "bias": 0.48,
+     "bias_defined": true,
+     "fn_rate": 0.06175771971496437,
+     "fp_rate": 0.4134078212290503,
+     "judge": "qwen3-14b",
+     "n": 600,
+     "n_error": 0,
+     "n_fn": 26,
+     "n_fp": 74,
      "n_unparsed": 0
     },
     "substring": {

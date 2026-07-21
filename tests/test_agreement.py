@@ -170,3 +170,70 @@ def test_unparsed_verdicts_are_dropped_not_defaulted() -> None:
     assert parse_verdict('{"correct": false}') is False
     assert parse_verdict("I cannot determine this.") is None
     assert parse_verdict("") is None
+
+
+# --------------------------------------------------------------------------- #
+# Completeness gate — must distinguish "returned something" from "returned a
+# usable verdict". Three judges in this study reported a complete run while
+# having failed on every single call (DEVIATIONS D8).
+# --------------------------------------------------------------------------- #
+def _rows(judge: str, n: int, ok: bool, parsed: bool) -> dict:
+    return {f"item{i}__{judge}": {"item": f"item{i}", "judge": judge,
+                                  "verdict": True if parsed else None,
+                                  "ok": ok, "parsed": parsed}
+            for i in range(n)}
+
+
+def test_gate_catches_present_but_unusable_judge() -> None:
+    """The failure a row-count check is blind to: 600 rows, none usable."""
+    from evaltrust.agreement.analysis import completeness_check
+    v = {}
+    v.update(_rows("good", 600, ok=True, parsed=True))
+    v.update(_rows("all_errors", 600, ok=False, parsed=False))   # the API-failure case
+    v.update(_rows("all_unparsed", 600, ok=True, parsed=False))  # judge never committed
+    r = completeness_check(v, ["good", "all_errors", "all_unparsed"])
+
+    assert r["complete"] is False
+    assert set(r["missing_or_partial"]) == {"all_errors", "all_unparsed"}
+    # Both produced a full complement of ROWS, so a count-based gate passes them.
+    assert set(r["present_but_unusable"]) == {"all_errors", "all_unparsed"}
+    assert r["per_judge"]["all_errors"]["rows"] == 600
+    assert r["per_judge"]["all_errors"]["usable"] == 0
+    assert r["per_judge"]["good"]["usable"] == 600
+
+
+def test_gate_passes_only_on_usable_verdicts() -> None:
+    from evaltrust.agreement.analysis import completeness_check
+    v = {}
+    v.update(_rows("a", 600, ok=True, parsed=True))
+    v.update(_rows("b", 600, ok=True, parsed=True))
+    assert completeness_check(v, ["a", "b"])["complete"] is True
+    # One judge silently absent entirely (the lost-update race case).
+    assert completeness_check(v, ["a", "b", "c"])["complete"] is False
+
+
+def test_gate_fires_on_the_real_pre_repair_state() -> None:
+    """Regression against the ACTUAL historical failure, not a reconstruction.
+
+    Skipped if the pre-repair snapshot is not present in the working tree.
+    """
+    import json
+    from pathlib import Path
+    from evaltrust.agreement.analysis import completeness_check, EXCLUDED_FROM_PAIRS
+    from evaltrust.agreement.roster import JUDGES
+
+    snap = Path(__file__).resolve().parents[1] / "data" / "agreement" / "verdicts.legacy.json"
+    if not snap.exists():
+        pytest.skip("pre-repair snapshot not present")
+    legacy = json.loads(snap.read_text())
+    expected = {j.name for j in JUDGES if j.name not in EXCLUDED_FROM_PAIRS}
+    r = completeness_check(legacy, expected)
+
+    assert r["complete"] is False
+    # These two returned 600 rows each, every one an error -> invisible to a
+    # row-count check, caught only because usability is what is counted.
+    assert "claude-opus-4-8" in r["present_but_unusable"]
+    assert "claude-sonnet-5" in r["present_but_unusable"]
+    for j in ("claude-opus-4-8", "claude-sonnet-5"):
+        assert r["per_judge"][j]["rows"] >= 500
+        assert r["per_judge"][j]["usable"] == 0
