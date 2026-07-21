@@ -91,7 +91,14 @@ def all_pairs(judged: dict, verdicts: dict, judges: Sequence[str],
 
     common_all: list[str] | None = None
     if listwise:
-        sets = [set(by_judge[j]) for j in present]
+        # The intersection is taken over BONA FIDE judges only. The adversarial
+        # controls are deliberately GSM8K-only (their mis-prompt rule is
+        # arithmetic-specific), so including them would collapse the common set
+        # to GSM8K and silently delete the MBPP domain -- the domain-shift check
+        # the design depends on. Control pairs are instead intersected with the
+        # common set individually.
+        core = [j for j in present if j not in ADVERSARIAL_JUDGES]
+        sets = [set(by_judge[j]) for j in core]
         common_all = sorted(set(items).intersection(*sets)) if sets else []
         if len(common_all) < min_items:
             return []
@@ -99,8 +106,13 @@ def all_pairs(judged: dict, verdicts: dict, judges: Sequence[str],
     out = []
     for i, a in enumerate(present):
         for b in present[i + 1:]:
-            common = (common_all if common_all is not None
-                      else [k for k in items if k in by_judge[a] and k in by_judge[b]])
+            if common_all is not None:
+                common = common_all
+                for j in (a, b):
+                    if j in ADVERSARIAL_JUDGES:
+                        common = [k for k in common if k in by_judge[j]]
+            else:
+                common = [k for k in items if k in by_judge[a] and k in by_judge[b]]
             if len(common) < min_items:
                 continue
             out.append(pair_stats(a, b,
@@ -113,7 +125,8 @@ def all_pairs(judged: dict, verdicts: dict, judges: Sequence[str],
 def listwise_item_set(judged: dict, verdicts: dict, judges: Sequence[str],
                       domain: str | None = None) -> dict[str, Any]:
     """Size and difficulty of the common item set, versus the full set."""
-    judges = [j for j in judges if j not in EXCLUDED_FROM_PAIRS]
+    judges = [j for j in judges
+              if j not in EXCLUDED_FROM_PAIRS and j not in ADVERSARIAL_JUDGES]
     items, by_judge, truth = build_matrix(judged, verdicts, judges, domain)
     present = [j for j in judges if len(by_judge.get(j, {})) >= 50]
     sets = [set(by_judge[j]) for j in present]

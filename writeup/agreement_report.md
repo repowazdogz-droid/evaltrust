@@ -101,22 +101,22 @@ The judge with the **highest** drop rate (`gpt-4.1`) shows no difficulty skew �
 
 | judge | rows | usable | errors | unparsed |
 |---|---|---|---|---|
+| `qwen3-32b` **← incomplete** | 0 | 0 | 0 | 0 |
 | `deepseek-r1-32b` **← incomplete** | 0 | 0 | 0 | 0 |
 | `gemini-2.5-pro` **← incomplete** | 600 | 0 | 600 | 600 |
-| `qwen3-32b` **← incomplete** | 0 | 0 | 0 | 0 |
 | `gpt-4.1` | 600 | 571 | 29 | 29 |
 | `claude-sonnet-5` | 600 | 584 | 0 | 16 |
 | `claude-opus-4-8` | 600 | 599 | 0 | 1 |
-| `hermes3-8b` | 600 | 600 | 0 | 0 |
-| `claude-opus-4-5` | 600 | 600 | 0 | 0 |
-| `gemma3-12b` | 600 | 600 | 0 | 0 |
-| `gpt-4.1-nano` | 600 | 600 | 0 | 0 |
-| `gpt-4.1-mini` | 600 | 600 | 0 | 0 |
-| `gemini-3-flash` | 600 | 600 | 0 | 0 |
 | `qwen3-14b` | 600 | 600 | 0 | 0 |
-| `qwen2.5-coder-14b` | 600 | 600 | 0 | 0 |
-| `claude-sonnet-4-6` | 600 | 600 | 0 | 0 |
-| `gpt-5` | 600 | 600 | 0 | 0 |
-| `gemini-2.5-flash` | 600 | 600 | 0 | 0 |
-| `gpt-5-mini` | 600 | 600 | 0 | 0 |
 | `substring` | 600 | 600 | 0 | 0 |
+| `qwen2.5-coder-14b` | 600 | 600 | 0 | 0 |
+| `gpt-5-mini` | 600 | 600 | 0 | 0 |
+| `gpt-4.1-mini` | 600 | 600 | 0 | 0 |
+| `hermes3-8b` | 600 | 600 | 0 | 0 |
+| `gpt-4.1-nano` | 600 | 600 | 0 | 0 |
+| `gemma3-12b` | 600 | 600 | 0 | 0 |
+| `gemini-2.5-flash` | 600 | 600 | 0 | 0 |
+| `claude-sonnet-4-6` | 600 | 600 | 0 | 0 |
+| `claude-opus-4-5` | 600 | 600 | 0 | 0 |
+| `gemini-3-flash` | 600 | 600 | 0 | 0 |
+| `gpt-5` | 600 | 600 | 0 | 0 |

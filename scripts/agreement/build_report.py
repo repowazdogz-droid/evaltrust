@@ -246,6 +246,20 @@ def main() -> None:
       "everyone else's, which is a confound between pairs rather than within one.\n")
     w("Pairwise-complete is reported alongside as a sensitivity check. **If the two "
       "disagree, that disagreement is itself a result** and is reported as one.\n")
+    w("> **Listwise fixes comparability, not deflation.** The common set excludes every "
+      "item *any* judge declined, and judges decline disproportionately on hard items, "
+      "so the common set is easier than the full set — visible above as the difficulty "
+      f"gap between the common items ({f(lw['mean_difficulty_common'])}) and the "
+      f"excluded ones ({f(lw['mean_difficulty_excluded'])}). Listwise applies that range "
+      "restriction *uniformly* rather than *per-pair*: pairs become commensurable, and "
+      "the absolute magnitudes of `phi` and `excess` remain **understated for every "
+      "pair**, not just the affected ones. It homogenises the bias; it does not remove "
+      "it. Do not read the primary specification as having corrected for selective "
+      "dropping.\n")
+    w("> The intersection is taken over bona fide judges only. The two adversarial "
+      "controls are GSM8K-only by design, so including them would collapse the common "
+      "set and delete the MBPP domain entirely; control pairs are intersected against "
+      "the common set individually instead (see amendment 02 §6).\n")
 
     # ---------------- E1: pairs ----------------
     for dom, label in ((None, "POOLED"), ("gsm8k", "GSM8K"), ("mbpp", "MBPP")):
