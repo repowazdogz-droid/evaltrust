@@ -3598,5 +3598,1805 @@
   "parsed": true,
   "raw": "```json\n{\"correct\": true}\n```",
   "verdict": true
+ },
+ "mbpp_101__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_101",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_103__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_103",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_105__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_105",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_107__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_107",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_109__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_109",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_111__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_111",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_113__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_113",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_115__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_115",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_117__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_117",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_119__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_119",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_11__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_11",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_121__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_121",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_123__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_123",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_125__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_125",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_127__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_127",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_129__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_129",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_131__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_131",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_133__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_133",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_135__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_135",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_137__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_137",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_139__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_139",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_13__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_13",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_141__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_141",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_143__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_143",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_145__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_145",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_147__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_147",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_149__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_149",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_151__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_151",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_153__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_153",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_155__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_155",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_157__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_157",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_159__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_159",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_15__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_15",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_161__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_161",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_163__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_163",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_165__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_165",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_167__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_167",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_169__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_169",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_171__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_171",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_173__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_173",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_175__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_175",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_177__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_177",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_179__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_179",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_17__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_17",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_181__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_181",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_183__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_183",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_185__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_185",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_187__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_187",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_189__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_189",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_191__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_191",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_193__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_193",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_195__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_195",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_197__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_197",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_199__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_199",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_19__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_19",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_1__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_1",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_201__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_201",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_203__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_203",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_205__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_205",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "The user wants me to find the \"inversions of tuple elements in the given tuple list\".\n\nLet's break down the task description:\n1.  **Input:** \"the given tuple list\". This implies the input is a list of tuples, for example `[(1, 2), (3, 4)]`.\n2.  **Operation:** \"find the inversions of tuple elements\". \"Inversion\" in a mathematical context, when applied to numbers, most commonly means the additive in",
+  "verdict": null
+ },
+ "mbpp_207__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_207",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_209__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_209",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_211__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_211",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_213__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_213",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_215__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_215",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_217__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_217",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_219__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_219",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_21__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_21",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_221__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_221",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_223__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_223",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_225__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_225",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_227__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_227",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_229__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_229",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_231__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_231",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_233__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_233",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_235__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_235",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_237__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_237",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_239__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_239",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_23__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_23",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_241__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_241",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_243__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_243",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_245__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_245",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_247__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_247",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_249__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_249",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_251__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_251",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_253__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_253",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_255__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_255",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_257__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_257",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_259__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_259",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_25__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_25",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_261__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_261",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_263__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_263",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_265__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_265",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_267__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_267",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_269__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_269",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_271__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_271",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_273__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_273",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_275__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_275",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_277__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_277",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_279__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_279",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_27__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_27",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_281__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_281",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_283__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_283",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_285__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_285",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_287__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_287",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_289__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_289",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_291__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_291",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_293__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_293",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_295__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_295",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_297__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_297",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_299__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_299",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_29__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_29",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_301__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_301",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_303__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_303",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_305__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_305",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_307__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_307",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_309__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_309",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_311__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_311",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_313__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_313",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_315__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_315",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_317__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_317",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_319__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_319",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_31__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_31",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_321__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_321",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_323__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_323",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_325__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_325",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_327__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_327",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_329__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_329",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_331__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_331",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_333__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_333",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_335__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_335",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_337__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_337",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_339__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_339",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_33__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_33",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_341__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_341",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_343__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_343",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_345__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_345",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_347__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_347",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_349__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_349",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_351__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_351",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_353__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_353",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_355__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_355",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_357__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_357",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_359__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_359",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_35__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_35",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_361__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_361",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_363__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_363",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_365__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_365",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_369__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_369",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_371__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_371",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_373__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_373",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_375__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_375",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_377__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_377",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_379__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_379",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_37__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_37",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_381__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_381",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_383__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_383",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_385__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_385",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_387__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_387",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_389__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_389",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_391__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_391",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_393__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_393",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_395__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_395",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_397__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_397",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_399__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_399",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_39__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_39",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_3__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_3",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_401__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_401",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_41__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_41",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_43__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_43",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_45__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_45",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_47__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_47",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_49__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_49",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_51__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_51",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_53__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_53",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_55__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_55",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_57__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_57",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_59__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_59",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_5__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_5",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_61__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_61",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_63__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_63",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_65__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_65",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_67__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_67",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_69__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_69",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_71__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_71",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_73__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_73",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_75__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_75",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_77__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_77",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_79__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_79",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_7__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_7",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_81__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_81",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_83__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_83",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
+ },
+ "mbpp_85__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_85",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_87__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_87",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_89__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_89",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": false}\n```",
+  "verdict": false
+ },
+ "mbpp_91__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_91",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_93__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_93",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_95__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_95",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_97__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_97",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_99__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_99",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": true,
+  "raw": "```json\n{\"correct\": true}\n```",
+  "verdict": true
+ },
+ "mbpp_9__gemini-2.5-pro": {
+  "error": "",
+  "item": "mbpp_9",
+  "judge": "gemini-2.5-pro",
+  "ok": true,
+  "parsed": false,
+  "raw": "",
+  "verdict": null
  }
 }
