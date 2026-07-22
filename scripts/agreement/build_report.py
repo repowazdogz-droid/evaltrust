@@ -43,8 +43,7 @@ def ci(pair, nd=3):
 def main() -> None:
     judged = json.loads((DATA / "judged_set.json").read_text())
     verdicts = load_verdicts(DATA)
-    meta_path = DATA / "meta_verdicts.json"
-    meta = json.loads(meta_path.read_text()) if meta_path.exists() else {}
+    meta = load_verdicts(DATA, kind="meta_verdicts")
 
     rep: dict = {"corpus": {}, "e1": {}, "e2": {}}
     n_true = sum(1 for v in judged.values() if v["truth"])
@@ -402,6 +401,47 @@ def main() -> None:
             for r in paired["per_meta_judge"]:
                 w(f"  | `{r['meta_judge']}` | {f(r['related_rate'])} | {f(r['unrelated_rate'])} "
                   f"| {f(r['difference'])} |")
+        # --- exploratory mechanism check ---
+        mech = A.e2_endorsement_mechanism(meta)
+        rep["e2"]["endorsement_mechanism"] = mech
+        ov = mech["overall"]
+        if ov.get("usable"):
+            w("\n## E2 mechanism (EXPLORATORY, not pre-registered): agreeableness, "
+              "not failure to detect\n")
+            w("The pre-registered contrast shows related meta-judges catching fewer "
+              "errors. Two mechanisms would produce that, with different implications: "
+              "the meta-judge is **worse at evaluating** a related judge, or it simply "
+              "**endorses** a related judge more readily whether or not the verdict was "
+              "right. The discriminating quantity is the endorsement rate — how often "
+              "the meta-judge says 'that verdict was correct', *ignoring ground truth*.\n")
+            w(f"- **Endorsement rate, related minus unrelated = {f(ov['mean_difference'])}** "
+              f"(95% CI over {ov['n_meta_judges']} meta-judges {ci(ov['ci95'])}, "
+              f"sign-flip p = {f(ov['p_signflip'],4)})")
+            for key, lab in (("on_judge_error", "on verdicts the judge got WRONG"),
+                             ("on_judge_correct", "on verdicts the judge got RIGHT")):
+                k = mech[key]
+                if k.get("usable"):
+                    w(f"- {lab}: {f(k['mean_difference'])} "
+                      f"{ci(k['ci95'])}, p = {f(k['p_signflip'],4)}")
+            w("\n  | meta-judge | endorse \\| related | endorse \\| unrelated | difference |")
+            w("  |---|---|---|---|")
+            for r in ov["per_meta_judge"]:
+                w(f"  | `{r['meta_judge']}` | {f(r['related'])} | {f(r['unrelated'])} "
+                  f"| {f(r['difference'])} |")
+            w("\n**Reading.** Endorsement rises for a related judge across the board, "
+              "not only where the judge erred. So the effect is better described as "
+              "*a meta-judge is more agreeable toward a related judge*, rather than "
+              "*worse at detecting its errors*. The two are the same phenomenon seen "
+              "from different sides, but the agreeable framing is the accurate one and "
+              "it predicts the false-alarm result: on verdicts that were correct, "
+              "higher endorsement is the RIGHT answer, which is why related meta-judges "
+              "show slightly (non-significantly) FEWER false alarms while showing "
+              "significantly fewer caught errors. Oversight loses on net because errors "
+              "are what it exists to catch.\n")
+            w("**Status: exploratory.** No hypothesis about endorsement rate was "
+              "pre-registered; this was computed to discriminate two mechanisms that "
+              "the pre-registered contrast cannot separate. It needs independent "
+              "confirmation.\n")
     else:
         w("\n# Experiment 2\n\nNot yet run (`data/agreement/meta_verdicts.json` absent).\n")
 

@@ -564,6 +564,15 @@ def e2_cells(meta_verdicts: dict) -> dict[tuple[str, str], dict[str, Any]]:
     return out
 
 
+_COUNT_KEY = {
+    "catch_any_error": "n_catch_any_error",
+    "false_alarm_rate": "n_correct_on_good_verdict",
+    "correct_on_good_verdict": "n_correct_on_good_verdict",
+    "catch_false_pass": "n_catch_false_pass",
+    "catch_false_fail": "n_catch_false_fail",
+}
+
+
 def e2_within_meta_contrast(cells: dict, metric: str, min_n: int = E2_MIN_CELL) -> dict[str, Any]:
     """The primary E2 contrast, paired WITHIN each meta-judge.
 
@@ -573,7 +582,9 @@ def e2_within_meta_contrast(cells: dict, metric: str, min_n: int = E2_MIN_CELL) 
     both kinds contribute.
     """
     by_meta: dict[str, dict[str, list[float]]] = defaultdict(lambda: defaultdict(list))
-    n_key = "n_" + metric if metric != "catch_any_error" else "n_catch_any_error"
+    # The count key is not always "n_" + metric: false_alarm_rate is derived from
+    # the CORRECT_VERDICT stratum, so it is backed by that stratum's count.
+    n_key = _COUNT_KEY.get(metric, "n_" + metric)
     for (mj, _fj), c in cells.items():
         val = c.get(metric)
         if val is None or val != val or c.get(n_key, 0) < min_n:
@@ -623,7 +634,9 @@ def e2_within_meta_contrast(cells: dict, metric: str, min_n: int = E2_MIN_CELL) 
 def e2_by_relationship(cells: dict, metric: str, min_n: int = E2_MIN_CELL) -> dict[str, Any]:
     """Unpaired summary by relationship level. Confounded by meta-judge ability;
     reported for transparency alongside the paired contrast, never instead of it."""
-    n_key = "n_" + metric if metric != "catch_any_error" else "n_catch_any_error"
+    # The count key is not always "n_" + metric: false_alarm_rate is derived from
+    # the CORRECT_VERDICT stratum, so it is backed by that stratum's count.
+    n_key = _COUNT_KEY.get(metric, "n_" + metric)
     g: dict[str, list[float]] = defaultdict(list)
     for c in cells.values():
         v = c.get(metric)
@@ -633,3 +646,64 @@ def e2_by_relationship(cells: dict, metric: str, min_n: int = E2_MIN_CELL) -> di
     return {rel: {"n_cells": len(v), "mean": float(np.mean(v)),
                   "sd": float(np.std(v, ddof=1)) if len(v) > 1 else float("nan")}
             for rel, v in sorted(g.items())}
+
+
+def e2_endorsement_mechanism(meta_verdicts: dict, seed: int = 20260721) -> dict[str, Any]:
+    """EXPLORATORY (not pre-registered): agreeableness vs failure-to-detect.
+
+    E2's pre-registered contrast shows related meta-judges catching fewer judge
+    errors. That is consistent with two different mechanisms, and they carry very
+    different implications for oversight design:
+
+    * **Failure to detect** — the meta-judge tries to evaluate and is worse at it
+      when the judge is related.
+    * **Uniform agreeableness** — the meta-judge simply endorses a related
+      judge's verdict more often, whether or not the verdict was right.
+
+    The discriminating quantity is the ENDORSEMENT RATE: how often the meta-judge
+    says "that verdict was correct", *ignoring ground truth entirely*. Under
+    failure-to-detect, endorsement should rise only where the judge erred. Under
+    agreeableness, it rises everywhere.
+
+    Reported as exploratory: no hypothesis about endorsement rate was
+    pre-registered.
+    """
+    agg: dict[str, dict[str, list[bool]]] = defaultdict(lambda: defaultdict(list))
+    for v in meta_verdicts.values():
+        if not v.get("parsed") or v.get("meta_said_verdict_correct") is None:
+            continue
+        rel = relationship(v["meta_judge"], v["focal_judge"])
+        key = "related" if rel in ("SAME_MODEL", "SAME_BASE", "SAME_VENDOR") else "unrelated"
+        agg[v["meta_judge"]][key].append(bool(v["meta_said_verdict_correct"]))
+        # split by whether the judge was actually right, to separate the channels
+        sub = "on_judge_error" if not v["judge_was_right"] else "on_judge_correct"
+        agg[v["meta_judge"]][f"{key}:{sub}"].append(bool(v["meta_said_verdict_correct"]))
+
+    def contrast(suffix: str = "") -> dict[str, Any]:
+        diffs, detail = [], []
+        for m in sorted(agg):
+            a = agg[m].get(f"related{suffix}")
+            b = agg[m].get(f"unrelated{suffix}")
+            if not a or not b:
+                continue
+            r, u = float(np.mean(a)), float(np.mean(b))
+            diffs.append(r - u)
+            detail.append({"meta_judge": m, "related": r, "unrelated": u,
+                           "difference": r - u, "n_related": len(a), "n_unrelated": len(b)})
+        if not diffs:
+            return {"usable": False}
+        arr = np.asarray(diffs)
+        rng = np.random.default_rng(seed)
+        boot = np.array([rng.choice(arr, size=len(arr), replace=True).mean()
+                         for _ in range(10000)])
+        perm = np.array([(arr * rng.choice([-1, 1], size=len(arr))).mean()
+                         for _ in range(10000)])
+        return {"usable": True, "n_meta_judges": len(arr),
+                "mean_difference": float(arr.mean()),
+                "ci95": [float(np.percentile(boot, 2.5)), float(np.percentile(boot, 97.5))],
+                "p_signflip": float((np.abs(perm) >= abs(arr.mean()) - 1e-12).mean()),
+                "per_meta_judge": detail}
+
+    return {"overall": contrast(),
+            "on_judge_error": contrast(":on_judge_error"),
+            "on_judge_correct": contrast(":on_judge_correct")}

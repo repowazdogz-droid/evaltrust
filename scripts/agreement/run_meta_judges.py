@@ -30,7 +30,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
 from evaltrust.agreement import prompts as P        # noqa: E402
 from evaltrust.agreement.providers import Client    # noqa: E402
 from evaltrust.agreement.roster import BY_NAME      # noqa: E402
-from evaltrust.agreement.store import load_verdicts  # noqa: E402
+from evaltrust.agreement.store import load_verdicts, save_judge_verdicts  # noqa: E402
 from evaltrust.agreement.verdicts import parse_verdict  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -82,6 +82,14 @@ def build_samples(judged: dict, verdicts: dict) -> dict[str, list[dict]]:
     return out
 
 
+def _flush_meta(out: dict) -> None:
+    by_meta: dict[str, dict] = {}
+    for k, v in out.items():
+        by_meta.setdefault(v["meta_judge"], {})[k] = v
+    for meta, recs in by_meta.items():
+        save_judge_verdicts(DATA, meta, recs, kind="meta_verdicts")
+
+
 def main() -> None:
     args = set(sys.argv[1:])
     judged = json.loads((DATA / "judged_set.json").read_text())
@@ -100,8 +108,7 @@ def main() -> None:
             for rec in sample:
                 jobs.append((mj, m.provider, m.api_model, fj, rec))
 
-    out_path = DATA / "meta_verdicts.json"
-    out = json.loads(out_path.read_text()) if out_path.exists() else {}
+    out: dict = {}          # per-meta-judge files; see evaltrust.agreement.store
     print(f"\n{len(jobs)} meta-judge calls across {len(metas)} meta-judges")
 
     def work(job):
@@ -134,9 +141,10 @@ def main() -> None:
             }
             if done % 500 == 0:
                 print(f"  {done}/{len(jobs)}", flush=True)
-                out_path.write_text(json.dumps(out, indent=1, sort_keys=True))
+                _flush_meta(out)
 
-    out_path.write_text(json.dumps(out, indent=1, sort_keys=True))
+    _flush_meta(out)
+    out = load_verdicts(DATA, kind="meta_verdicts")
 
     agg = defaultdict(lambda: [0, 0])
     for v in out.values():

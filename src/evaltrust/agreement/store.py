@@ -19,30 +19,31 @@ from pathlib import Path
 from typing import Any
 
 
-def verdict_dir(data: Path) -> Path:
-    d = Path(data) / "verdicts"
+def verdict_dir(data: Path, kind: str = "verdicts") -> Path:
+    d = Path(data) / kind
     d.mkdir(parents=True, exist_ok=True)
     return d
 
 
-def save_judge_verdicts(data: Path, judge: str, records: dict[str, Any]) -> Path:
-    """Write one judge's verdicts to its own file."""
+def save_judge_verdicts(data: Path, judge: str, records: dict[str, Any],
+                        kind: str = "verdicts") -> Path:
+    """Write one judge's records to its own file."""
     safe = judge.replace("/", "_").replace(":", "-")
-    path = verdict_dir(data) / f"{safe}.json"
+    path = verdict_dir(data, kind) / f"{safe}.json"
     path.write_text(json.dumps(records, indent=1, sort_keys=True))
     return path
 
 
-def load_verdicts(data: Path) -> dict[str, Any]:
+def load_verdicts(data: Path, kind: str = "verdicts") -> dict[str, Any]:
     """Merge every per-judge file (plus any legacy flat file) into one mapping."""
     out: dict[str, Any] = {}
-    legacy = Path(data) / "verdicts.json"
+    legacy = Path(data) / f"{kind}.json"
     if legacy.exists():
         try:
             out.update(json.loads(legacy.read_text()))
         except json.JSONDecodeError:
             pass
-    for path in sorted(verdict_dir(data).glob("*.json")):
+    for path in sorted(verdict_dir(data, kind).glob("*.json")):
         try:
             out.update(json.loads(path.read_text()))
         except json.JSONDecodeError:
