@@ -285,7 +285,16 @@ The pre-registered contrast shows related meta-judges catching fewer errors. Two
   | `qwen3-14b` | 0.726 | 0.688 | 0.039 |
   | `qwen3-32b` | 0.708 | 0.677 | 0.030 |
 
-**Reading.** Endorsement rises for a related judge across the board, not only where the judge erred. So the effect is better described as *a meta-judge is more agreeable toward a related judge*, rather than *worse at detecting its errors*. The two are the same phenomenon seen from different sides, but the agreeable framing is the accurate one and it predicts the false-alarm result: on verdicts that were correct, higher endorsement is the RIGHT answer, which is why related meta-judges show slightly (non-significantly) FEWER false alarms while showing significantly fewer caught errors. Oversight loses on net because errors are what it exists to catch.
+**Reading — and what this does NOT settle.** The endorsement lift is larger on verdicts the judge got WRONG (+0.121) than on verdicts it got RIGHT (+0.025). Read raw, that looks like *selective* failure to detect. But endorsement on correct verdicts is already near ceiling — baseline 0.82 to 0.95 across meta-judges — so there is roughly 4x less headroom there, and a smaller raw lift is exactly what uniform agreeableness would also produce.
 
-**Status: exploratory.** No hypothesis about endorsement rate was pre-registered; this was computed to discriminate two mechanisms that the pre-registered contrast cannot separate. It needs independent confirmation.
+Normalising each lift by its available headroom (1 − baseline) gives **0.234 of headroom on errors versus 0.115 on correct verdicts, a difference of +0.119 with 95% CI [−0.276, +0.572], p = 0.645** — uninformative, and the normalised estimator is itself unstable because the correct-verdict denominator is small (per-judge fractions range from −1.19 to +0.81).
+
+**So the mechanism is OPEN.** Both readings survive:
+
+- *Uniform agreeableness* — the meta-judge endorses a related judge more readily regardless of correctness, and this shows up mostly on errors only because that is where the room to move is.
+- *Selective failure to detect* — the meta-judge specifically fails to flag a related judge's mistakes.
+
+This design cannot separate them, and no claim is made about which holds. Separating them needs a setup with balanced headroom — e.g. a stratum where baseline endorsement is far from both 0 and 1, or an explicit manipulation of verdict correctness at fixed base rate. What IS established, and does not depend on the mechanism, is the pre-registered result: a meta-judge sharing a vendor with the judge catches significantly fewer of that judge's errors.
+
+**Status: exploratory.** No hypothesis about endorsement rate was pre-registered; this was computed to try to discriminate two mechanisms and it did not succeed. It is reported because a failed discrimination is still information about what the study can and cannot support.
 

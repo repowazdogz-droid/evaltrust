@@ -665,6 +665,12 @@ def e2_endorsement_mechanism(meta_verdicts: dict, seed: int = 20260721) -> dict[
     failure-to-detect, endorsement should rise only where the judge erred. Under
     agreeableness, it rises everywhere.
 
+    NOTE ON WHAT THIS ACTUALLY RESOLVED: on this data, nothing. Endorsement on
+    correct verdicts sits near ceiling (0.82-0.95), so the two mechanisms make
+    nearly the same raw prediction and a headroom-normalised comparison comes
+    back at p = 0.645 with an unstable estimator. The function is retained
+    because the failed discrimination is itself worth reporting.
+
     Reported as exploratory: no hypothesis about endorsement rate was
     pre-registered.
     """
