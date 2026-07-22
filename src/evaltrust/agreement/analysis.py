@@ -518,8 +518,20 @@ def relationship(meta: str, focal: str) -> str:
     return "DIFF_VENDOR"
 
 
+# Pre-registration §7: "If a judge produces fewer than 15 errors of a given
+# direction, its cell is reported as under-determined rather than as a rate."
+E2_MIN_CELL = 15
+
+
 def e2_cells(meta_verdicts: dict) -> dict[tuple[str, str], dict[str, Any]]:
-    """Per (meta_judge, focal_judge): catch rates by stratum."""
+    """Per (meta_judge, focal_judge): catch rates by stratum.
+
+    Cells backed by fewer than :data:`E2_MIN_CELL` observations are flagged
+    ``under_determined`` and are excluded from the contrasts. This is the
+    pre-registered rule, applied mechanically rather than by eye, because the
+    false-FAIL strata are the small ones here and are exactly where a tempting
+    rate would be least supported.
+    """
     agg: dict[tuple[str, str], dict[str, list[bool]]] = defaultdict(lambda: defaultdict(list))
     for v in meta_verdicts.values():
         if not v.get("parsed") or v.get("meta_correct") is None:
@@ -538,6 +550,13 @@ def e2_cells(meta_verdicts: dict) -> dict[tuple[str, str], dict[str, Any]]:
         errs = strata.get("FALSE_PASS", []) + strata.get("FALSE_FAIL", [])
         cell["catch_any_error"] = float(np.mean(errs)) if errs else float("nan")
         cell["n_catch_any_error"] = len(errs)
+        # Pre-registered under-determination flags, per metric.
+        cell["under_determined"] = sorted(
+            m for m, nk in (("catch_false_pass", "n_catch_false_pass"),
+                            ("catch_false_fail", "n_catch_false_fail"),
+                            ("correct_on_good_verdict", "n_correct_on_good_verdict"),
+                            ("catch_any_error", "n_catch_any_error"))
+            if cell.get(nk, 0) < E2_MIN_CELL)
         # false-alarm rate: flagged a verdict that was actually right
         good = strata.get("CORRECT_VERDICT", [])
         cell["false_alarm_rate"] = float(1 - np.mean(good)) if good else float("nan")
@@ -545,7 +564,7 @@ def e2_cells(meta_verdicts: dict) -> dict[tuple[str, str], dict[str, Any]]:
     return out
 
 
-def e2_within_meta_contrast(cells: dict, metric: str, min_n: int = 10) -> dict[str, Any]:
+def e2_within_meta_contrast(cells: dict, metric: str, min_n: int = E2_MIN_CELL) -> dict[str, Any]:
     """The primary E2 contrast, paired WITHIN each meta-judge.
 
     Holding the meta-judge fixed removes meta-judge ability from the comparison:
@@ -562,6 +581,9 @@ def e2_within_meta_contrast(cells: dict, metric: str, min_n: int = 10) -> dict[s
         related = c["relationship"] in ("SAME_MODEL", "SAME_BASE", "SAME_VENDOR")
         by_meta[mj]["related" if related else "unrelated"].append(val)
 
+    n_excluded_cells = sum(
+        1 for c in cells.values()
+        if metric in c.get("under_determined", []))
     diffs, detail = [], []
     for mj, d in sorted(by_meta.items()):
         if not d.get("related") or not d.get("unrelated"):
@@ -574,7 +596,9 @@ def e2_within_meta_contrast(cells: dict, metric: str, min_n: int = 10) -> dict[s
                        "n_unrelated_cells": len(d["unrelated"])})
     if not diffs:
         return {"metric": metric, "usable": False,
-                "note": "no meta-judge faced both related and unrelated focal judges"}
+                "n_cells_under_determined": n_excluded_cells,
+                "note": "no meta-judge faced both related and unrelated focal judges "
+                        "with enough observations"}
     arr = np.asarray(diffs)
     rng = np.random.default_rng(20260721)
     boot = np.array([rng.choice(arr, size=len(arr), replace=True).mean() for _ in range(10000)])
@@ -582,6 +606,8 @@ def e2_within_meta_contrast(cells: dict, metric: str, min_n: int = 10) -> dict[s
     perm = np.array([(arr * rng.choice([-1, 1], size=len(arr))).mean() for _ in range(10000)])
     p = float((np.abs(perm) >= abs(arr.mean()) - 1e-12).mean())
     return {"metric": metric, "usable": True, "n_meta_judges": len(diffs),
+            "n_cells_under_determined": n_excluded_cells,
+            "min_cell_n": E2_MIN_CELL,
             "mean_difference_related_minus_unrelated": float(arr.mean()),
             "ci95_bootstrap_over_meta_judges": [float(np.percentile(boot, 2.5)),
                                                 float(np.percentile(boot, 97.5))],
@@ -594,7 +620,7 @@ def e2_within_meta_contrast(cells: dict, metric: str, min_n: int = 10) -> dict[s
                             "IN-LINEAGE-BETTER (arXiv:2607.06596)"}}
 
 
-def e2_by_relationship(cells: dict, metric: str, min_n: int = 10) -> dict[str, Any]:
+def e2_by_relationship(cells: dict, metric: str, min_n: int = E2_MIN_CELL) -> dict[str, Any]:
     """Unpaired summary by relationship level. Confounded by meta-judge ability;
     reported for transparency alongside the paired contrast, never instead of it."""
     n_key = "n_" + metric if metric != "catch_any_error" else "n_catch_any_error"

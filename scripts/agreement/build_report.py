@@ -380,6 +380,12 @@ def main() -> None:
             w(f"- **Related minus unrelated = {f(d)}** "
               f"(95% CI over {paired['n_meta_judges']} meta-judges: {ci(paired['ci95_bootstrap_over_meta_judges'])}, "
               f"sign-flip p = {f(paired['p_signflip'],4)})")
+            if paired.get("n_cells_under_determined"):
+                w(f"- {paired['n_cells_under_determined']} cell(s) excluded as "
+                  f"**under-determined** (fewer than {paired['min_cell_n']} observations "
+                  "in the stratum), per the pre-registered rule. Judges that rarely "
+                  "false-FAIL cannot support a false-fail catch rate, and the report "
+                  "declines to quote one rather than printing a ratio over single digits.")
             direction = ("related meta-judges catch FEWER (supports CROSS-FAMILY-BETTER, arXiv:2512.02304)"
                          if d < 0 else
                          "related meta-judges catch MORE (supports IN-LINEAGE-BETTER, arXiv:2607.06596)")
