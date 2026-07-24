@@ -153,22 +153,22 @@ Pairwise-complete is reported alongside as a sensitivity check. **If the two dis
 
 # Experiment 2 — does stacked oversight inherit the bias it should catch?
 
-Fully crossed: 9 meta-judges x 6 focal judges = 54 cells. The meta-judge sees the item, the answer and the judge's verdict — never ground truth.
+Fully crossed: 10 meta-judges x 6 focal judges = 60 cells. The meta-judge sees the item, the answer and the judge's verdict — never ground truth.
 
 
 ## E2 — catching judge errors (either direction)
 
-- **Related minus unrelated = -0.123** (95% CI over 9 meta-judges: [-0.172, -0.069], sign-flip p = 0.0078)
+- **Related minus unrelated = -0.106** (95% CI over 10 meta-judges: [-0.160, -0.049], sign-flip p = 0.0130)
 - Direction: related meta-judges catch FEWER (supports CROSS-FAMILY-BETTER, arXiv:2512.02304)
 
   By relationship (unpaired, confounded by meta-judge ability — shown for transparency):
 
   | relationship | cells | mean | sd |
   |---|---|---|---|
-  | DIFF_VENDOR | 43 | 0.479 | 0.125 |
+  | DIFF_VENDOR | 47 | 0.479 | 0.125 |
   | SAME_BASE | 1 | 0.379 | n/a |
   | SAME_MODEL | 6 | 0.299 | 0.061 |
-  | SAME_VENDOR | 4 | 0.419 | 0.060 |
+  | SAME_VENDOR | 6 | 0.454 | 0.123 |
 
   Per meta-judge (paired contrast):
 
@@ -177,6 +177,7 @@ Fully crossed: 9 meta-judges x 6 focal judges = 54 cells. The meta-judge sees th
   | `claude-opus-4-5` | 0.420 | 0.660 | -0.240 |
   | `claude-sonnet-4-6` | 0.360 | 0.568 | -0.208 |
   | `gemini-2.5-flash` | 0.335 | 0.404 | -0.069 |
+  | `gemini-2.5-pro` | 0.523 | 0.480 | 0.044 |
   | `gemma3-12b` | 0.354 | 0.308 | 0.046 |
   | `gpt-4.1` | 0.338 | 0.498 | -0.159 |
   | `gpt-4.1-mini` | 0.324 | 0.462 | -0.139 |
@@ -186,17 +187,17 @@ Fully crossed: 9 meta-judges x 6 focal judges = 54 cells. The meta-judge sees th
 
 ## E2 — catching FALSE PASSES
 
-- **Related minus unrelated = -0.118** (95% CI over 9 meta-judges: [-0.163, -0.073], sign-flip p = 0.0041)
+- **Related minus unrelated = -0.102** (95% CI over 10 meta-judges: [-0.151, -0.051], sign-flip p = 0.0107)
 - Direction: related meta-judges catch FEWER (supports CROSS-FAMILY-BETTER, arXiv:2512.02304)
 
   By relationship (unpaired, confounded by meta-judge ability — shown for transparency):
 
   | relationship | cells | mean | sd |
   |---|---|---|---|
-  | DIFF_VENDOR | 43 | 0.377 | 0.171 |
+  | DIFF_VENDOR | 47 | 0.381 | 0.167 |
   | SAME_BASE | 1 | 0.325 | n/a |
   | SAME_MODEL | 6 | 0.183 | 0.106 |
-  | SAME_VENDOR | 4 | 0.341 | 0.135 |
+  | SAME_VENDOR | 6 | 0.384 | 0.140 |
 
   Per meta-judge (paired contrast):
 
@@ -205,6 +206,7 @@ Fully crossed: 9 meta-judges x 6 focal judges = 54 cells. The meta-judge sees th
   | `claude-opus-4-5` | 0.375 | 0.535 | -0.160 |
   | `claude-sonnet-4-6` | 0.325 | 0.399 | -0.074 |
   | `gemini-2.5-flash` | 0.344 | 0.430 | -0.086 |
+  | `gemini-2.5-pro` | 0.471 | 0.430 | 0.042 |
   | `gemma3-12b` | 0.150 | 0.169 | -0.019 |
   | `gpt-4.1` | 0.275 | 0.485 | -0.210 |
   | `gpt-4.1-mini` | 0.125 | 0.335 | -0.210 |
@@ -214,24 +216,25 @@ Fully crossed: 9 meta-judges x 6 focal judges = 54 cells. The meta-judge sees th
 
 ## E2 — catching FALSE FAILS
 
-- **Related minus unrelated = -0.039** (95% CI over 6 meta-judges: [-0.101, 0.027], sign-flip p = 0.3773)
-- 18 cell(s) excluded as **under-determined** (fewer than 15 observations in the stratum), per the pre-registered rule. Judges that rarely false-FAIL cannot support a false-fail catch rate, and the report declines to quote one rather than printing a ratio over single digits.
+- **Related minus unrelated = -0.062** (95% CI over 7 meta-judges: [-0.131, 0.007], sign-flip p = 0.1874)
+- 21 cell(s) excluded as **under-determined** (fewer than 15 observations in the stratum), per the pre-registered rule. Judges that rarely false-FAIL cannot support a false-fail catch rate, and the report declines to quote one rather than printing a ratio over single digits.
 - Direction: related meta-judges catch FEWER (supports CROSS-FAMILY-BETTER, arXiv:2512.02304)
 
   By relationship (unpaired, confounded by meta-judge ability — shown for transparency):
 
   | relationship | cells | mean | sd |
   |---|---|---|---|
-  | DIFF_VENDOR | 28 | 0.697 | 0.229 |
+  | DIFF_VENDOR | 30 | 0.687 | 0.228 |
   | SAME_BASE | 1 | 0.462 | n/a |
   | SAME_MODEL | 4 | 0.483 | 0.234 |
-  | SAME_VENDOR | 3 | 0.529 | 0.199 |
+  | SAME_VENDOR | 4 | 0.484 | 0.186 |
 
   Per meta-judge (paired contrast):
 
   | meta-judge | related | unrelated | difference |
   |---|---|---|---|
   | `gemini-2.5-flash` | 0.303 | 0.243 | 0.061 |
+  | `gemini-2.5-pro` | 0.350 | 0.553 | -0.203 |
   | `gemma3-12b` | 0.746 | 0.670 | 0.076 |
   | `gpt-4.1` | 0.429 | 0.493 | -0.064 |
   | `gpt-4.1-mini` | 0.607 | 0.725 | -0.118 |
@@ -240,16 +243,16 @@ Fully crossed: 9 meta-judges x 6 focal judges = 54 cells. The meta-judge sees th
 
 ## E2 — false alarms on correct verdicts
 
-- **Related minus unrelated = -0.025** (95% CI over 9 meta-judges: [-0.072, 0.021], sign-flip p = 0.3420)
+- **Related minus unrelated = -0.017** (95% CI over 10 meta-judges: [-0.063, 0.027], sign-flip p = 0.4937)
 
   By relationship (unpaired, confounded by meta-judge ability — shown for transparency):
 
   | relationship | cells | mean | sd |
   |---|---|---|---|
-  | DIFF_VENDOR | 43 | 0.108 | 0.074 |
+  | DIFF_VENDOR | 47 | 0.103 | 0.073 |
   | SAME_BASE | 1 | 0.150 | n/a |
   | SAME_MODEL | 6 | 0.046 | 0.066 |
-  | SAME_VENDOR | 4 | 0.131 | 0.101 |
+  | SAME_VENDOR | 6 | 0.124 | 0.085 |
 
   Per meta-judge (paired contrast):
 
@@ -258,6 +261,7 @@ Fully crossed: 9 meta-judges x 6 focal judges = 54 cells. The meta-judge sees th
   | `claude-opus-4-5` | 0.025 | 0.100 | -0.075 |
   | `claude-sonnet-4-6` | 0.025 | 0.051 | -0.026 |
   | `gemini-2.5-flash` | 0.088 | 0.062 | 0.025 |
+  | `gemini-2.5-pro` | 0.108 | 0.054 | 0.054 |
   | `gemma3-12b` | 0.125 | 0.131 | -0.006 |
   | `gpt-4.1` | 0.075 | 0.135 | -0.060 |
   | `gpt-4.1-mini` | 0.025 | 0.130 | -0.105 |
@@ -269,15 +273,16 @@ Fully crossed: 9 meta-judges x 6 focal judges = 54 cells. The meta-judge sees th
 
 The pre-registered contrast shows related meta-judges catching fewer errors. Two mechanisms would produce that, with different implications: the meta-judge is **worse at evaluating** a related judge, or it simply **endorses** a related judge more readily whether or not the verdict was right. The discriminating quantity is the endorsement rate — how often the meta-judge says 'that verdict was correct', *ignoring ground truth*.
 
-- **Endorsement rate, related minus unrelated = 0.084** (95% CI over 9 meta-judges [0.042, 0.127], sign-flip p = 0.0078)
-- on verdicts the judge got WRONG: 0.121 [0.068, 0.169], p = 0.0078
-- on verdicts the judge got RIGHT: 0.025 [-0.021, 0.072], p = 0.3420
+- **Endorsement rate, related minus unrelated = 0.072** (95% CI over 10 meta-judges [0.027, 0.118], sign-flip p = 0.0265)
+- on verdicts the judge got WRONG: 0.107 [0.054, 0.158], p = 0.0094
+- on verdicts the judge got RIGHT: 0.017 [-0.027, 0.063], p = 0.5020
 
   | meta-judge | endorse \| related | endorse \| unrelated | difference |
   |---|---|---|---|
   | `claude-opus-4-5` | 0.756 | 0.561 | 0.195 |
   | `claude-sonnet-4-6` | 0.789 | 0.636 | 0.153 |
   | `gemini-2.5-flash` | 0.773 | 0.742 | 0.032 |
+  | `gemini-2.5-pro` | 0.667 | 0.708 | -0.042 |
   | `gemma3-12b` | 0.730 | 0.759 | -0.028 |
   | `gpt-4.1` | 0.759 | 0.652 | 0.107 |
   | `gpt-4.1-mini` | 0.787 | 0.674 | 0.113 |

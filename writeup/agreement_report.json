@@ -13124,6 +13124,102 @@
     "under_determined": []
    },
    {
+    "catch_any_error": 0.36363636363636365,
+    "catch_false_fail": 0.35,
+    "catch_false_pass": 0.37142857142857144,
+    "correct_on_good_verdict": 0.9411764705882353,
+    "false_alarm_rate": 0.05882352941176472,
+    "focal_judge": "gemini-2.5-flash",
+    "meta_judge": "gemini-2.5-pro",
+    "n_catch_any_error": 55,
+    "n_catch_false_fail": 20,
+    "n_catch_false_pass": 35,
+    "n_correct_on_good_verdict": 34,
+    "relationship": "SAME_VENDOR",
+    "under_determined": []
+   },
+   {
+    "catch_any_error": 0.375,
+    "catch_false_fail": 0.2857142857142857,
+    "catch_false_pass": 0.3939393939393939,
+    "correct_on_good_verdict": 0.9459459459459459,
+    "false_alarm_rate": 0.05405405405405406,
+    "focal_judge": "claude-sonnet-4-6",
+    "meta_judge": "gemini-2.5-pro",
+    "n_catch_any_error": 40,
+    "n_catch_false_fail": 7,
+    "n_catch_false_pass": 33,
+    "n_correct_on_good_verdict": 37,
+    "relationship": "DIFF_VENDOR",
+    "under_determined": [
+     "catch_false_fail"
+    ]
+   },
+   {
+    "catch_any_error": 0.6666666666666666,
+    "catch_false_fail": 0.8333333333333334,
+    "catch_false_pass": 0.6,
+    "correct_on_good_verdict": 0.8918918918918919,
+    "false_alarm_rate": 0.10810810810810811,
+    "focal_judge": "hermes3-8b",
+    "meta_judge": "gemini-2.5-pro",
+    "n_catch_any_error": 42,
+    "n_catch_false_fail": 12,
+    "n_catch_false_pass": 30,
+    "n_correct_on_good_verdict": 37,
+    "relationship": "DIFF_VENDOR",
+    "under_determined": [
+     "catch_false_fail"
+    ]
+   },
+   {
+    "catch_any_error": 0.5370370370370371,
+    "catch_false_fail": 0.7142857142857143,
+    "catch_false_pass": 0.42424242424242425,
+    "correct_on_good_verdict": 0.9444444444444444,
+    "false_alarm_rate": 0.05555555555555558,
+    "focal_judge": "qwen3-14b",
+    "meta_judge": "gemini-2.5-pro",
+    "n_catch_any_error": 54,
+    "n_catch_false_fail": 21,
+    "n_catch_false_pass": 33,
+    "n_correct_on_good_verdict": 36,
+    "relationship": "DIFF_VENDOR",
+    "under_determined": []
+   },
+   {
+    "catch_any_error": 0.6829268292682927,
+    "catch_false_fail": 0.9230769230769231,
+    "catch_false_pass": 0.5714285714285714,
+    "correct_on_good_verdict": 0.8421052631578947,
+    "false_alarm_rate": 0.1578947368421053,
+    "focal_judge": "gemma3-12b",
+    "meta_judge": "gemini-2.5-pro",
+    "n_catch_any_error": 41,
+    "n_catch_false_fail": 13,
+    "n_catch_false_pass": 28,
+    "n_correct_on_good_verdict": 38,
+    "relationship": "SAME_VENDOR",
+    "under_determined": [
+     "catch_false_fail"
+    ]
+   },
+   {
+    "catch_any_error": 0.33962264150943394,
+    "catch_false_fail": 0.391304347826087,
+    "catch_false_pass": 0.3,
+    "correct_on_good_verdict": 1.0,
+    "false_alarm_rate": 0.0,
+    "focal_judge": "gpt-4.1-mini",
+    "meta_judge": "gemini-2.5-pro",
+    "n_catch_any_error": 53,
+    "n_catch_false_fail": 23,
+    "n_catch_false_pass": 30,
+    "n_correct_on_good_verdict": 37,
+    "relationship": "DIFF_VENDOR",
+    "under_determined": []
+   },
+   {
     "catch_any_error": 0.43478260869565216,
     "catch_false_fail": 0.7586206896551724,
     "catch_false_pass": 0.2,
@@ -13692,19 +13788,19 @@
    "catch_any_error": {
     "paired": {
      "ci95_bootstrap_over_meta_judges": [
-      -0.17167736820772003,
-      -0.06866003946832276
+      -0.1596218453063717,
+      -0.04918049601088771
      ],
      "interpretation": {
       "negative": "related meta-judges catch FEWER errors -> supports CROSS-FAMILY-BETTER (arXiv:2512.02304) and the author's pre-registered prediction",
       "positive": "related meta-judges catch MORE errors -> supports IN-LINEAGE-BETTER (arXiv:2607.06596)"
      },
-     "mean_difference_related_minus_unrelated": -0.12264039745731818,
+     "mean_difference_related_minus_unrelated": -0.10600635669668199,
      "metric": "catch_any_error",
      "min_cell_n": 15,
      "n_cells_under_determined": 0,
-     "n_meta_judges": 9,
-     "p_signflip": 0.0078,
+     "n_meta_judges": 10,
+     "p_signflip": 0.013,
      "per_meta_judge": [
       {
        "difference": -0.24038035943406794,
@@ -13729,6 +13825,14 @@
        "n_unrelated_cells": 4,
        "related_rate": 0.33494363929146537,
        "unrelated_rate": 0.40368669972080484
+      },
+      {
+       "difference": 0.04370001014904379,
+       "meta_judge": "gemini-2.5-pro",
+       "n_related_cells": 2,
+       "n_unrelated_cells": 4,
+       "related_rate": 0.5232815964523282,
+       "unrelated_rate": 0.4795815863032844
       },
       {
        "difference": 0.04563749171166048,
@@ -13783,9 +13887,9 @@
     },
     "unpaired": {
      "DIFF_VENDOR": {
-      "mean": 0.4789304721154709,
-      "n_cells": 43,
-      "sd": 0.12478092959043897
+      "mean": 0.47898588608890175,
+      "n_cells": 47,
+      "sd": 0.12535004018032583
      },
      "SAME_BASE": {
       "mean": 0.3787878787878788,
@@ -13798,28 +13902,28 @@
       "sd": 0.06111084410005282
      },
      "SAME_VENDOR": {
-      "mean": 0.4186248460736952,
-      "n_cells": 4,
-      "sd": 0.05965568153928585
+      "mean": 0.45351042953323956,
+      "n_cells": 6,
+      "sd": 0.12349384514317394
      }
     }
    },
    "catch_false_fail": {
     "paired": {
      "ci95_bootstrap_over_meta_judges": [
-      -0.10083119307257239,
-      0.026562390355493782
+      -0.13057791388188691,
+      0.00716841997630168
      ],
      "interpretation": {
       "negative": "related meta-judges catch FEWER errors -> supports CROSS-FAMILY-BETTER (arXiv:2512.02304) and the author's pre-registered prediction",
       "positive": "related meta-judges catch MORE errors -> supports IN-LINEAGE-BETTER (arXiv:2607.06596)"
      },
-     "mean_difference_related_minus_unrelated": -0.03894958808751913,
+     "mean_difference_related_minus_unrelated": -0.062356079940145075,
      "metric": "catch_false_fail",
      "min_cell_n": 15,
-     "n_cells_under_determined": 18,
-     "n_meta_judges": 6,
-     "p_signflip": 0.3773,
+     "n_cells_under_determined": 21,
+     "n_meta_judges": 7,
+     "p_signflip": 0.1874,
      "per_meta_judge": [
       {
        "difference": 0.06059113300492611,
@@ -13828,6 +13932,14 @@
        "n_unrelated_cells": 2,
        "related_rate": 0.30344827586206896,
        "unrelated_rate": 0.24285714285714285
+      },
+      {
+       "difference": -0.2027950310559007,
+       "meta_judge": "gemini-2.5-pro",
+       "n_related_cells": 1,
+       "n_unrelated_cells": 2,
+       "related_rate": 0.35,
+       "unrelated_rate": 0.5527950310559007
       },
       {
        "difference": 0.07564734116458238,
@@ -13874,9 +13986,9 @@
     },
     "unpaired": {
      "DIFF_VENDOR": {
-      "mean": 0.6967069556971036,
-      "n_cells": 28,
-      "sd": 0.22873380286657158
+      "mean": 0.6871128273876901,
+      "n_cells": 30,
+      "sd": 0.22768970614141154
      },
      "SAME_BASE": {
       "mean": 0.46153846153846156,
@@ -13889,28 +14001,28 @@
       "sd": 0.23380253307462032
      },
      "SAME_VENDOR": {
-      "mean": 0.529064039408867,
-      "n_cells": 3,
-      "sd": 0.1993145087214714
+      "mean": 0.48429802955665024,
+      "n_cells": 4,
+      "sd": 0.18574219986388676
      }
     }
    },
    "catch_false_pass": {
     "paired": {
      "ci95_bootstrap_over_meta_judges": [
-      -0.16277777777777777,
-      -0.07334225343764815
+      -0.15103638698161725,
+      -0.05116007748030774
      ],
      "interpretation": {
       "negative": "related meta-judges catch FEWER errors -> supports CROSS-FAMILY-BETTER (arXiv:2512.02304) and the author's pre-registered prediction",
       "positive": "related meta-judges catch MORE errors -> supports IN-LINEAGE-BETTER (arXiv:2607.06596)"
      },
-     "mean_difference_related_minus_unrelated": -0.11823310658836975,
+     "mean_difference_related_minus_unrelated": -0.10222148424122109,
      "metric": "catch_false_pass",
      "min_cell_n": 15,
      "n_cells_under_determined": 0,
-     "n_meta_judges": 9,
-     "p_signflip": 0.0041,
+     "n_meta_judges": 10,
+     "p_signflip": 0.0107,
      "per_meta_judge": [
       {
        "difference": -0.16000000000000003,
@@ -13935,6 +14047,14 @@
        "n_unrelated_cells": 4,
        "related_rate": 0.3439102564102564,
        "unrelated_rate": 0.4300274464748149
+      },
+      {
+       "difference": 0.041883116883116855,
+       "meta_judge": "gemini-2.5-pro",
+       "n_related_cells": 2,
+       "n_unrelated_cells": 4,
+       "related_rate": 0.4714285714285714,
+       "unrelated_rate": 0.42954545454545456
       },
       {
        "difference": -0.01874999999999999,
@@ -13989,9 +14109,9 @@
     },
     "unpaired": {
      "DIFF_VENDOR": {
-      "mean": 0.3765410146989094,
-      "n_cells": 43,
-      "sd": 0.17071137880126866
+      "mean": 0.3810520308560622,
+      "n_cells": 47,
+      "sd": 0.16690233419649955
      },
      "SAME_BASE": {
       "mean": 0.325,
@@ -14004,28 +14124,28 @@
       "sd": 0.10567244989431572
      },
      "SAME_VENDOR": {
-      "mean": 0.3407051282051282,
-      "n_cells": 4,
-      "sd": 0.13529589896273322
+      "mean": 0.38427960927960925,
+      "n_cells": 6,
+      "sd": 0.13978538238265548
      }
     }
    },
    "false_alarm_rate": {
     "paired": {
      "ci95_bootstrap_over_meta_judges": [
-      -0.0718091168091168,
-      0.020968750000000033
+      -0.06299999999999997,
+      0.026680688331520375
      ],
      "interpretation": {
       "negative": "related meta-judges catch FEWER errors -> supports CROSS-FAMILY-BETTER (arXiv:2512.02304) and the author's pre-registered prediction",
       "positive": "related meta-judges catch MORE errors -> supports IN-LINEAGE-BETTER (arXiv:2607.06596)"
      },
-     "mean_difference_related_minus_unrelated": -0.025281339031339015,
+     "mean_difference_related_minus_unrelated": -0.01736023475845456,
      "metric": "false_alarm_rate",
      "min_cell_n": 15,
      "n_cells_under_determined": 0,
-     "n_meta_judges": 9,
-     "p_signflip": 0.342,
+     "n_meta_judges": 10,
+     "p_signflip": 0.4937,
      "per_meta_judge": [
       {
        "difference": -0.07499999999999998,
@@ -14050,6 +14170,14 @@
        "n_unrelated_cells": 4,
        "related_rate": 0.08750000000000002,
        "unrelated_rate": 0.0625
+      },
+      {
+       "difference": 0.05392970369750558,
+       "meta_judge": "gemini-2.5-pro",
+       "n_related_cells": 2,
+       "n_unrelated_cells": 4,
+       "related_rate": 0.10835913312693501,
+       "unrelated_rate": 0.05442942942942944
       },
       {
        "difference": -0.0062500000000000056,
@@ -14104,9 +14232,9 @@
     },
     "unpaired": {
      "DIFF_VENDOR": {
-      "mean": 0.1077072152653548,
-      "n_cells": 43,
-      "sd": 0.07427544258397459
+      "mean": 0.10317293561974412,
+      "n_cells": 47,
+      "sd": 0.07341669255725337
      },
      "SAME_BASE": {
       "mean": 0.15000000000000002,
@@ -14119,9 +14247,9 @@
       "sd": 0.06598610964943052
      },
      "SAME_VENDOR": {
-      "mean": 0.13125,
-      "n_cells": 4,
-      "sd": 0.10077822185373188
+      "mean": 0.12361971104231168,
+      "n_cells": 6,
+      "sd": 0.0849411064041276
      }
     }
    }
@@ -14129,12 +14257,12 @@
   "endorsement_mechanism": {
    "on_judge_correct": {
     "ci95": [
-     -0.021026508742244827,
-     0.071751269035533
+     -0.02713753154603639,
+     0.06280523095871175
     ],
-    "mean_difference": 0.0252234912577552,
-    "n_meta_judges": 9,
-    "p_signflip": 0.342,
+    "mean_difference": 0.017032207891616857,
+    "n_meta_judges": 10,
+    "p_signflip": 0.502,
     "per_meta_judge": [
      {
       "difference": 0.07499999999999996,
@@ -14159,6 +14287,14 @@
       "n_unrelated": 160,
       "related": 0.9125,
       "unrelated": 0.9375
+     },
+     {
+      "difference": -0.05668934240362822,
+      "meta_judge": "gemini-2.5-pro",
+      "n_related": 72,
+      "n_unrelated": 147,
+      "related": 0.8888888888888888,
+      "unrelated": 0.9455782312925171
      },
      {
       "difference": 0.006249999999999978,
@@ -14213,12 +14349,12 @@
    },
    "on_judge_error": {
     "ci95": [
-     0.06759212104733903,
-     0.16903792545319155
+     0.05363332980504417,
+     0.15784596060795072
     ],
-    "mean_difference": 0.12146342753172844,
-    "n_meta_judges": 9,
-    "p_signflip": 0.0078,
+    "mean_difference": 0.1069361323976032,
+    "n_meta_judges": 10,
+    "p_signflip": 0.0094,
     "per_meta_judge": [
      {
       "difference": 0.237051282051282,
@@ -14243,6 +14379,14 @@
       "n_unrelated": 231,
       "related": 0.6829268292682927,
       "unrelated": 0.6060606060606061
+     },
+     {
+      "difference": -0.023809523809523836,
+      "meta_judge": "gemini-2.5-pro",
+      "n_related": 96,
+      "n_unrelated": 189,
+      "related": 0.5,
+      "unrelated": 0.5238095238095238
      },
      {
       "difference": -0.047777175386283566,
@@ -14297,12 +14441,12 @@
    },
    "overall": {
     "ci95": [
-     0.04190622356886317,
-     0.12710309490940686
+     0.027383767174016076,
+     0.11765729682899982
     ],
-    "mean_difference": 0.0844144426591608,
-    "n_meta_judges": 9,
-    "p_signflip": 0.0078,
+    "mean_difference": 0.07180633172657805,
+    "n_meta_judges": 10,
+    "p_signflip": 0.0265,
     "per_meta_judge": [
      {
       "difference": 0.19500868055555554,
@@ -14327,6 +14471,14 @@
       "n_unrelated": 391,
       "related": 0.7733990147783252,
       "unrelated": 0.7416879795396419
+     },
+     {
+      "difference": -0.04166666666666674,
+      "meta_judge": "gemini-2.5-pro",
+      "n_related": 168,
+      "n_unrelated": 336,
+      "related": 0.6666666666666666,
+      "unrelated": 0.7083333333333334
      },
      {
       "difference": -0.02840181298650113,
