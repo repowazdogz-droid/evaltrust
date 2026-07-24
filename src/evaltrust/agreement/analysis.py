@@ -298,8 +298,13 @@ def missingness(judged: dict, verdicts: dict, judges: Iterable[str]) -> dict[str
     return out
 
 
-def judge_configs(cache_dir, judges: Iterable[Any]) -> dict[str, Any]:
+def judge_configs(cache_dir, judges: Iterable[Any], committed=None) -> dict[str, Any]:
     """Recover the inference configuration ACTUALLY used, per judge.
+
+    Prefers the committed ``inference_configs.json`` (part of the published raw
+    data) so a clean clone reproduces the column; the per-call cache it was
+    derived from is gitignored. Falls back to the cache when the committed file
+    is absent (e.g. mid-collection, before it has been regenerated).
 
     Read back from the call cache rather than restated from intent, because
     several providers overrode what we asked for: `temperature` is rejected
@@ -309,6 +314,11 @@ def judge_configs(cache_dir, judges: Iterable[Any]) -> dict[str, Any]:
     """
     from pathlib import Path
     import json as _json
+
+    if committed is not None and Path(committed).exists():
+        rec = _json.loads(Path(committed).read_text())
+        names = {getattr(m, "name", str(m)) for m in judges}
+        return {k: v for k, v in rec.items() if k in names}
 
     by_model: dict[str, dict[str, int]] = defaultdict(lambda: defaultdict(int))
     for path in Path(cache_dir).glob("*.json"):

@@ -188,6 +188,12 @@ def permutation_test_groups(
     v, g = v[ok], g[ok]
     if g.sum() == 0 or (~g).sum() == 0:
         return float("nan"), float("nan")
+    # Canonicalise input order before the seeded shuffle. The permutation draws
+    # are seeded, so the Monte Carlo estimate depends on the order rows arrive
+    # in, and JSON/dict load order is not guaranteed identical across machines.
+    # Sorting makes the p-value byte-reproducible from a clean clone.
+    order = np.lexsort((g.astype(int), v))
+    v, g = v[order], g[order]
     obs = float(v[g].mean() - v[~g].mean())
     rng = np.random.default_rng(seed)
     count = 0

@@ -84,7 +84,7 @@ def main() -> None:
         selective = {k for k, m in miss.items()
                      if str(m.get("assessment", "")).startswith("MATERIAL AND SELECTIVE")}
 
-        cfg0 = A.judge_configs(DATA / "cache" / "judge", list(ALL_SCORERS))
+        cfg0 = A.judge_configs(DATA / "cache" / "judge", list(ALL_SCORERS), committed=DATA / "inference_configs.json")
         w("\n## Per-judge profile (pooled)\n")
         w("| judge | type | n | accuracy | FP rate | FN rate | bias | API errors | non-commits | selectivity p | inference config |")
         w("|---|---|---|---|---|---|---|---|---|---|---|")
@@ -142,7 +142,7 @@ def main() -> None:
               "on items it declined to rule on.\n")
 
         # --- drop rate + non-random-missingness + inference configuration ---
-        cfg = A.judge_configs(DATA / "cache" / "judge", list(ALL_SCORERS))
+        cfg = A.judge_configs(DATA / "cache" / "judge", list(ALL_SCORERS), committed=DATA / "inference_configs.json")
         rep["e1"]["missingness"] = miss
         rep["e1"]["judge_configs"] = cfg
         w("\n### Dropped non-commits, and the inference configuration actually used\n")

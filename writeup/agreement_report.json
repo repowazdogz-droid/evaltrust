@@ -196,7 +196,6 @@
   },
   "judge_configs": {
    "adv-ctrl-google": {
-    "n_variants": 1,
     "params": {
      "maxOutputTokens": 2000,
      "model": "gemini-2.5-flash",
@@ -209,7 +208,6 @@
     "summary": "temp=0, thinking=OFF"
    },
    "adv-ctrl-openai": {
-    "n_variants": 1,
     "params": {
      "max_tokens": 900,
      "model": "gpt-4.1-mini",
@@ -219,7 +217,6 @@
     "summary": "temp=0"
    },
    "claude-opus-4-5": {
-    "n_variants": 1,
     "params": {
      "max_tokens": 900,
      "model": "claude-opus-4-5-20251101",
@@ -229,7 +226,6 @@
     "summary": "temp=0"
    },
    "claude-opus-4-8": {
-    "n_variants": 1,
     "params": {
      "max_tokens": 900,
      "model": "claude-opus-4-8",
@@ -239,7 +235,6 @@
     "summary": "temp=OMITTED (provider: deprecated for this model)"
    },
    "claude-sonnet-4-6": {
-    "n_variants": 1,
     "params": {
      "max_tokens": 900,
      "model": "claude-sonnet-4-6",
@@ -249,7 +244,6 @@
     "summary": "temp=0"
    },
    "claude-sonnet-5": {
-    "n_variants": 1,
     "params": {
      "max_tokens": 900,
      "model": "claude-sonnet-5",
@@ -259,7 +253,6 @@
     "summary": "temp=OMITTED (provider: deprecated for this model)"
    },
    "deepseek-r1-32b": {
-    "n_variants": 1,
     "params": {
      "model": "deepseek-r1:32b",
      "num_predict": 900,
@@ -276,7 +269,6 @@
     "summary": "n/a (deterministic or not yet run)"
    },
    "gemini-2.5-flash": {
-    "n_variants": 1,
     "params": {
      "maxOutputTokens": 2000,
      "model": "gemini-2.5-flash",
@@ -289,7 +281,6 @@
     "summary": "temp=0, thinking=OFF"
    },
    "gemini-2.5-pro": {
-    "n_variants": 1,
     "params": {
      "maxOutputTokens": 2000,
      "model": "gemini-2.5-pro",
@@ -300,7 +291,6 @@
     "summary": "temp=0, thinking=ON (provider: model only works in thinking mode)"
    },
    "gemini-3-flash": {
-    "n_variants": 1,
     "params": {
      "maxOutputTokens": 2000,
      "model": "gemini-3-flash-preview",
@@ -313,7 +303,6 @@
     "summary": "temp=0, thinking=OFF"
    },
    "gemma3-12b": {
-    "n_variants": 1,
     "params": {
      "model": "gemma3:12b",
      "num_predict": 900,
@@ -325,7 +314,6 @@
     "summary": "temp=0, no thinking mode"
    },
    "gpt-4.1": {
-    "n_variants": 1,
     "params": {
      "max_tokens": 900,
      "model": "gpt-4.1",
@@ -335,7 +323,6 @@
     "summary": "temp=0"
    },
    "gpt-4.1-mini": {
-    "n_variants": 1,
     "params": {
      "max_tokens": 900,
      "model": "gpt-4.1-mini",
@@ -345,7 +332,6 @@
     "summary": "temp=0"
    },
    "gpt-4.1-nano": {
-    "n_variants": 1,
     "params": {
      "max_tokens": 900,
      "model": "gpt-4.1-nano",
@@ -355,7 +341,6 @@
     "summary": "temp=0"
    },
    "gpt-5": {
-    "n_variants": 1,
     "params": {
      "max_completion_tokens": 2000,
      "model": "gpt-5",
@@ -366,7 +351,6 @@
     "summary": "temp=1, reasoning=low"
    },
    "gpt-5-mini": {
-    "n_variants": 1,
     "params": {
      "max_completion_tokens": 2000,
      "model": "gpt-5-mini",
@@ -377,7 +361,6 @@
     "summary": "temp=1, reasoning=low"
    },
    "hermes3-8b": {
-    "n_variants": 1,
     "params": {
      "model": "hermes3:8b",
      "num_predict": 900,
@@ -389,7 +372,6 @@
     "summary": "temp=0, no thinking mode"
    },
    "qwen2.5-coder-14b": {
-    "n_variants": 1,
     "params": {
      "model": "qwen2.5-coder:14b",
      "num_predict": 900,
@@ -401,7 +383,6 @@
     "summary": "temp=0, no thinking mode"
    },
    "qwen3-14b": {
-    "n_variants": 1,
     "params": {
      "model": "qwen3:14b",
      "num_predict": 900,
@@ -413,7 +394,6 @@
     "summary": "temp=0, thinking=OFF"
    },
    "qwen3-32b": {
-    "n_variants": 1,
     "params": {
      "model": "qwen3:32b",
      "num_predict": 900,
@@ -489,7 +469,7 @@
     "n_noncommit": 1,
     "n_rows": 600,
     "noncommit_rate": 0.0016666666666666668,
-    "p_permutation": 0.11577684463107378
+    "p_permutation": 0.11337732453509299
    },
    "claude-sonnet-4-6": {
     "api_error_rate": 0.0,
@@ -519,7 +499,7 @@
     "n_noncommit": 16,
     "n_rows": 600,
     "noncommit_rate": 0.02666666666666667,
-    "p_permutation": 0.0003999200159968006
+    "p_permutation": 0.0011997600479904018
    },
    "deepseek-r1-32b": {
     "api_error_rate": 0.0,
@@ -819,19 +799,19 @@
      "n_excluded_unverifiable": 156,
      "n_pairs": 15,
      "n_within": 2,
-     "p_permutation": 0.3023697630236976,
+     "p_permutation": 0.30216978302169784,
      "usable": true
     },
     "E1_P2b_vendor": {
      "coding": "vendor",
-     "difference": 0.047223422721984376,
+     "difference": 0.04722342272198432,
      "mean_phi_across": 0.42756987096775073,
      "mean_phi_within": 0.4747932936897351,
      "n_across": 146,
      "n_excluded_unverifiable": 0,
      "n_pairs": 171,
      "n_within": 25,
-     "p_permutation": 0.23877612238776122,
+     "p_permutation": 0.22557744225577442,
      "usable": true
     },
     "E1_S1": {
@@ -4682,7 +4662,7 @@
       "n_excluded_unverifiable": 156,
       "n_pairs": 15,
       "n_within": 2,
-      "p_permutation": 0.253974602539746,
+      "p_permutation": 0.25617438256174385,
       "usable": true
      },
      "E1_P2b_vendor": {
@@ -4694,7 +4674,7 @@
       "n_excluded_unverifiable": 0,
       "n_pairs": 171,
       "n_within": 25,
-      "p_permutation": 0.1805819418058194,
+      "p_permutation": 0.17598240175982402,
       "usable": true
      },
      "E1_S1": {
@@ -4838,19 +4818,19 @@
      "n_excluded_unverifiable": 156,
      "n_pairs": 15,
      "n_within": 2,
-     "p_permutation": 0.39806019398060194,
+     "p_permutation": 0.40475952404759524,
      "usable": true
     },
     "E1_P2b_vendor": {
      "coding": "vendor",
-     "difference": 0.06486433579565487,
+     "difference": 0.06486433579565498,
      "mean_phi_across": 0.6822518802599309,
      "mean_phi_within": 0.7471162160555858,
      "n_across": 146,
      "n_excluded_unverifiable": 0,
      "n_pairs": 171,
      "n_within": 25,
-     "p_permutation": 0.0018998100189981002,
+     "p_permutation": 0.0020997900209979003,
      "usable": true
     },
     "E1_S1": {
@@ -8017,14 +7997,14 @@
      },
      "E1_P2b_base": {
       "coding": "base",
-      "difference": 0.06593108758954624,
+      "difference": 0.06593108758954636,
       "mean_phi_across": 0.6681929393773907,
       "mean_phi_within": 0.7341240269669369,
       "n_across": 13,
       "n_excluded_unverifiable": 156,
       "n_pairs": 15,
       "n_within": 2,
-      "p_permutation": 0.3778622137786221,
+      "p_permutation": 0.37746225377462256,
       "usable": true
      },
      "E1_P2b_vendor": {
@@ -8036,7 +8016,7 @@
       "n_excluded_unverifiable": 0,
       "n_pairs": 171,
       "n_within": 25,
-      "p_permutation": 0.0017998200179982,
+      "p_permutation": 0.0024997500249975004,
       "usable": true
      },
      "E1_S1": {
@@ -8107,19 +8087,19 @@
      "n_excluded_unverifiable": 156,
      "n_pairs": 15,
      "n_within": 2,
-     "p_permutation": 0.14758524147585242,
+     "p_permutation": 0.14378562143785623,
      "usable": true
     },
     "E1_P2b_vendor": {
      "coding": "vendor",
-     "difference": 0.0505421997858857,
+     "difference": 0.05054219978588559,
      "mean_phi_across": 0.5598224338978826,
      "mean_phi_within": 0.6103646336837683,
      "n_across": 146,
      "n_excluded_unverifiable": 0,
      "n_pairs": 171,
      "n_within": 25,
-     "p_permutation": 0.10178982101789821,
+     "p_permutation": 0.102989701029897,
      "usable": true
     },
     "E1_S1": {
@@ -11963,14 +11943,14 @@
      },
      "E1_P2b_base": {
       "coding": "base",
-      "difference": 0.08057024142835201,
+      "difference": 0.0805702414283519,
       "mean_phi_across": 0.6098040742710763,
       "mean_phi_within": 0.6903743156994283,
       "n_across": 13,
       "n_excluded_unverifiable": 156,
       "n_pairs": 15,
       "n_within": 2,
-      "p_permutation": 0.11288871112888711,
+      "p_permutation": 0.11148885111488852,
       "usable": true
      },
      "E1_P2b_vendor": {
@@ -11982,7 +11962,7 @@
       "n_excluded_unverifiable": 0,
       "n_pairs": 171,
       "n_within": 25,
-      "p_permutation": 0.06269373062693731,
+      "p_permutation": 0.06109389061093891,
       "usable": true
      },
      "E1_S1": {

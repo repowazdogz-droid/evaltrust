@@ -112,11 +112,11 @@ interval would be anti-conservative.
 Error correlation is strong and universal. Mean phi is 0.567, 95% CI [0.483,
 0.638], and all 171 of 171 pairs have phi above zero (range 0.077 to 0.895). The
 pre-registered prediction was 0.15 to 0.35, so the author underestimated the
-effect. Because one judge selectively declined on hard items, its accuracy is
-biased upward, and that bias propagates into every pair it enters with a known
-sign that pushes error correlation toward zero. The measured phi is therefore a
-lower bound: a positive finding survives the bias rather than being produced by
-it.
+effect. Two judges (claude-sonnet-5 and gemini-2.5-pro) selectively declined on
+hard items, which biases their accuracy upward, and that bias propagates into
+every pair they enter with a known sign that pushes error correlation toward
+zero. The measured phi is therefore a lower bound: a positive finding survives
+the bias rather than being produced by it.
 
 The algebra holds. The raw correlation between kappa and mean accuracy is 0.824.
 The correlation between excess agreement and mean accuracy is 0.077. Removing the
