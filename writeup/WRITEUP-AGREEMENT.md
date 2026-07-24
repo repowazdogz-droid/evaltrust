@@ -150,8 +150,8 @@ kind of tidy number that should be interrogated. Most judges here are lenient (1
 of 19 have a positive bias toward passing), and two lenient judges agree on wrong
 answers often, so some of phi could be shared bias direction rather than shared
 item-level mistakes. It is partly that: the correlation between how similar two
-judges' biases are and their phi is strong (-0.856, so similar-bias pairs
-correlate more). But phi computed on correct-only items, where shared leniency
+judges' biases are and their phi is strong (-0.803 across the 171 admissible pairs, so
+similar-bias pairs correlate more). But phi computed on correct-only items, where shared leniency
 cannot operate, is still 0.307. A pure-leniency account cannot produce that. The
 error correlation is real and partly, not wholly, explained by shared bias
 direction. The probe is committed as `scripts/agreement/probe_phi_mechanism.py`.
@@ -214,7 +214,7 @@ does not depend on the mechanism is the pre-registered result above.
 
 Experiment 1's error-correlation claim would be undercut if a roster with a wider
 accuracy spread, or one that is not almost uniformly lenient, produced mean phi
-near zero; the -0.856 bias-similarity correlation says leniency is doing part of
+near zero; the -0.803 bias-similarity correlation says leniency is doing part of
 the work, and a bias-balanced roster is the test. The domain result would be
 undercut if phi collapsed on a third domain with a different answer format. The
 agreement-does-not-admit-low-accuracy null is specific to a roster of capable

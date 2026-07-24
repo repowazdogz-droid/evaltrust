@@ -36,7 +36,11 @@ def main() -> dict:
     v = load_verdicts(DATA)
     names = [m.name for m in ALL_SCORERS]
 
-    ps = [p for p in all_pairs(judged, v, names, listwise=True) if p.phi_defined]
+    # Admissible pairs only (controls excluded), so the headline mean matches the
+    # report's E1-P2a figure rather than being dragged down by control pairs.
+    ps = [p for p in all_pairs(judged, v, names, listwise=True)
+          if p.phi_defined and p.judge_a not in ADVERSARIAL_JUDGES
+          and p.judge_b not in ADVERSARIAL_JUDGES]
     js = per_judge(judged, v, names)
     bias = {k: s.bias for k, s in js.items()}
 
