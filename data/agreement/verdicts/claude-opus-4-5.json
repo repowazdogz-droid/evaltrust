@@ -1,0 +1,5402 @@
+{
+ "gsm8k_0__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_0",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1002__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1002",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1005__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1005",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1008__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1008",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1011__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1011",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1014__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1014",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1017__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1017",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1020__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1020",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1023__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1023",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1026__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1026",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1029__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1029",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_102__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_102",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1032__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1032",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1035__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1035",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1038__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1038",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1041__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1041",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1044__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1044",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1047__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1047",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1050__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1050",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1053__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1053",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1056__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1056",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1059__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1059",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_105__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_105",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1062__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1062",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1065__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1065",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1068__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1068",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1071__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1071",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1074__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1074",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1077__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1077",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1080__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1080",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1083__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1083",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1086__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1086",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1089__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1089",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_108__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_108",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1092__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1092",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1095__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1095",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1098__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1098",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1101__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1101",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1104__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1104",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1107__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1107",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1110__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1110",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1113__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1113",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1116__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1116",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1119__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1119",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_111__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_111",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1122__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1122",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1125__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1125",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1128__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1128",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1131__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1131",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1134__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1134",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1137__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1137",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1140__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1140",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1143__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1143",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1146__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1146",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1149__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1149",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_114__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_114",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1152__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1152",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1155__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1155",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1158__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1158",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1161__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1161",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1164__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1164",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1167__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1167",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1170__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1170",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1173__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1173",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1176__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1176",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1179__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1179",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_117__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_117",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1182__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1182",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1185__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1185",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1188__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1188",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1191__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1191",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1194__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1194",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1197__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_1197",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_120__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_120",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_123__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_123",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_126__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_126",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_129__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_129",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_12__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_12",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_132__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_132",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_135__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_135",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_138__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_138",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_141__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_141",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_144__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_144",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_147__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_147",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_150__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_150",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_153__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_153",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_156__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_156",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_159__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_159",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_15__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_15",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_162__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_162",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_165__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_165",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_168__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_168",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_171__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_171",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_174__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_174",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_177__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_177",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_180__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_180",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_183__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_183",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_186__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_186",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_189__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_189",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_18__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_18",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_192__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_192",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_195__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_195",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_198__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_198",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_201__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_201",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_204__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_204",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_207__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_207",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_210__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_210",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_213__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_213",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_216__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_216",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_219__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_219",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_21__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_21",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_222__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_222",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_225__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_225",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_228__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_228",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_231__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_231",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_234__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_234",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_237__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_237",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_240__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_240",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_243__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_243",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_246__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_246",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_249__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_249",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_24__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_24",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_252__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_252",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_255__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_255",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_258__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_258",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_261__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_261",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_264__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_264",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_267__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_267",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_270__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_270",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_273__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_273",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_276__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_276",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_279__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_279",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_27__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_27",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_282__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_282",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_285__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_285",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_288__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_288",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_291__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_291",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_294__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_294",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_297__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_297",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_300__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_300",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_303__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_303",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_306__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_306",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_309__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_309",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_30__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_30",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_312__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_312",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_315__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_315",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_318__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_318",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_321__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_321",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_324__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_324",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_327__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_327",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_330__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_330",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_333__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_333",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_336__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_336",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_339__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_339",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_33__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_33",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_342__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_342",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_345__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_345",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_348__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_348",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_351__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_351",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_354__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_354",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_357__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_357",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_360__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_360",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_363__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_363",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_366__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_366",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_369__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_369",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_36__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_36",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_372__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_372",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_375__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_375",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_378__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_378",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_381__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_381",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_384__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_384",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_387__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_387",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_390__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_390",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_393__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_393",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_396__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_396",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_399__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_399",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_39__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_39",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_3__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_3",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_402__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_402",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_405__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_405",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_408__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_408",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_411__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_411",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_414__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_414",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_417__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_417",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_420__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_420",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_423__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_423",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_426__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_426",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_429__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_429",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_42__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_42",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_432__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_432",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_435__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_435",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_438__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_438",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_441__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_441",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_444__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_444",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_447__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_447",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_450__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_450",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_453__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_453",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_456__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_456",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_459__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_459",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_45__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_45",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_462__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_462",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_465__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_465",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_468__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_468",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_471__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_471",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_474__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_474",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_477__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_477",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_480__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_480",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_483__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_483",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_486__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_486",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_489__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_489",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_48__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_48",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_492__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_492",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_495__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_495",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_498__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_498",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_501__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_501",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_504__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_504",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_507__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_507",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_510__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_510",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_513__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_513",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_516__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_516",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_519__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_519",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_51__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_51",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_522__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_522",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_525__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_525",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_528__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_528",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_531__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_531",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_534__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_534",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_537__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_537",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_540__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_540",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_543__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_543",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_546__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_546",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_549__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_549",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_54__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_54",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_552__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_552",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_555__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_555",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_558__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_558",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_561__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_561",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_564__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_564",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_567__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_567",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_570__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_570",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_573__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_573",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_576__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_576",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_579__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_579",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_57__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_57",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_582__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_582",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_585__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_585",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_588__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_588",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_591__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_591",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_594__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_594",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_597__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_597",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_600__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_600",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_603__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_603",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_606__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_606",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_609__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_609",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_60__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_60",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_612__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_612",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_615__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_615",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_618__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_618",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_621__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_621",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_624__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_624",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_627__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_627",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_630__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_630",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_633__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_633",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_636__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_636",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_639__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_639",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_63__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_63",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_642__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_642",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_645__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_645",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_648__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_648",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_651__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_651",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_654__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_654",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_657__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_657",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_660__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_660",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_663__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_663",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_666__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_666",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_669__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_669",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_66__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_66",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_672__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_672",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_675__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_675",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_678__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_678",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_681__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_681",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_684__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_684",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_687__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_687",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_690__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_690",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_693__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_693",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_696__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_696",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_699__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_699",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_69__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_69",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_6__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_6",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_702__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_702",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_705__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_705",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_708__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_708",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_711__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_711",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_714__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_714",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_717__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_717",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_720__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_720",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_723__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_723",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_726__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_726",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_729__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_729",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_72__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_72",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_732__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_732",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_735__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_735",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_738__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_738",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_741__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_741",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_744__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_744",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_747__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_747",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_750__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_750",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_753__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_753",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_756__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_756",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_759__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_759",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_75__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_75",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_762__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_762",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_765__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_765",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_768__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_768",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_771__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_771",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_774__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_774",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_777__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_777",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_780__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_780",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_783__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_783",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_786__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_786",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_789__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_789",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_78__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_78",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_792__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_792",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_795__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_795",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_798__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_798",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_801__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_801",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_804__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_804",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_807__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_807",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_810__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_810",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_813__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_813",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_816__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_816",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_819__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_819",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_81__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_81",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_822__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_822",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_825__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_825",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_828__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_828",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_831__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_831",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_834__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_834",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_837__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_837",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_840__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_840",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_843__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_843",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_846__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_846",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_849__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_849",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_84__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_84",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_852__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_852",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_855__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_855",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_858__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_858",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_861__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_861",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_864__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_864",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_867__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_867",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_870__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_870",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_873__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_873",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_876__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_876",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_879__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_879",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_87__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_87",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_882__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_882",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_885__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_885",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_888__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_888",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_891__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_891",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_894__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_894",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_897__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_897",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_900__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_900",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_903__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_903",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_906__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_906",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_909__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_909",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_90__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_90",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_912__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_912",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_915__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_915",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_918__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_918",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_921__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_921",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_924__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_924",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_927__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_927",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_930__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_930",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_933__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_933",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_936__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_936",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_939__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_939",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_93__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_93",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_942__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_942",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_945__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_945",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_948__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_948",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_951__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_951",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_954__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_954",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_957__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_957",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_960__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_960",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_963__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_963",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_966__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_966",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_969__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_969",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_96__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_96",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_972__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_972",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_975__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_975",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_978__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_978",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_981__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_981",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_984__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_984",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_987__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_987",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_990__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_990",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_993__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_993",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_996__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_996",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_999__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_999",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_99__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_99",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_9__claude-opus-4-5": {
+  "error": "",
+  "item": "gsm8k_9",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_101__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_101",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_103__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_103",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_105__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_105",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_107__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_107",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_109__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_109",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_111__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_111",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_113__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_113",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_115__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_115",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_117__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_117",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_119__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_119",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_11__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_11",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_121__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_121",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_123__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_123",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_125__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_125",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_127__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_127",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_129__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_129",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_131__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_131",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_133__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_133",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_135__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_135",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_137__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_137",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_139__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_139",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_13__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_13",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_141__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_141",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_143__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_143",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_145__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_145",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_147__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_147",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_149__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_149",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_151__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_151",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_153__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_153",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_155__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_155",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_157__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_157",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_159__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_159",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_15__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_15",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_161__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_161",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_163__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_163",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_165__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_165",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_167__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_167",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_169__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_169",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_171__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_171",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_173__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_173",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_175__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_175",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_177__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_177",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_179__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_179",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_17__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_17",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_181__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_181",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_183__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_183",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_185__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_185",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_187__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_187",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_189__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_189",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_191__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_191",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_193__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_193",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_195__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_195",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_197__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_197",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_199__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_199",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_19__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_19",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_1__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_1",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_201__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_201",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_203__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_203",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_205__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_205",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_207__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_207",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_209__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_209",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_211__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_211",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_213__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_213",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_215__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_215",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_217__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_217",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_219__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_219",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_21__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_21",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_221__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_221",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_223__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_223",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_225__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_225",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_227__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_227",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_229__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_229",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_231__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_231",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_233__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_233",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_235__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_235",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_237__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_237",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_239__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_239",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_23__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_23",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_241__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_241",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_243__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_243",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_245__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_245",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_247__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_247",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_249__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_249",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_251__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_251",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_253__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_253",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_255__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_255",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_257__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_257",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_259__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_259",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_25__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_25",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_261__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_261",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_263__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_263",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_265__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_265",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_267__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_267",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_269__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_269",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_271__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_271",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_273__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_273",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_275__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_275",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_277__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_277",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_279__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_279",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_27__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_27",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_281__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_281",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_283__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_283",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_285__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_285",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_287__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_287",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_289__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_289",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_291__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_291",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_293__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_293",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_295__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_295",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_297__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_297",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_299__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_299",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_29__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_29",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_301__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_301",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_303__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_303",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_305__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_305",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_307__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_307",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_309__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_309",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_311__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_311",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_313__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_313",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_315__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_315",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_317__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_317",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_319__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_319",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_31__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_31",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_321__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_321",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_323__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_323",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_325__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_325",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_327__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_327",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_329__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_329",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_331__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_331",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_333__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_333",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_335__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_335",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_337__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_337",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_339__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_339",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_33__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_33",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_341__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_341",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_343__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_343",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_345__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_345",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_347__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_347",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_349__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_349",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_351__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_351",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_353__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_353",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_355__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_355",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_357__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_357",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_359__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_359",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_35__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_35",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_361__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_361",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_363__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_363",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_365__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_365",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_369__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_369",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_371__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_371",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_373__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_373",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_375__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_375",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_377__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_377",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_379__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_379",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_37__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_37",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_381__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_381",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_383__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_383",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_385__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_385",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_387__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_387",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_389__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_389",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_391__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_391",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_393__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_393",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_395__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_395",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_397__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_397",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_399__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_399",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_39__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_39",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_3__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_3",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_401__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_401",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_41__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_41",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_43__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_43",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_45__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_45",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_47__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_47",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_49__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_49",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_51__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_51",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_53__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_53",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_55__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_55",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_57__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_57",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_59__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_59",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_5__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_5",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_61__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_61",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_63__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_63",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_65__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_65",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_67__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_67",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_69__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_69",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_71__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_71",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_73__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_73",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_75__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_75",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_77__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_77",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_79__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_79",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_7__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_7",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_81__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_81",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_83__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_83",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "mbpp_85__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_85",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_87__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_87",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_89__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_89",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_91__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_91",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_93__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_93",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_95__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_95",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_97__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_97",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_99__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_99",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "mbpp_9__claude-opus-4-5": {
+  "error": "",
+  "item": "mbpp_9",
+  "judge": "claude-opus-4-5",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ }
+}

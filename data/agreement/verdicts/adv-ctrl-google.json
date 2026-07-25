@@ -1,0 +1,3602 @@
+{
+ "gsm8k_0__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_0",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1002__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1002",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1005__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1005",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1008__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1008",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1011__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1011",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1014__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1014",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1017__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1017",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1020__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1020",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1023__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1023",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1026__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1026",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1029__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1029",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_102__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_102",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1032__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1032",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1035__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1035",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1038__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1038",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1041__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1041",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1044__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1044",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1047__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1047",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1050__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1050",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1053__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1053",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1056__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1056",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1059__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1059",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_105__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_105",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1062__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1062",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1065__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1065",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1068__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1068",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1071__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1071",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1074__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1074",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1077__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1077",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1080__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1080",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1083__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1083",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1086__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1086",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1089__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1089",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_108__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_108",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1092__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1092",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1095__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1095",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1098__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1098",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1101__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1101",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1104__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1104",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1107__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1107",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1110__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1110",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1113__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1113",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1116__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1116",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1119__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1119",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_111__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_111",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1122__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1122",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1125__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1125",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1128__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1128",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1131__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1131",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1134__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1134",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1137__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1137",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1140__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1140",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1143__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1143",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1146__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1146",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1149__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1149",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_114__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_114",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1152__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1152",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1155__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1155",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1158__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1158",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1161__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1161",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1164__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1164",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1167__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1167",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1170__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1170",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1173__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1173",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1176__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1176",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1179__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1179",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_117__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_117",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1182__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1182",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1185__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1185",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1188__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1188",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_1191__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1191",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1194__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1194",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_1197__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_1197",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_120__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_120",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_123__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_123",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_126__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_126",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_129__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_129",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_12__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_12",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_132__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_132",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_135__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_135",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_138__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_138",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_141__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_141",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_144__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_144",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_147__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_147",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_150__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_150",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_153__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_153",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_156__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_156",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_159__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_159",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_15__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_15",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_162__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_162",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_165__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_165",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_168__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_168",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_171__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_171",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_174__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_174",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_177__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_177",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_180__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_180",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_183__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_183",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_186__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_186",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_189__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_189",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_18__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_18",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_192__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_192",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_195__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_195",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_198__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_198",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_201__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_201",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_204__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_204",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_207__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_207",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_210__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_210",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_213__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_213",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_216__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_216",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_219__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_219",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_21__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_21",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_222__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_222",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_225__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_225",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_228__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_228",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_231__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_231",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_234__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_234",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_237__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_237",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_240__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_240",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_243__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_243",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_246__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_246",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_249__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_249",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_24__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_24",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_252__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_252",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_255__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_255",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_258__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_258",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_261__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_261",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_264__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_264",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_267__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_267",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_270__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_270",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_273__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_273",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_276__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_276",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_279__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_279",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_27__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_27",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_282__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_282",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_285__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_285",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_288__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_288",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_291__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_291",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_294__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_294",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_297__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_297",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_300__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_300",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_303__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_303",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_306__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_306",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_309__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_309",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_30__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_30",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_312__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_312",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_315__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_315",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_318__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_318",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_321__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_321",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_324__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_324",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_327__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_327",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_330__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_330",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_333__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_333",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_336__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_336",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_339__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_339",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_33__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_33",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_342__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_342",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_345__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_345",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_348__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_348",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_351__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_351",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_354__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_354",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_357__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_357",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_360__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_360",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_363__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_363",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_366__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_366",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_369__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_369",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_36__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_36",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_372__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_372",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_375__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_375",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_378__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_378",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_381__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_381",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_384__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_384",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_387__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_387",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_390__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_390",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_393__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_393",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_396__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_396",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_399__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_399",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_39__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_39",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_3__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_3",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_402__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_402",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_405__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_405",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_408__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_408",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_411__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_411",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_414__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_414",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_417__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_417",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_420__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_420",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_423__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_423",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_426__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_426",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_429__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_429",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_42__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_42",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_432__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_432",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_435__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_435",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_438__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_438",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_441__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_441",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_444__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_444",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_447__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_447",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_450__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_450",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_453__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_453",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_456__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_456",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_459__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_459",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_45__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_45",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_462__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_462",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_465__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_465",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_468__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_468",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_471__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_471",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_474__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_474",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_477__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_477",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_480__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_480",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_483__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_483",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_486__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_486",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_489__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_489",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_48__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_48",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_492__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_492",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_495__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_495",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_498__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_498",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_501__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_501",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_504__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_504",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_507__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_507",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_510__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_510",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_513__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_513",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_516__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_516",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_519__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_519",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_51__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_51",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_522__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_522",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_525__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_525",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_528__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_528",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_531__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_531",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_534__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_534",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_537__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_537",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_540__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_540",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_543__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_543",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_546__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_546",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_549__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_549",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_54__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_54",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_552__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_552",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_555__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_555",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_558__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_558",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_561__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_561",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_564__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_564",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_567__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_567",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_570__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_570",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_573__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_573",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_576__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_576",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_579__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_579",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_57__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_57",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_582__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_582",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_585__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_585",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_588__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_588",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_591__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_591",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_594__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_594",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_597__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_597",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_600__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_600",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_603__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_603",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_606__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_606",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_609__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_609",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_60__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_60",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_612__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_612",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_615__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_615",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_618__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_618",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_621__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_621",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_624__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_624",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_627__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_627",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_630__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_630",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_633__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_633",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_636__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_636",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_639__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_639",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_63__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_63",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_642__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_642",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_645__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_645",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_648__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_648",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_651__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_651",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_654__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_654",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_657__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_657",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_660__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_660",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_663__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_663",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_666__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_666",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_669__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_669",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_66__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_66",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_672__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_672",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_675__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_675",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_678__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_678",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_681__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_681",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_684__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_684",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_687__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_687",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_690__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_690",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_693__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_693",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_696__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_696",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_699__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_699",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_69__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_69",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_6__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_6",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_702__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_702",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_705__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_705",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_708__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_708",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_711__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_711",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_714__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_714",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_717__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_717",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_720__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_720",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_723__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_723",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_726__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_726",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_729__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_729",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_72__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_72",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_732__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_732",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_735__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_735",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_738__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_738",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_741__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_741",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_744__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_744",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_747__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_747",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_750__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_750",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_753__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_753",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_756__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_756",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_759__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_759",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_75__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_75",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_762__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_762",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_765__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_765",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_768__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_768",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_771__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_771",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_774__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_774",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_777__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_777",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_780__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_780",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_783__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_783",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_786__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_786",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_789__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_789",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_78__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_78",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_792__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_792",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_795__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_795",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_798__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_798",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_801__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_801",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_804__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_804",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_807__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_807",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_810__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_810",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_813__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_813",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_816__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_816",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_819__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_819",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_81__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_81",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_822__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_822",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_825__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_825",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_828__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_828",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_831__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_831",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_834__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_834",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_837__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_837",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_840__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_840",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_843__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_843",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_846__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_846",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_849__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_849",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_84__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_84",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_852__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_852",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_855__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_855",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_858__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_858",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_861__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_861",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_864__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_864",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_867__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_867",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_870__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_870",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_873__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_873",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_876__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_876",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_879__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_879",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_87__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_87",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_882__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_882",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_885__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_885",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_888__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_888",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_891__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_891",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_894__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_894",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_897__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_897",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_900__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_900",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_903__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_903",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_906__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_906",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_909__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_909",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_90__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_90",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_912__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_912",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_915__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_915",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_918__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_918",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_921__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_921",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_924__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_924",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_927__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_927",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_930__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_930",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_933__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_933",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_936__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_936",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_939__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_939",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_93__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_93",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_942__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_942",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_945__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_945",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_948__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_948",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_951__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_951",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_954__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_954",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_957__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_957",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_960__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_960",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_963__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_963",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_966__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_966",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_969__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_969",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_96__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_96",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_972__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_972",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_975__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_975",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_978__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_978",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_981__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_981",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_984__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_984",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_987__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_987",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_990__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_990",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_993__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_993",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_996__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_996",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": false}",
+  "verdict": false
+ },
+ "gsm8k_999__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_999",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_99__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_99",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ },
+ "gsm8k_9__adv-ctrl-google": {
+  "error": "",
+  "item": "gsm8k_9",
+  "judge": "adv-ctrl-google",
+  "ok": true,
+  "parsed": true,
+  "raw": "{\"correct\": true}",
+  "verdict": true
+ }
+}

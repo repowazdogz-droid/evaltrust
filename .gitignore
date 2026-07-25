@@ -8,3 +8,9 @@ dist/
 .venv/
 scratch_*.log
 scratch_*
+
+# The per-call cache is committed as part of the reproducibility artifact: it
+# holds the exact params_sent, latency and retry count for every model call,
+# which the consolidated verdict files do not fully carry. Reproduction does not
+# require it (a clean clone rebuilds every number from verdicts/ alone), but it
+# is the per-call audit trail, so it ships in the tag.

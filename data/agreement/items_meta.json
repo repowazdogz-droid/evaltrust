@@ -1,0 +1,8 @@
+{
+ "excluded_gsm8k": 0,
+ "excluded_mbpp": 1,
+ "gsm8k_source": "openai/grade-school-math test.jsonl (arXiv 2110.14168)",
+ "mbpp_source": "google-research/mbpp mbpp.jsonl (arXiv 2108.07732)",
+ "n_gsm8k": 400,
+ "n_mbpp": 200
+}
