@@ -9,7 +9,8 @@ dist/
 scratch_*.log
 scratch_*
 
-# Per-call resume cache (17MB of tiny files). The published raw data is the
-# consolidated answers.json / verdicts.json / meta_verdicts.json, which carry
-# the verbatim model outputs.
-data/agreement/cache/
+# The per-call cache is committed as part of the reproducibility artifact: it
+# holds the exact params_sent, latency and retry count for every model call,
+# which the consolidated verdict files do not fully carry. Reproduction does not
+# require it (a clean clone rebuilds every number from verdicts/ alone), but it
+# is the per-call audit trail, so it ships in the tag.
