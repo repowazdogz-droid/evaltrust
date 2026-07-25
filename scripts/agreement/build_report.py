@@ -241,6 +241,19 @@ def main() -> None:
         return
 
     # ---------------- Item-set specification ----------------
+    # Naive pair-level bootstrap CI, stored so the writeup's clustered-vs-naive
+    # contrast (check 3) is a backed, sweep-checked figure rather than prose.
+    import numpy as _np
+    _ps = [pp for pp in A.all_pairs(judged, verdicts, ALL_JUDGE_NAMES, listwise=True)
+           if pp.phi_defined and A.admissible(pp)]
+    if _ps:
+        _phis = _np.array([pp.phi for pp in _ps]); _rng = _np.random.default_rng(20260721)
+        _naive = _np.array([_rng.choice(_phis, size=len(_phis), replace=True).mean()
+                            for _ in range(5000)])
+        _nlo, _nhi = float(_np.percentile(_naive, 2.5)), float(_np.percentile(_naive, 97.5))
+        _cl = rep["e1"].get("pairs", {})
+        rep.setdefault("e1", {})["p2a_naive_pair_ci"] = {
+            "ci95": [_nlo, _nhi], "width": _nhi - _nlo}
     lw = A.listwise_item_set(judged, verdicts, ALL_JUDGE_NAMES)
     rep["e1"]["item_set"] = lw
     w("\n---\n\n## Item-set specification: listwise-complete (primary)\n")

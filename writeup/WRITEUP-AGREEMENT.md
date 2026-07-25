@@ -106,8 +106,15 @@ verdict; the commit history is the timestamp.
 
 19 judges, 171 admissible pairs, computed on the 540 items every judge scored
 (listwise-complete). Confidence intervals come from a judge-level bootstrap
-because the 171 pairs are functions of only 19 judges; a naive pair-level
-interval would be anti-conservative.
+(resample the 19 judges with replacement, recompute the statistic over the pairs
+within each resample) because the 171 pairs are functions of only 19 judges. A
+naive bootstrap that resamples the 171 pairs as if independent gives [0.545,
+0.588] for mean phi; the judge-clustered interval reported below is [0.483,
+0.638], 3.7 times wider, and it is the one used throughout. The clustering is
+over 19 judges, which is a small number of clusters, so the interval is honest
+about the dependence but its own coverage is approximate; the reported effect
+sits far enough from zero (lower bound 0.483) that the conclusion does not rest
+on exact coverage. `scripts/agreement/check_clustering.py` computes both.
 
 Error correlation is strong and universal. Mean phi is 0.567, 95% CI [0.483,
 0.638], and all 171 of 171 pairs have phi above zero (range 0.077 to 0.895). The
@@ -189,9 +196,14 @@ A related meta-judge catches fewer of the judge's errors. On false passes, which
 is where these lenient judges make most of their errors, the related-minus-
 unrelated difference is -0.102, 95% CI [-0.151, -0.051], sign-flip p 0.0107, and
 9 of 10 meta-judges are individually negative. On errors in either direction the
-difference is -0.106 [-0.160, -0.049], p 0.0130. This confirms the pre-registered
-hypothesis, and the author's committed prediction (same-vendor catches 10 to 25
-percentage points fewer, concentrated on false passes) is correct. The direction
+difference is -0.106 [-0.160, -0.049], p 0.0130. The interval bootstraps the 10
+per-meta-judge paired differences, so it clusters at the meta-judge level rather
+than treating the 60 cells as independent; with only 10 clusters the sign-flip
+permutation p, which is exact under exchangeability of the pairing, is the
+primary inference and the bootstrap interval is the supporting one, and the two
+agree. This confirms the pre-registered hypothesis, and the author's committed
+prediction (same-vendor catches 10 to 25 percentage points fewer, concentrated on
+false passes) is correct. The direction
 supports the cross-family-better result and runs against the in-lineage-better
 one, with the calibration caveat above.
 

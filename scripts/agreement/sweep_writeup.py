@@ -44,6 +44,8 @@ MAP = {
     "mean phi": (0.567, f"{P}.E1_P2a.mean_phi", 0.001),
     "mean phi incl controls": (0.477, f"{P}.E1_P2a.mean_phi_incl_controls", 0.001),
     "pairs incl controls": (210, f"{P}.E1_P2a.n_pairs_incl_controls", 0),
+    "naive CI low": (0.545, "e1.p2a_naive_pair_ci.ci95[0]", 0.003),
+    "naive CI high": (0.588, "e1.p2a_naive_pair_ci.ci95[1]", 0.003),
     "phi CI low": (0.483, f"{P}.E1_P2a.ci95_judge_level[0]", 0.001),
     "phi CI high": (0.638, f"{P}.E1_P2a.ci95_judge_level[1]", 0.001),
     "phi range min": (0.077, f"{P}.E1_P2a.min_phi", 0.001),
@@ -109,13 +111,18 @@ MAP = {
     "MBPP n items": (200, "corpus.by_domain.mbpp.n", 0),
     "E2 total cells": (60, None, 0),
     "E2 n meta-judges": (10, None, 0),
+    "width ratio": (3.7, None, 0.05),
 }
 
 
 def main() -> int:
     mismatches = []
     used_values = set()
-    STRUCTURAL = {"E2 total cells": 60, "E2 n meta-judges": 10}
+    _cw = field(f"{P}.E1_P2a.ci95_judge_level")
+    _nw = field("e1.p2a_naive_pair_ci")
+    _ratio = round((_cw[1]-_cw[0]) / _nw["width"], 1)
+    STRUCTURAL = {"E2 total cells": 60, "E2 n meta-judges": 10,
+                  "width ratio": _ratio}
     for label, (written, path, tol) in MAP.items():
         if path is None:
             actual = STRUCTURAL[label]
