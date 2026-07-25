@@ -420,3 +420,36 @@ Precisely:
   complete, and the final report is built from scratch from the merged per-judge
   files. No number in the published report will have been computed before the
   fix.
+
+---
+
+## Close-out check: control-exclusion provenance (verdict: PRE-DATA)
+
+The E1-P2a headline (mean phi 0.567) excludes the two adversarial control judges.
+This was audited at close-out to establish whether that exclusion predates data.
+
+**Verdict: pre-data, by construction, not a post-hoc choice.**
+
+- The pre-registration (commit 4c4e389, before any judge verdict) defines the
+  per-pair metric in §5 over the judge roster, and introduces the two adversarial
+  controls separately in §8.4 as instruments that are "not evidence" and
+  "inadmissible". They were never members of the evidence roster.
+- The roster is 20 judges; C(20,2) = 190, the figure §5 states. The controls are
+  additional §8.4 instruments outside that count. In code, `CONTROLS` is a
+  separate tuple from `JUDGES`, and `adv-ctrl-*` is not in `JUDGES`.
+- The report's headline is 171 pairs = C(19,2) = the 20-judge roster minus the
+  tautological execution oracle (D7, separately provenanced). Controls were never
+  in the headline.
+
+**What did move this session, and it was not the headline.** The robustness probe
+`probe_phi_mechanism.py` initially printed 0.477 as its own top-line, because the
+probe iterated all pairs including controls. That was a probe display
+inconsistency, fixed so the probe matches the report's admissible 0.567. The
+report's E1-P2a always excluded controls via `admissible()`.
+
+**Transparency action taken anyway.** Even though the exclusion is pre-data, the
+all-pairs figure (0.477 over 210 pairs, controls included) is now stated in the
+writeup as a footnote and backed by report fields `mean_phi_incl_controls` /
+`n_pairs_incl_controls`, so the exclusion is visible rather than silent. The
+number that moves under the alternative specification is on the page next to the
+one that does not.

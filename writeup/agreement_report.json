@@ -777,9 +777,11 @@
      "frac_positive": 0.9883040935672515,
      "max_phi": 0.9055846001398667,
      "mean_phi": 0.43447388013763155,
+     "mean_phi_incl_controls": 0.36938378283619583,
      "median_phi": 0.4651202559844646,
      "min_phi": -0.12466233959261698,
      "n_pairs": 171,
+     "n_pairs_incl_controls": 210,
      "published_comparison": {
       "n_pairs_ours": 171,
       "note": "Even at full N this compares two different substrates and two different item populations. Proximity is consistency, not replication; distance is a substrate difference to explain, not a refutation. Compare the DISTRIBUTION of our per-pair phi against their reported mean, never point-to-point.",
@@ -4640,9 +4642,11 @@
       "frac_positive": 0.9883040935672515,
       "max_phi": 0.8949748726170506,
       "mean_phi": 0.4344388411358282,
+      "mean_phi_incl_controls": 0.3709929414189571,
       "median_phi": 0.47150862156155465,
       "min_phi": -0.11365488751956439,
       "n_pairs": 171,
+      "n_pairs_incl_controls": 210,
       "published_comparison": {
        "n_pairs_ours": 171,
        "note": "Even at full N this compares two different substrates and two different item populations. Proximity is consistency, not replication; distance is a substrate difference to explain, not a refutation. Compare the DISTRIBUTION of our per-pair phi against their reported mean, never point-to-point.",
@@ -4796,9 +4800,11 @@
      "frac_positive": 1.0,
      "max_phi": 0.9129231439513404,
      "mean_phi": 0.6917349702885354,
+     "mean_phi_incl_controls": 0.6917349702885354,
      "median_phi": 0.6890076901324791,
      "min_phi": 0.3530066190625952,
      "n_pairs": 171,
+     "n_pairs_incl_controls": 171,
      "published_comparison": {
       "n_pairs_ours": 171,
       "note": "Even at full N this compares two different substrates and two different item populations. Proximity is consistency, not replication; distance is a substrate difference to explain, not a refutation. Compare the DISTRIBUTION of our per-pair phi against their reported mean, never point-to-point.",
@@ -7982,9 +7988,11 @@
       "frac_positive": 1.0,
       "max_phi": 0.8654481868097083,
       "mean_phi": 0.5966624047139607,
+      "mean_phi_incl_controls": 0.5966624047139607,
       "median_phi": 0.5992232852654424,
       "min_phi": 0.17538178273296529,
       "n_pairs": 171,
+      "n_pairs_incl_controls": 171,
       "published_comparison": {
        "n_pairs_ours": 171,
        "note": "Even at full N this compares two different substrates and two different item populations. Proximity is consistency, not replication; distance is a substrate difference to explain, not a refutation. Compare the DISTRIBUTION of our per-pair phi against their reported mean, never point-to-point.",
@@ -8065,9 +8073,11 @@
      "frac_positive": 1.0,
      "max_phi": 0.8949023096672747,
      "mean_phi": 0.5672116443928951,
+     "mean_phi_incl_controls": 0.47747024801548194,
      "median_phi": 0.5977633562652218,
      "min_phi": 0.0767035491673171,
      "n_pairs": 171,
+     "n_pairs_incl_controls": 210,
      "published_comparison": {
       "n_pairs_ours": 171,
       "note": "Even at full N this compares two different substrates and two different item populations. Proximity is consistency, not replication; distance is a substrate difference to explain, not a refutation. Compare the DISTRIBUTION of our per-pair phi against their reported mean, never point-to-point.",
@@ -11928,9 +11938,11 @@
       "frac_positive": 1.0,
       "max_phi": 0.8885919358442048,
       "mean_phi": 0.5379118825078161,
+      "mean_phi_incl_controls": 0.45524956082186147,
       "median_phi": 0.5674955587378265,
       "min_phi": 0.08481106347341308,
       "n_pairs": 171,
+      "n_pairs_incl_controls": 210,
       "published_comparison": {
        "n_pairs_ours": 171,
        "note": "Even at full N this compares two different substrates and two different item populations. Proximity is consistency, not replication; distance is a substrate difference to explain, not a refutation. Compare the DISTRIBUTION of our per-pair phi against their reported mean, never point-to-point.",
@@ -14235,6 +14247,18 @@
    }
   },
   "endorsement_mechanism": {
+   "headroom_normalised": {
+    "ci95": [
+     -0.19565618852516906,
+     0.6376764691639502
+    ],
+    "mean_headroom_frac_on_correct": -0.000884780384780981,
+    "mean_headroom_frac_on_error": 0.20577063158019535,
+    "n_meta_judges": 10,
+    "p_signflip": 0.3945,
+    "paired_difference": 0.2066554119649764,
+    "usable": true
+   },
    "on_judge_correct": {
     "ci95": [
      -0.02713753154603639,

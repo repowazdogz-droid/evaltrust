@@ -118,6 +118,15 @@ every pair they enter with a known sign that pushes error correlation toward
 zero. The measured phi is therefore a lower bound: a positive finding survives
 the bias rather than being produced by it.
 
+The headline excludes the two adversarial control judges by pre-registered
+construction, not by a choice made after seeing the number. The pre-registration
+(§5) defines the per-pair metric over the bona fide judge roster; the controls
+are separate §8.4 instruments, introduced before any data as deliberately
+mis-prompted and explicitly not evidence. For the record, including them drags
+the mean to 0.477 over 210 pairs, because a sabotaged judge disagrees with
+everyone; that number is the wrong one for the same reason the controls exist,
+and it is reported here so the exclusion is visible rather than silent.
+
 The algebra holds. The raw correlation between kappa and mean accuracy is 0.824.
 The correlation between excess agreement and mean accuracy is 0.077. Removing the
 accuracy-determined component collapses the apparent relationship almost
@@ -134,8 +143,8 @@ designed.
 
 Lineage structure is directional but underpowered, as pre-registered.
 Within-vendor pairs have mean phi 0.610 against 0.560 across vendors, a difference
-of 0.051 (permutation p 0.102). For the open-weight judges where base lineage is
-verifiable, within-base is 0.708 against 0.633, a difference of 0.074 (p 0.148).
+of 0.051 (permutation p 0.103). For the open-weight judges where base lineage is
+verifiable, within-base is 0.708 against 0.633, a difference of 0.074 (p 0.144).
 Both differences fall inside the predicted range, but the comparison has few
 lineages, so this is underpowered to detect, not evidence of no effect.
 
@@ -202,13 +211,16 @@ it did not. A related meta-judge endorses the judge's verdict more often overall
 (+0.072, CI [+0.027, +0.118], p 0.027, ignoring ground truth). Two readings
 survive: uniform agreeableness (it agrees more with a related judge whether or
 not the verdict was right) and selective failure (it specifically misses a
-related judge's mistakes). The lift is larger on wrong verdicts than on correct
-ones, which looks like selective failure, but endorsement on correct verdicts is
-near ceiling, so there is far less room to move there and a smaller lift is what
-agreeableness would also produce. Normalising by available headroom gives 0.234
-against 0.115, difference +0.119, CI [-0.276, +0.572], p 0.645: uninformative.
-This design cannot separate the two, and no claim is made about which holds. What
-does not depend on the mechanism is the pre-registered result above.
+related judge's mistakes). The raw lift is larger on wrong verdicts (+0.107) than
+on correct ones (+0.017), which looks like selective failure, but endorsement on
+correct verdicts is near ceiling, so there is far less room to move there and a
+smaller lift is what agreeableness would also produce. Normalising each lift by
+the room available (one minus the unrelated baseline) gives 0.206 of headroom on
+errors against -0.001 on correct verdicts, a paired difference of +0.207, but the
+95% CI over 10 meta-judges is [-0.196, +0.638] (sign-flip p 0.395): the estimator
+is too noisy at this sample to distinguish the two mechanisms. This design cannot
+separate them, and no claim is made about which holds. What does not depend on the
+mechanism is the pre-registered result above.
 
 ## What would falsify the conclusions
 

@@ -417,7 +417,11 @@ def e1_p2a(ps: Sequence[PairStats], judges: Sequence[str]) -> dict[str, Any]:
 
     point, lo, hi = judge_level_bootstrap(bona_fide(judges), stat)
     phis = [p.phi for p in adm]
+    all_defined = [p.phi for p in ps if p.phi_defined]
+    mean_phi_incl_controls = float(np.mean(all_defined)) if all_defined else float("nan")
     return {"n_pairs": len(adm), "mean_phi": point,
+            "n_pairs_incl_controls": len(all_defined),
+            "mean_phi_incl_controls": mean_phi_incl_controls,
             "ci95_judge_level": [lo, hi],
             "median_phi": float(np.median(phis)) if phis else float("nan"),
             "min_phi": float(np.min(phis)) if phis else float("nan"),
@@ -720,6 +724,55 @@ def e2_endorsement_mechanism(meta_verdicts: dict, seed: int = 20260721) -> dict[
                 "p_signflip": float((np.abs(perm) >= abs(arr.mean()) - 1e-12).mean()),
                 "per_meta_judge": detail}
 
+    # Headroom normalisation: endorsement on correct verdicts sits near ceiling,
+    # so a raw lift there is not comparable to a raw lift on errors. Express each
+    # meta-judge's related-vs-unrelated lift as a fraction of the room available
+    # (1 - unrelated baseline), then contrast the two fractions. If this comes
+    # back significant, the effect is selective (bigger where the judge erred);
+    # if not, uniform agreeableness and selective failure are indistinguishable.
+    def headroom():
+        fe, fo = [], []
+        for m in sorted(agg):
+            def frac(sub):
+                a = agg[m].get(f"related:{sub}"); b = agg[m].get(f"unrelated:{sub}")
+                if not a or not b:
+                    return None
+                base = float(np.mean(b))
+                return (float(np.mean(a)) - base) / (1 - base) if base < 1 else None
+            ce, co = frac("on_judge_error"), frac("on_judge_correct")
+            if ce is not None:
+                fe.append(ce)
+            if co is not None:
+                fo.append(co)
+        # paired difference over meta-judges that have both fractions
+        pairs = []
+        for m in sorted(agg):
+            def frac(sub):
+                a = agg[m].get(f"related:{sub}"); b = agg[m].get(f"unrelated:{sub}")
+                if not a or not b:
+                    return None
+                base = float(np.mean(b))
+                return (float(np.mean(a)) - base) / (1 - base) if base < 1 else None
+            ce, co = frac("on_judge_error"), frac("on_judge_correct")
+            if ce is not None and co is not None:
+                pairs.append(ce - co)
+        if not pairs:
+            return {"usable": False}
+        arr = np.asarray(pairs)
+        rng = np.random.default_rng(seed)
+        boot = np.array([rng.choice(arr, size=len(arr), replace=True).mean()
+                         for _ in range(10000)])
+        perm = np.array([(arr * rng.choice([-1, 1], size=len(arr))).mean()
+                         for _ in range(10000)])
+        return {"usable": True,
+                "mean_headroom_frac_on_error": float(np.mean(fe)) if fe else float("nan"),
+                "mean_headroom_frac_on_correct": float(np.mean(fo)) if fo else float("nan"),
+                "paired_difference": float(arr.mean()),
+                "ci95": [float(np.percentile(boot, 2.5)), float(np.percentile(boot, 97.5))],
+                "p_signflip": float((np.abs(perm) >= abs(arr.mean()) - 1e-12).mean()),
+                "n_meta_judges": len(arr)}
+
     return {"overall": contrast(),
             "on_judge_error": contrast(":on_judge_error"),
-            "on_judge_correct": contrast(":on_judge_correct")}
+            "on_judge_correct": contrast(":on_judge_correct"),
+            "headroom_normalised": headroom()}
