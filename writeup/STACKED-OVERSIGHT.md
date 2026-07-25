@@ -1,5 +1,11 @@
 # Does stacked oversight inherit the bias it should catch?
 
+> **Superseded.** This is the pre-data method draft for Experiment 2, kept as a
+> historical artifact (its content predates any judge verdict). The final combined
+> writeup with results for both experiments is
+> [`WRITEUP-AGREEMENT.md`](WRITEUP-AGREEMENT.md). Read that one; this file is here
+> only to show what was committed before the data existed.
+
 *Draft — results sections are filled from `agreement_report.md` after data
 collection. Everything below the results marker is written pre-data.*
 
