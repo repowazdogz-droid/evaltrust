@@ -2,20 +2,41 @@
 
 **A reliability benchmark for agent *evaluation* — not agent capability.**
 
-> **Study in progress: stacked oversight.** A pre-registered two-experiment study
-> on whether a meta-judge inherits the bias of the judge it checks lives in
-> [`PREREGISTRATION.md`](PREREGISTRATION.md) (+ [amendment 01](PREREGISTRATION-AMENDMENT-01.md)),
-> with method and boundaries in [`writeup/STACKED-OVERSIGHT.md`](writeup/STACKED-OVERSIGHT.md).
-> The pre-registration was committed before any data was generated; the amendment
-> — demoting experiment 1 to a replication after a prior-art search found it
-> occupied — was committed before any judge verdict existed. Both are in history.
->
-> One result there is analytic and worth stating on its own: for binary verdicts
-> against binary truth, two judges that are both wrong on an item **must** agree
-> on it, so `P_agree ≥ accA + accB − 1`. Agreement is therefore not free to vary
-> independently of accuracy, and a reported correlation between them is partly
-> algebra. What *is* free is `excess = P_agree − P_independent = 2·Cov(a,b)` —
-> the judges' error correlation.
+## Agreement and accuracy study — claims map
+
+A pre-registered two-experiment study on LLM-as-judge reliability. Method and
+boundaries: [`writeup/WRITEUP-AGREEMENT.md`](writeup/WRITEUP-AGREEMENT.md).
+Pre-registration and its two amendments were each committed before the data they
+govern existed ([`PREREGISTRATION.md`](PREREGISTRATION.md),
+[01](PREREGISTRATION-AMENDMENT-01.md), [02](PREREGISTRATION-AMENDMENT-02.md)); every
+departure with its timing is in [`DEVIATIONS.md`](DEVIATIONS.md); every cited source
+and how it was verified is in [`CITATIONS.md`](CITATIONS.md).
+
+Each headline below names the exact report field that produces it and the test or
+script that guards it. Every number recomputes from committed raw model outputs
+with no model access: `python scripts/agreement/build_report.py`, then
+`python scripts/agreement/sweep_writeup.py` checks the writeup against the report
+mechanically.
+
+| Headline | Value | Report field (`writeup/agreement_report.json`) | Backed / guarded by |
+|---|---|---|---|
+| Judge errors are strongly correlated | mean phi 0.567, 95% CI [0.483, 0.638], 171/171 pairs positive | `e1.pairs.POOLED.E1_P2a.mean_phi`, `.ci95_judge_level` | `test_phi_recovery`, `test_excess_equals_twice_covariance`; CI is judge-clustered, `check_clustering.py` |
+| "Agreement tracks accuracy" is mostly algebra | corr(kappa, acc) 0.824 collapses to corr(excess, acc) 0.077 | `e1.pairs.POOLED.E1_S1.pearson_kappa_vs_meanacc`, `.pearson_excess_vs_meanacc` | `test_agreement_floor_never_violated`, `test_independent_errors_force_kappa_accuracy_correlation` |
+| High agreement did not admit low accuracy (this roster) | 18 kappa≥0.8 pairs, min mean acc 0.881; control fired | `e1.pairs.POOLED.E1_P1` | `scope-of-defeat` admissibility fixed pre-data; adversarial control detected |
+| Domain shift holds | GSM8K phi 0.434, MBPP phi 0.692 | `e1.pairs.{GSM8K,MBPP}.E1_P2a.mean_phi` | listwise intersection excludes controls, `test_listwise_intersection_excludes_controls` |
+| A related meta-judge catches fewer errors | false passes −0.102, 95% CI [−0.151, −0.051], p 0.0107 | `e2.contrasts.catch_false_pass.paired` | meta-judge-clustered bootstrap + sign-flip permutation; `check_clustering.py` |
+| Mechanism (agreeableness vs selective failure) is open | headroom diff +0.207, CI [−0.196, +0.638], p 0.395 | `e2.endorsement_mechanism.headroom_normalised` | reported as inconclusive, not as a finding |
+
+The load-bearing analytic result, stated on its own: for binary verdicts against
+binary truth, two judges both wrong on an item **must** agree on it, so
+`P_agree ≥ accA + accB − 1`. Agreement is therefore not free to vary independently
+of accuracy, and a raw kappa-accuracy correlation is partly forced. What *is* free
+is `excess = P_agree − P_independent = 2·Cov(a,b)`, the error correlation.
+
+What this does **not** establish: it is not a capability benchmark (facts about
+600 items and these judge checkpoints); "shares a base model" is a verifiable
+claim only for the open-weight judges and a declared-vendor proxy otherwise;
+ground truth is a machine key, not human-labelled; and E2's mechanism is open.
 
 Most agent benchmarks report a success score while the scoring itself is
 unvalidated, failure attribution is guessed, and run-to-run non-determinism is
