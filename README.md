@@ -38,17 +38,23 @@ What this does **not** establish: it is not a capability benchmark (facts about
 claim only for the open-weight judges and a declared-vendor proxy otherwise;
 ground truth is a machine key, not human-labelled; and E2's mechanism is open.
 
+---
+
+## The EvalTrust framework
+
+The study above is this framework's first pre-registered result, applying axis 1
+below to 600 items with machine-checkable ground truth.
+
 Most agent benchmarks report a success score while the scoring itself is
 unvalidated, failure attribution is guessed, and run-to-run non-determinism is
 hidden. EvalTrust measures *where agent evaluation is fragile or misleading*, and
 produces defensible numbers that recompute byte-identically from committed raw
 traces.
 
-It is deliberately more honest about measurement than the benchmarks it studies.
 Every claim it emits is tagged **Observation / Inference / Unknown**, and it
 always ships a limitations section.
 
-## The three axes
+### The three axes
 
 | Axis | Question | Output |
 |------|----------|--------|
@@ -59,7 +65,7 @@ always ships a limitations section.
 Plus a **methodology-critique mode** that audits a *published* benchmark's
 description against all three axes.
 
-## Why it is trustworthy
+### Why it is trustworthy
 
 - **Generation is separated from analysis.** Stochastic steps (LLM-judge calls,
   agent runs) happen once and their raw outputs are committed to `data/`. The
@@ -70,15 +76,7 @@ description against all three axes.
 - **Recompute validates arithmetic, not instrumentation.** The tool says so, out
   loud: a reproduced number is not an independently validated one.
 
-## Install
-
-```bash
-pip install -e .              # analysis only (numpy, scipy)
-pip install -e '.[dev]'       # + pytest, mypy
-# Regenerating LLM-judge verdicts additionally needs a local Ollama server.
-```
-
-## Two corpora: instrument validation + external validity
+### Two corpora: instrument validation + external validity
 
 - **CONTROLLED** — hand-authored stress cases and simulated variance, with ground
   truth known by construction. This validates that the detectors *fire correctly*
@@ -93,26 +91,7 @@ real-trajectory attribution is **NOT DONE** and marked as such. Real-corpus
 correctness labels are **assistant-adjudicated** against the objective GSM8K
 integer, never called "human gold"; independent human labelling is **NOT DONE**.
 
-## Reproduce every number
-
-Analysis (no model access needed — committed traces + cached verdicts):
-```bash
-python scripts/build_report.py     # assemble writeup/report.{json,md}
-python scripts/recompute.py        # rebuild and assert byte-identical digest
-pytest -q                          # unit tests + negative controls
-```
-
-Regenerate from scratch (needs Ollama + network for the real corpus):
-```bash
-python scripts/build_corpus.py      # controlled raw traces + gold + ground truth
-python scripts/run_judges.py        # controlled judges (deterministic + LLM)
-python scripts/fetch_gsm8k.py       # real task set (GSM8K test slice, committed)
-python scripts/run_real_agents.py   # real model trajectories (3 models x 15 tasks x k)
-python scripts/adjudicate_subset.py # emit subset to adjudicate -> data/real/adjudicated.json
-python scripts/run_real_judges.py   # judges over the adjudicated real subset
-```
-
-## What a real run finds (this corpus)
+### What a real run finds (this corpus)
 
 On the 38-item human-gold judge corpus:
 
@@ -149,7 +128,7 @@ On the **REAL** corpus (three local models on 15 GSM8K problems, 225 trajectorie
 
 Exact figures live in [`writeup/report.md`](writeup/report.md) and recompute from `data/`.
 
-## What EvalTrust does NOT establish
+### What EvalTrust does NOT establish
 
 - It is **not** a capability benchmark. Numbers are facts about *this* corpus and
   *these* judges, not any model's general ability.
@@ -166,6 +145,35 @@ what is real vs constructed vs NOT DONE, and the limitations) and
 (including a correction to the WAREX/ReliabilityBench conflation in the original
 brief).
 
+---
+
+## Install
+
+```bash
+pip install -e .              # analysis only (numpy, scipy)
+pip install -e '.[dev]'       # + pytest, mypy
+# Regenerating LLM-judge verdicts additionally needs a local Ollama server.
+```
+
+## Reproduce every number
+
+Analysis (no model access needed — committed traces + cached verdicts):
+```bash
+python scripts/build_report.py     # assemble writeup/report.{json,md}
+python scripts/recompute.py        # rebuild and assert byte-identical digest
+pytest -q                          # unit tests + negative controls
+```
+
+Regenerate from scratch (needs Ollama + network for the real corpus):
+```bash
+python scripts/build_corpus.py      # controlled raw traces + gold + ground truth
+python scripts/run_judges.py        # controlled judges (deterministic + LLM)
+python scripts/fetch_gsm8k.py       # real task set (GSM8K test slice, committed)
+python scripts/run_real_agents.py   # real model trajectories (3 models x 15 tasks x k)
+python scripts/adjudicate_subset.py # emit subset to adjudicate -> data/real/adjudicated.json
+python scripts/run_real_judges.py   # judges over the adjudicated real subset
+```
+
 ## Layout
 
 ```
@@ -181,5 +189,13 @@ data/              raw traces, gold, ground truth, cached judge verdicts
 scripts/           build_corpus, run_judges, build_report, recompute
 tests/             unit tests + negative controls
 ```
+
+## How this was built
+
+Built with AI assistance under human gating: every number recomputes from
+committed traces (`scripts/recompute.py`), and every figure in the agreement
+writeup is checked against the report mechanically, including a residual scan so
+that an unmapped number cannot pass silently
+(`scripts/agreement/sweep_writeup.py`).
 
 MIT-licensed.
