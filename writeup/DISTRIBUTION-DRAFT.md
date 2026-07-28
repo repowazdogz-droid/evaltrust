@@ -33,8 +33,9 @@ judged property is final-answer correctness, not reasoning validity. And the
 meta-judge mechanism is open.
 
 Pre-registration, both amendments, a full deviations log with the timing of every
-change, and the raw outputs are in the repository. A reader can recompute the
-correlation without trusting our arithmetic.
+change, and the raw outputs are in the repository, tagged v0.2:
+https://github.com/repowazdogz-droid/evaltrust/tree/v0.2. A reader can recompute
+the correlation without trusting our arithmetic.
 
 ---
 
