@@ -24,8 +24,17 @@ mechanically.
 | "Agreement tracks accuracy" is mostly algebra | corr(kappa, acc) 0.824 collapses to corr(excess, acc) 0.077 | `e1.pairs.POOLED.E1_S1.pearson_kappa_vs_meanacc`, `.pearson_excess_vs_meanacc` | `test_agreement_floor_never_violated`, `test_independent_errors_force_kappa_accuracy_correlation` |
 | High agreement did not admit low accuracy (this roster) | 18 kappa≥0.8 pairs, min mean acc 0.881; control fired | `e1.pairs.POOLED.E1_P1` | `scope-of-defeat` admissibility fixed pre-data; adversarial control detected |
 | Domain shift holds | GSM8K phi 0.434, MBPP phi 0.692 | `e1.pairs.{GSM8K,MBPP}.E1_P2a.mean_phi` | listwise intersection excludes controls, `test_listwise_intersection_excludes_controls` |
-| A related meta-judge catches fewer errors | false passes −0.102, 95% CI [−0.151, −0.051], p 0.0107 | `e2.contrasts.catch_false_pass.paired` | meta-judge-clustered bootstrap + sign-flip permutation; `check_clustering.py` |
+| A related meta-judge catches fewer errors (**corrected 2026-09-02, see note below**) | false passes −0.102, 95% CI [−0.151, −0.051], p 0.0107 | `e2.contrasts.catch_false_pass.paired` | meta-judge-clustered bootstrap + sign-flip permutation; `check_clustering.py` |
 | Mechanism (agreeableness vs selective failure) is open | headroom diff +0.207, CI [−0.196, +0.638], p 0.395 | `e2.endorsement_mechanism.headroom_normalised` | reported as inconclusive, not as a finding |
+
+
+> **Correction, 2 September 2026.** The E2 contrast above groups three relationships under
+> "related": same vendor, same base model, and same model (the meta-judge grading its own
+> verdicts). A post-publication decomposition shows the effect is carried by the same-model
+> cells. Excluding them, the related-minus-unrelated difference on false passes is −0.058,
+> p 0.28, and does not support a vendor-level attribution. The number in the table is
+> reproducible from the committed data and is left in place; the interpretation "related
+> vendor" is withdrawn. The study is closed and this repository is archived as a record.
 
 The load-bearing analytic result, stated on its own: for binary verdicts against
 binary truth, two judges both wrong on an item **must** agree on it, so

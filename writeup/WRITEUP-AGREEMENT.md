@@ -192,7 +192,7 @@ are reported per stratum, never pooled. A cell backed by fewer than 15
 observations in a stratum is flagged under-determined and excluded, per the
 pre-registration.
 
-A related meta-judge catches fewer of the judge's errors. On false passes, which
+A related meta-judge catches fewer of the judge's errors. **Correction, 2 September 2026: this effect is carried by the same-model (self-grading) cells; excluding them the difference is −0.058, p 0.28, and the vendor-level reading is withdrawn.** On false passes, which
 is where these lenient judges make most of their errors, the related-minus-
 unrelated difference is -0.102, 95% CI [-0.151, -0.051], sign-flip p 0.0107, and
 9 of 10 meta-judges are individually negative. On errors in either direction the
